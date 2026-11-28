@@ -6401,11 +6401,35 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "andhra-pradesh": {
+    "at": "00:25",
+    "rate18k": 9589,
+    "rate22k": 11720,
+    "rate24k": 12786,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "assam": {
     "at": "00:05",
     "rate18k": 9589,
     "rate22k": 11720,
     "rate24k": 12786,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "bihar": {
+    "at": "00:25",
+    "rate18k": 9594,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "chandigarh": {
+    "at": "00:25",
+    "rate18k": 9604,
+    "rate22k": 11735,
+    "rate24k": 12801,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6449,11 +6473,35 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "haryana": {
+    "at": "00:25",
+    "rate18k": 9604,
+    "rate22k": 11735,
+    "rate24k": 12801,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "himachal-pradesh": {
+    "at": "00:25",
+    "rate18k": 9604,
+    "rate22k": 11735,
+    "rate24k": 12801,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "jammu-kashmir": {
     "at": "00:15",
     "rate18k": 9604,
     "rate22k": 11735,
     "rate24k": 12801,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "jharkhand": {
+    "at": "00:25",
+    "rate18k": 9594,
+    "rate22k": 11725,
+    "rate24k": 12791,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6489,6 +6537,14 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "madhya-pradesh": {
+    "at": "00:25",
+    "rate18k": 9594,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "maharashtra": {
     "at": "00:15",
     "rate18k": 9589,
@@ -6518,6 +6574,14 @@
     "rate18k": 9590,
     "rate22k": 11720,
     "rate24k": 12786,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "punjab": {
+    "at": "00:25",
+    "rate18k": 9604,
+    "rate22k": 11735,
+    "rate24k": 12801,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6571,5 +6635,5 @@
    }
   }
  },
- "updated": "2026-11-29 00:20:57 IST"
+ "updated": "2026-11-29 00:25:36 IST"
 }
