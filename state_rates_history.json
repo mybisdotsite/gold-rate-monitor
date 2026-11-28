@@ -6393,6 +6393,14 @@
    }
   },
   "2026-11-29": {
+   "assam": {
+    "at": "00:05",
+    "rate18k": 9589,
+    "rate22k": 11720,
+    "rate24k": 12786,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "chhattisgarh": {
     "at": "00:01",
     "rate18k": 9589,
@@ -6416,8 +6424,16 @@
     "rate24k": 12786,
     "silver": null,
     "source": "goodreturns"
+   },
+   "north-east": {
+    "at": "00:05",
+    "rate18k": 9589,
+    "rate22k": 11720,
+    "rate24k": 12786,
+    "silver": null,
+    "source": "goodreturns"
    }
   }
  },
- "updated": "2026-11-29 00:01:16 IST"
+ "updated": "2026-11-29 00:05:48 IST"
 }
