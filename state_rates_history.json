@@ -6673,6 +6673,14 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "dnh-dd": {
+    "at": "00:25",
+    "rate18k": 9594,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "goa": {
     "at": "00:20",
     "rate18k": 9589,
@@ -6851,5 +6859,5 @@
    }
   }
  },
- "updated": "2026-11-30 00:20:51 IST"
+ "updated": "2026-11-30 00:25:38 IST"
 }

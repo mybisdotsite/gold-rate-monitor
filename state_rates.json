@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-11-30 00:20:51 IST",
+  "last_changed": "2026-11-30 00:25:38 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -173,13 +173,13 @@
       "rate24k": 12791,
       "rate22k_8g": 93800,
       "silver": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/surat.html",
       "official": false,
-      "stale": true,
-      "last_changed": "2026-11-30 00:01:05 IST"
+      "stale": false,
+      "last_changed": "2026-11-30 00:25:38 IST"
     },
     "rajasthan": {
       "name": "Rajasthan",
