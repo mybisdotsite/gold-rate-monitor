@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 30 November 2026, 12:05 AM IST
+### 30 November 2026, 12:10 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -58,8 +58,8 @@
 
 | State / UT | 22 ct | 18 ct | 24 ct | Date | Source | Status |
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
-| Kerala | ₹ 11,720 | ₹ 9,589 | ₹ 12,786 | 2026-11-29 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | ⏳ stale |
-| Lakshadweep | ₹ 11,720 | ₹ 9,589 | ₹ 12,786 | 2026-11-29 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | ⏳ stale |
+| Kerala | ₹ 11,720 | ₹ 9,589 | ₹ 12,786 | 2026-11-30 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
+| Lakshadweep | ₹ 11,720 | ₹ 9,589 | ₹ 12,786 | 2026-11-30 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
 | Tamil Nadu | ₹ 11,720 | ₹ 9,590 | ₹ 12,786 | 2026-11-29 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | ⏳ stale |
 | Puducherry | ₹ 11,720 | ₹ 9,590 | ₹ 12,786 | 2026-11-29 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | ⏳ stale |
 | Andaman & Nicobar | ₹ 11,720 | ₹ 9,590 | ₹ 12,786 | 2026-11-29 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | ⏳ stale |
@@ -84,12 +84,12 @@
 | Ladakh | ₹ 11,735 | ₹ 9,604 | ₹ 12,801 | 2026-11-29 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | ⏳ stale |
 | Bihar | ₹ 11,725 | ₹ 9,594 | ₹ 12,791 | 2026-11-30 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
 | Jharkhand | ₹ 11,725 | ₹ 9,594 | ₹ 12,791 | 2026-11-30 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
-| West Bengal | ₹ 11,720 | ₹ 9,589 | ₹ 12,786 | 2026-11-29 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kolkata.html) | ⏳ stale |
+| West Bengal | ₹ 11,720 | ₹ 9,589 | ₹ 12,786 | 2026-11-30 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kolkata.html) | 🟢 |
 | Odisha | ₹ 11,720 | ₹ 9,589 | ₹ 12,786 | 2026-11-29 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bhubaneswar.html) | ⏳ stale |
 | Assam | ₹ 11,720 | ₹ 9,589 | ₹ 12,786 | 2026-11-30 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,720 | ₹ 9,589 | ₹ 12,786 | 2026-11-30 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-11-30 00:05:40 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-11-30 00:10:55 IST</sub>
 
 </div>
 

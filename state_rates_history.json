@@ -6673,6 +6673,22 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "kerala": {
+    "at": "00:10",
+    "rate18k": 9589,
+    "rate22k": 11720,
+    "rate24k": 12786,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "lakshadweep": {
+    "at": "00:10",
+    "rate18k": 9589,
+    "rate22k": 11720,
+    "rate24k": 12786,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "madhya-pradesh": {
     "at": "00:01",
     "rate18k": 9594,
@@ -6712,8 +6728,16 @@
     "rate24k": 12801,
     "silver": null,
     "source": "goodreturns"
+   },
+   "west-bengal": {
+    "at": "00:10",
+    "rate18k": 9589,
+    "rate22k": 11720,
+    "rate24k": 12786,
+    "silver": null,
+    "source": "goodreturns"
    }
   }
  },
- "updated": "2026-11-30 00:05:40 IST"
+ "updated": "2026-11-30 00:10:55 IST"
 }
