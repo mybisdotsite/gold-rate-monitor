@@ -6626,26 +6626,26 @@
     "source": "goodreturns"
    },
    "andhra-pradesh": {
-    "at": "00:20",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    },
    "assam": {
-    "at": "00:05",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    },
    "bihar": {
-    "at": "00:01",
-    "rate18k": 9594,
-    "rate22k": 11725,
-    "rate24k": 12791,
+    "at": "05:10",
+    "rate18k": 9593,
+    "rate22k": 11724,
+    "rate24k": 12790,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6658,10 +6658,10 @@
     "source": "goodreturns"
    },
    "chhattisgarh": {
-    "at": "00:05",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6674,18 +6674,18 @@
     "source": "goodreturns"
    },
    "dnh-dd": {
-    "at": "00:25",
-    "rate18k": 9594,
-    "rate22k": 11725,
-    "rate24k": 12791,
+    "at": "05:10",
+    "rate18k": 9593,
+    "rate22k": 11724,
+    "rate24k": 12790,
     "silver": null,
     "source": "goodreturns"
    },
    "goa": {
-    "at": "00:20",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6722,10 +6722,10 @@
     "source": "goodreturns"
    },
    "jharkhand": {
-    "at": "00:01",
-    "rate18k": 9594,
-    "rate22k": 11725,
-    "rate24k": 12791,
+    "at": "05:10",
+    "rate18k": 9593,
+    "rate22k": 11724,
+    "rate24k": 12790,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6738,10 +6738,10 @@
     "source": "goodreturns"
    },
    "kerala": {
-    "at": "00:10",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6754,10 +6754,10 @@
     "source": "goodreturns"
    },
    "lakshadweep": {
-    "at": "00:10",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6770,18 +6770,18 @@
     "source": "goodreturns"
    },
    "maharashtra": {
-    "at": "00:20",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    },
    "north-east": {
-    "at": "00:05",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6810,10 +6810,10 @@
     "source": "goodreturns"
    },
    "rajasthan": {
-    "at": "00:15",
-    "rate18k": 9604,
-    "rate22k": 11735,
-    "rate24k": 12801,
+    "at": "05:10",
+    "rate18k": 9603,
+    "rate22k": 11734,
+    "rate24k": 12800,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6826,10 +6826,10 @@
     "source": "goodreturns"
    },
    "telangana": {
-    "at": "00:15",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6850,14 +6850,14 @@
     "source": "goodreturns"
    },
    "west-bengal": {
-    "at": "00:10",
-    "rate18k": 9589,
-    "rate22k": 11720,
-    "rate24k": 12786,
+    "at": "05:10",
+    "rate18k": 9588,
+    "rate22k": 11719,
+    "rate24k": 12785,
     "silver": null,
     "source": "goodreturns"
    }
   }
  },
- "updated": "2026-11-30 05:05:37 IST"
+ "updated": "2026-11-30 05:10:54 IST"
 }
