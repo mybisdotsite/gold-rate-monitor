@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-11-30 00:15:51 IST",
+  "last_changed": "2026-11-30 00:20:51 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -113,13 +113,13 @@
       "rate24k": 12786,
       "rate22k_8g": 93760,
       "silver": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/vijayawada.html",
       "official": false,
-      "stale": true,
-      "last_changed": "2026-11-30 00:01:05 IST"
+      "stale": false,
+      "last_changed": "2026-11-30 00:20:51 IST"
     },
     "maharashtra": {
       "name": "Maharashtra",
@@ -128,13 +128,13 @@
       "rate24k": 12786,
       "rate22k_8g": 93760,
       "silver": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/mumbai.html",
       "official": false,
-      "stale": true,
-      "last_changed": "2026-11-30 00:01:05 IST"
+      "stale": false,
+      "last_changed": "2026-11-30 00:20:51 IST"
     },
     "goa": {
       "name": "Goa",
@@ -143,13 +143,13 @@
       "rate24k": 12786,
       "rate22k_8g": 93760,
       "silver": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/mumbai.html",
       "official": false,
-      "stale": true,
-      "last_changed": "2026-11-30 00:01:05 IST"
+      "stale": false,
+      "last_changed": "2026-11-30 00:20:51 IST"
     },
     "gujarat": {
       "name": "Gujarat",
@@ -158,13 +158,13 @@
       "rate24k": 12791,
       "rate22k_8g": 93800,
       "silver": null,
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/ahmedabad.html",
       "official": false,
-      "stale": true,
-      "last_changed": "2026-11-30 00:01:05 IST"
+      "stale": false,
+      "last_changed": "2026-11-30 00:20:51 IST"
     },
     "dnh-dd": {
       "name": "Dadra Nagar Haveli & Daman Diu",
