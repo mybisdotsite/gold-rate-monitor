@@ -6841,6 +6841,14 @@
    }
   },
   "2026-12-01": {
+   "assam": {
+    "at": "00:10",
+    "rate18k": 9528,
+    "rate22k": 11645,
+    "rate24k": 12704,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "bihar": {
     "at": "00:01",
     "rate18k": 9533,
@@ -6897,6 +6905,30 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "kerala": {
+    "at": "00:10",
+    "rate18k": 9528,
+    "rate22k": 11645,
+    "rate24k": 12704,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "lakshadweep": {
+    "at": "00:10",
+    "rate18k": 9528,
+    "rate22k": 11645,
+    "rate24k": 12704,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "north-east": {
+    "at": "00:10",
+    "rate18k": 9528,
+    "rate22k": 11645,
+    "rate24k": 12704,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "punjab": {
     "at": "00:05",
     "rate18k": 9543,
@@ -6907,5 +6939,5 @@
    }
   }
  },
- "updated": "2026-12-01 00:05:39 IST"
+ "updated": "2026-12-01 00:10:52 IST"
 }
