@@ -6850,10 +6850,10 @@
     "source": "goodreturns"
    },
    "andhra-pradesh": {
-    "at": "00:31",
-    "rate18k": 9528,
-    "rate22k": 11645,
-    "rate24k": 12704,
+    "at": "05:01",
+    "rate18k": 9527,
+    "rate22k": 11644,
+    "rate24k": 12703,
     "silver": null,
     "source": "goodreturns"
    },
@@ -6986,10 +6986,10 @@
     "source": "goodreturns"
    },
    "madhya-pradesh": {
-    "at": "00:31",
-    "rate18k": 9533,
-    "rate22k": 11650,
-    "rate24k": 12709,
+    "at": "05:01",
+    "rate18k": 9532,
+    "rate22k": 11649,
+    "rate24k": 12708,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7034,10 +7034,10 @@
     "source": "goodreturns"
    },
    "rajasthan": {
-    "at": "00:31",
-    "rate18k": 9543,
-    "rate22k": 11660,
-    "rate24k": 12719,
+    "at": "05:01",
+    "rate18k": 9542,
+    "rate22k": 11659,
+    "rate24k": 12718,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7058,18 +7058,18 @@
     "source": "goodreturns"
    },
    "uttar-pradesh": {
-    "at": "00:31",
-    "rate18k": 9543,
-    "rate22k": 11660,
-    "rate24k": 12719,
+    "at": "05:01",
+    "rate18k": 9542,
+    "rate22k": 11659,
+    "rate24k": 12718,
     "silver": null,
     "source": "goodreturns"
    },
    "uttarakhand": {
-    "at": "00:31",
-    "rate18k": 9543,
-    "rate22k": 11660,
-    "rate24k": 12719,
+    "at": "05:01",
+    "rate18k": 9542,
+    "rate22k": 11659,
+    "rate24k": 12718,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7083,5 +7083,5 @@
    }
   }
  },
- "updated": "2026-12-01 00:31:29 IST"
+ "updated": "2026-12-01 05:01:13 IST"
 }
