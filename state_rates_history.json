@@ -6954,12 +6954,12 @@
     "source": "goodreturns"
    },
    "karnataka": {
-    "at": "09:31",
-    "rate18k": 9450,
+    "at": "10:15",
+    "rate18k": null,
     "rate22k": 11550,
-    "rate24k": 12600,
-    "silver": null,
-    "source": "goodreturns"
+    "rate24k": 12365,
+    "silver": 154,
+    "source": "ksjf"
    },
    "kerala": {
     "at": "09:25",
@@ -7083,5 +7083,5 @@
    }
   }
  },
- "updated": "2026-12-01 09:35:39 IST"
+ "updated": "2026-12-01 10:15:45 IST"
 }
