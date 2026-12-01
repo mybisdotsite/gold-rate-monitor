@@ -7065,8 +7065,56 @@
    }
   },
   "2026-12-02": {
+   "andaman-nicobar": {
+    "at": "00:10",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "chhattisgarh": {
     "at": "00:01",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "delhi": {
+    "at": "00:10",
+    "rate18k": 9465,
+    "rate22k": 11565,
+    "rate24k": 12615,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "goa": {
+    "at": "00:10",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "gujarat": {
+    "at": "00:10",
+    "rate18k": 9455,
+    "rate22k": 11555,
+    "rate24k": 12605,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "jammu-kashmir": {
+    "at": "00:10",
+    "rate18k": 9465,
+    "rate22k": 11565,
+    "rate24k": 12615,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "karnataka": {
+    "at": "00:10",
     "rate18k": 9450,
     "rate22k": 11550,
     "rate24k": 12600,
@@ -7081,8 +7129,56 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "ladakh": {
+    "at": "00:10",
+    "rate18k": 9465,
+    "rate22k": 11565,
+    "rate24k": 12615,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "lakshadweep": {
     "at": "00:01",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "maharashtra": {
+    "at": "00:10",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "odisha": {
+    "at": "00:10",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "puducherry": {
+    "at": "00:10",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "tamil-nadu": {
+    "at": "00:10",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "telangana": {
+    "at": "00:10",
     "rate18k": 9450,
     "rate22k": 11550,
     "rate24k": 12600,
@@ -7091,5 +7187,5 @@
    }
   }
  },
- "updated": "2026-12-02 00:01:08 IST"
+ "updated": "2026-12-02 00:10:50 IST"
 }
