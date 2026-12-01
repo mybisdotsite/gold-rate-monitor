@@ -7209,6 +7209,14 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "madhya-pradesh": {
+    "at": "00:20",
+    "rate18k": 9455,
+    "rate22k": 11555,
+    "rate24k": 12605,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "maharashtra": {
     "at": "00:10",
     "rate18k": 9450,
@@ -7299,5 +7307,5 @@
    }
   }
  },
- "updated": "2026-12-02 00:16:24 IST"
+ "updated": "2026-12-02 00:20:56 IST"
 }
