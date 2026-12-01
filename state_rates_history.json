@@ -7058,20 +7058,20 @@
     "source": "goodreturns"
    },
    "uttar-pradesh": {
-    "at": "09:35",
-    "rate18k": 9465,
-    "rate22k": 11565,
+    "at": "13:40",
+    "rate18k": 9461,
+    "rate22k": 11564,
     "rate24k": 12615,
     "silver": null,
-    "source": "goodreturns"
+    "source": "groww"
    },
    "uttarakhand": {
-    "at": "09:35",
-    "rate18k": 9465,
-    "rate22k": 11565,
+    "at": "13:40",
+    "rate18k": 9461,
+    "rate22k": 11564,
     "rate24k": 12615,
     "silver": null,
-    "source": "goodreturns"
+    "source": "groww"
    },
    "west-bengal": {
     "at": "09:31",
@@ -7083,5 +7083,5 @@
    }
   }
  },
- "updated": "2026-12-01 13:05:36 IST"
+ "updated": "2026-12-01 13:40:50 IST"
 }

@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-01 13:05:36 IST",
+  "last_changed": "2026-12-01 13:40:50 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -243,33 +243,33 @@
     },
     "uttar-pradesh": {
       "name": "Uttar Pradesh",
-      "rate22k": 11565,
-      "rate18k": 9465,
+      "rate22k": 11564,
+      "rate18k": 9461,
       "rate24k": 12615,
-      "rate22k_8g": 92520,
+      "rate22k_8g": 92512,
       "silver": null,
       "date": "2026-12-01",
-      "source": "goodreturns",
-      "source_label": "Goodreturns",
-      "source_url": "https://www.goodreturns.in/gold-rates/lucknow.html",
+      "source": "groww",
+      "source_label": "Groww",
+      "source_url": "https://groww.in/gold-rates/gold-rate-today-in-lucknow",
       "official": false,
       "stale": false,
-      "last_changed": "2026-12-01 09:35:39 IST"
+      "last_changed": "2026-12-01 13:40:50 IST"
     },
     "uttarakhand": {
       "name": "Uttarakhand",
-      "rate22k": 11565,
-      "rate18k": 9465,
+      "rate22k": 11564,
+      "rate18k": 9461,
       "rate24k": 12615,
-      "rate22k_8g": 92520,
+      "rate22k_8g": 92512,
       "silver": null,
       "date": "2026-12-01",
-      "source": "goodreturns",
-      "source_label": "Goodreturns",
-      "source_url": "https://www.goodreturns.in/gold-rates/lucknow.html",
+      "source": "groww",
+      "source_label": "Groww",
+      "source_url": "https://groww.in/gold-rates/gold-rate-today-in-lucknow",
       "official": false,
       "stale": false,
-      "last_changed": "2026-12-01 09:35:39 IST"
+      "last_changed": "2026-12-01 13:40:50 IST"
     },
     "punjab": {
       "name": "Punjab",
