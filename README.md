@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 01 December 2026, 01:40 PM IST
+### 01 December 2026, 01:45 PM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -74,8 +74,8 @@
 | Madhya Pradesh | ₹ 11,555 | ₹ 9,455 | ₹ 12,605 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/indore.html) | 🟢 |
 | Chhattisgarh | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/raipur.html) | 🟢 |
 | Delhi | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
-| Uttar Pradesh | ₹ 11,564 | ₹ 9,461 | ₹ 12,615 | 2026-12-01 | 🌐 [Groww](https://groww.in/gold-rates/gold-rate-today-in-lucknow) | 🟢 |
-| Uttarakhand | ₹ 11,564 | ₹ 9,461 | ₹ 12,615 | 2026-12-01 | 🌐 [Groww](https://groww.in/gold-rates/gold-rate-today-in-lucknow) | 🟢 |
+| Uttar Pradesh | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
+| Uttarakhand | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
 | Punjab | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
 | Haryana | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
 | Chandigarh | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2026-12-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-01 13:40:50 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-01 13:45:47 IST</sub>
 
 </div>
 
