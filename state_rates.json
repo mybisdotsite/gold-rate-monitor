@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-01 17:15:54 IST",
+  "last_changed": "2026-12-01 18:05:40 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -33,48 +33,48 @@
     },
     "tamil-nadu": {
       "name": "Tamil Nadu",
-      "rate22k": 11550,
-      "rate18k": 9450,
+      "rate22k": 11670,
+      "rate18k": 9550,
       "rate24k": null,
-      "rate22k_8g": 92400,
-      "silver": 175,
+      "rate22k_8g": 93360,
+      "silver": 170,
       "date": "2026-12-01",
       "source": "cwja",
       "source_label": "CWJA (Chennai board)",
       "source_url": "https://cwja.org.in/",
       "official": true,
       "stale": false,
-      "last_changed": "2026-12-01 13:05:36 IST"
+      "last_changed": "2026-12-01 18:05:40 IST"
     },
     "puducherry": {
       "name": "Puducherry",
-      "rate22k": 11550,
-      "rate18k": 9450,
+      "rate22k": 11670,
+      "rate18k": 9550,
       "rate24k": null,
-      "rate22k_8g": 92400,
-      "silver": 175,
+      "rate22k_8g": 93360,
+      "silver": 170,
       "date": "2026-12-01",
       "source": "cwja",
       "source_label": "CWJA (Chennai board)",
       "source_url": "https://cwja.org.in/",
       "official": true,
       "stale": false,
-      "last_changed": "2026-12-01 13:05:36 IST"
+      "last_changed": "2026-12-01 18:05:40 IST"
     },
     "andaman-nicobar": {
       "name": "Andaman & Nicobar",
-      "rate22k": 11550,
-      "rate18k": 9450,
+      "rate22k": 11670,
+      "rate18k": 9550,
       "rate24k": null,
-      "rate22k_8g": 92400,
-      "silver": 175,
+      "rate22k_8g": 93360,
+      "silver": 170,
       "date": "2026-12-01",
       "source": "cwja",
       "source_label": "CWJA (Chennai board)",
       "source_url": "https://cwja.org.in/",
       "official": true,
       "stale": false,
-      "last_changed": "2026-12-01 13:05:36 IST"
+      "last_changed": "2026-12-01 18:05:40 IST"
     },
     "karnataka": {
       "name": "Karnataka",
