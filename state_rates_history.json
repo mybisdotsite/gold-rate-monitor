@@ -7306,10 +7306,10 @@
     "source": "goodreturns"
    },
    "assam": {
-    "at": "00:31",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:01",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7330,10 +7330,10 @@
     "source": "goodreturns"
    },
    "chhattisgarh": {
-    "at": "00:31",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:01",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7450,10 +7450,10 @@
     "source": "goodreturns"
    },
    "north-east": {
-    "at": "00:31",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:01",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7531,5 +7531,5 @@
    }
   }
  },
- "updated": "2026-12-03 00:31:20 IST"
+ "updated": "2026-12-03 05:01:07 IST"
 }
