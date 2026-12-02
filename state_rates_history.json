@@ -1,23 +1,5 @@
 {
  "days": {
-  "2026-10-14": {
-   "kerala": {
-    "at": "09:25",
-    "rate18k": 11165,
-    "rate22k": 13590,
-    "rate24k": null,
-    "silver": 235,
-    "source": "akgsma"
-   },
-   "lakshadweep": {
-    "at": "09:25",
-    "rate18k": 11165,
-    "rate22k": 13590,
-    "rate24k": null,
-    "silver": 235,
-    "source": "akgsma"
-   }
-  },
   "2026-10-15": {
    "kerala": {
     "at": "09:25",
@@ -7305,7 +7287,97 @@
     "silver": null,
     "source": "goodreturns"
    }
+  },
+  "2026-12-03": {
+   "andaman-nicobar": {
+    "at": "00:07",
+    "rate18k": 9505,
+    "rate22k": 11615,
+    "rate24k": 12671,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "delhi": {
+    "at": "00:07",
+    "rate18k": 9518,
+    "rate22k": 11630,
+    "rate24k": 12686,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "gujarat": {
+    "at": "00:07",
+    "rate18k": 9508,
+    "rate22k": 11620,
+    "rate24k": 12676,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "jammu-kashmir": {
+    "at": "00:07",
+    "rate18k": 9518,
+    "rate22k": 11630,
+    "rate24k": 12686,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "karnataka": {
+    "at": "00:07",
+    "rate18k": 9503,
+    "rate22k": 11615,
+    "rate24k": 12671,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "kerala": {
+    "at": "00:07",
+    "rate18k": 9503,
+    "rate22k": 11615,
+    "rate24k": 12671,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "ladakh": {
+    "at": "00:07",
+    "rate18k": 9518,
+    "rate22k": 11630,
+    "rate24k": 12686,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "lakshadweep": {
+    "at": "00:07",
+    "rate18k": 9503,
+    "rate22k": 11615,
+    "rate24k": 12671,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "puducherry": {
+    "at": "00:07",
+    "rate18k": 9505,
+    "rate22k": 11615,
+    "rate24k": 12671,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "tamil-nadu": {
+    "at": "00:07",
+    "rate18k": 9505,
+    "rate22k": 11615,
+    "rate24k": 12671,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "telangana": {
+    "at": "00:07",
+    "rate18k": 9503,
+    "rate22k": 11615,
+    "rate24k": 12671,
+    "silver": null,
+    "source": "goodreturns"
+   }
   }
  },
- "updated": "2026-12-02 20:35:43 IST"
+ "updated": "2026-12-03 00:07:49 IST"
 }
