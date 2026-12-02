@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 02 December 2026, 01:50 PM IST
+### 02 December 2026, 02:01 PM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -15,37 +15,37 @@
 
 </div>
 
-## 🏆 **AKGSMA** 📉
+## 🏆 **AKGSMA** 📈
 #### All Kerala Gold & Silver Merchants Association
 
 <div align="center">
 
 | 💰 COMMODITY | 💵 RATE (INR) | 📊 UNIT | 📈 CHANGE |
 |:------------:|:-------------:|:-------:|:---------:|
-| **🥇 GOLD 22K** | **₹ 11,490** | per gram | -₹180 |
-| **🥈 GOLD 18K** | **₹ 9,400** | per gram | -₹180 |
-| **⚪ SILVER 999** | **₹ 170** | per gram | -₹180 |
+| **🥇 GOLD 22K** | **₹ 11,615** | per gram | +₹125 |
+| **🥈 GOLD 18K** | **₹ 9,505** | per gram | +₹125 |
+| **⚪ SILVER 999** | **₹ 170** | per gram | +₹125 |
 
 **📅 Rate Date:** 02/12/2026  
-**🕐 First Tracked:** 2026-05-18 09:30:51 IST  
-**🔄 Last Changed:** 2026-12-01 17:15:54 IST
+**🕐 First Tracked:** 2026-05-19 09:30:52 IST  
+**🔄 Last Changed:** 2026-12-02 09:25:35 IST
 
 </div>
 
 ---
 
-## 🌴 **KERALA GOLD** 📉
+## 🌴 **KERALA GOLD** 📈
 #### Traditional Pavan Rate
 
 <div align="center">
 
 | 💰 MEASUREMENT | 💵 RATE (INR) | 📊 WEIGHT | 📈 CHANGE |
 |:--------------:|:-------------:|:---------:|:---------:|
-| **👑 1 PAVAN** | **₹ 91,920** | 8 grams (22K) | -₹1440 |
+| **👑 1 PAVAN** | **₹ 92,920** | 8 grams (22K) | +₹1000 |
 
 **📅 Rate Date:** 2 December 2026
-**🕐 First Tracked:** 2026-05-15 09:25:25 IST
-**🔄 Last Changed:** 2026-12-01 17:15:54 IST
+**🕐 First Tracked:** 2026-05-15 13:55:27 IST
+**🔄 Last Changed:** 2026-12-02 09:25:35 IST
 
 </div>
 
@@ -58,11 +58,11 @@
 
 | State / UT | 22 ct | 18 ct | 24 ct | Date | Source | Status |
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
-| Kerala | ₹ 11,490 | ₹ 9,400 | — | 2026-12-02 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
-| Lakshadweep | ₹ 11,490 | ₹ 9,400 | — | 2026-12-02 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
-| Tamil Nadu | ₹ 11,490 | ₹ 9,400 | — | 2026-12-02 | 🏛️ [Coimbatore Jewellers Assn](https://coimbatorejewellery.org/) | 🟢 |
-| Puducherry | ₹ 11,490 | ₹ 9,400 | ₹ 12,535 | 2026-12-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
-| Andaman & Nicobar | ₹ 11,490 | ₹ 9,400 | ₹ 12,535 | 2026-12-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Kerala | ₹ 11,615 | ₹ 9,505 | — | 2026-12-02 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
+| Lakshadweep | ₹ 11,615 | ₹ 9,505 | — | 2026-12-02 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
+| Tamil Nadu | ₹ 11,490 | ₹ 9,400 | — | 2026-12-02 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
+| Puducherry | ₹ 11,490 | ₹ 9,400 | — | 2026-12-02 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
+| Andaman & Nicobar | ₹ 11,490 | ₹ 9,400 | — | 2026-12-02 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
 | Karnataka | ₹ 11,490 | — | ₹ 12,430 | 2026-12-02 | 🏛️ [KSJF (Karnataka board)](https://ksjf.in/) | 🟢 |
 | Telangana | ₹ 11,490 | ₹ 9,401 | ₹ 12,535 | 2026-12-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
 | Andhra Pradesh | ₹ 11,490 | ₹ 9,401 | ₹ 12,535 | 2026-12-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,490 | ₹ 9,401 | ₹ 12,535 | 2026-12-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,490 | ₹ 9,401 | ₹ 12,535 | 2026-12-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-02 13:50:51 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-02 14:01:06 IST</sub>
 
 </div>
 
@@ -102,8 +102,8 @@
 
 | Source | Total Updates | Trend | Status |
 |:------:|:-------------:|:-----:|:------:|
-| **AKGSMA** | 200 records | 📉 | 🟢 Live |
-| **Kerala Gold** | 200 records | 📉 | 🟢 Live |
+| **AKGSMA** | 200 records | 📈 | 🟢 Live |
+| **Kerala Gold** | 200 records | 📈 | 🟢 Live |
 
 ---
 

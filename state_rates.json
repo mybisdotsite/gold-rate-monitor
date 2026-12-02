@@ -1,12 +1,12 @@
 {
-  "last_changed": "2026-12-02 13:50:51 IST",
+  "last_changed": "2026-12-02 14:01:06 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
-      "rate22k": 11490,
-      "rate18k": 9400,
+      "rate22k": 11615,
+      "rate18k": 9505,
       "rate24k": null,
-      "rate22k_8g": 91920,
+      "rate22k_8g": 92920,
       "silver": 170,
       "date": "2026-12-02",
       "source": "akgsma",
@@ -14,14 +14,14 @@
       "source_url": "http://akgsma.com/index.php",
       "official": true,
       "stale": false,
-      "last_changed": "2026-12-02 09:25:35 IST"
+      "last_changed": "2026-12-02 14:01:06 IST"
     },
     "lakshadweep": {
       "name": "Lakshadweep",
-      "rate22k": 11490,
-      "rate18k": 9400,
+      "rate22k": 11615,
+      "rate18k": 9505,
       "rate24k": null,
-      "rate22k_8g": 91920,
+      "rate22k_8g": 92920,
       "silver": 170,
       "date": "2026-12-02",
       "source": "akgsma",
@@ -29,7 +29,7 @@
       "source_url": "http://akgsma.com/index.php",
       "official": true,
       "stale": false,
-      "last_changed": "2026-12-02 09:25:35 IST"
+      "last_changed": "2026-12-02 14:01:06 IST"
     },
     "tamil-nadu": {
       "name": "Tamil Nadu",
@@ -39,42 +39,42 @@
       "rate22k_8g": 91920,
       "silver": 170,
       "date": "2026-12-02",
-      "source": "cja",
-      "source_label": "Coimbatore Jewellers Assn",
-      "source_url": "https://coimbatorejewellery.org/",
+      "source": "cwja",
+      "source_label": "CWJA (Chennai board)",
+      "source_url": "https://cwja.org.in/",
       "official": true,
       "stale": false,
-      "last_changed": "2026-12-02 13:50:51 IST"
+      "last_changed": "2026-12-02 14:01:06 IST"
     },
     "puducherry": {
       "name": "Puducherry",
       "rate22k": 11490,
       "rate18k": 9400,
-      "rate24k": 12535,
+      "rate24k": null,
       "rate22k_8g": 91920,
-      "silver": null,
+      "silver": 170,
       "date": "2026-12-02",
-      "source": "goodreturns",
-      "source_label": "Goodreturns",
-      "source_url": "https://www.goodreturns.in/gold-rates/chennai.html",
-      "official": false,
+      "source": "cwja",
+      "source_label": "CWJA (Chennai board)",
+      "source_url": "https://cwja.org.in/",
+      "official": true,
       "stale": false,
-      "last_changed": "2026-12-02 13:50:51 IST"
+      "last_changed": "2026-12-02 14:01:06 IST"
     },
     "andaman-nicobar": {
       "name": "Andaman & Nicobar",
       "rate22k": 11490,
       "rate18k": 9400,
-      "rate24k": 12535,
+      "rate24k": null,
       "rate22k_8g": 91920,
-      "silver": null,
+      "silver": 170,
       "date": "2026-12-02",
-      "source": "goodreturns",
-      "source_label": "Goodreturns",
-      "source_url": "https://www.goodreturns.in/gold-rates/chennai.html",
-      "official": false,
+      "source": "cwja",
+      "source_label": "CWJA (Chennai board)",
+      "source_url": "https://cwja.org.in/",
+      "official": true,
       "stale": false,
-      "last_changed": "2026-12-02 13:50:51 IST"
+      "last_changed": "2026-12-02 14:01:06 IST"
     },
     "karnataka": {
       "name": "Karnataka",

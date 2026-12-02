@@ -2,33 +2,15 @@
   "last_rates": {
     "date": "2 December 2026",
     "date_raw": "2 December 2026",
-    "today_rate": "91920",
+    "today_rate": "92920",
     "morning": null,
     "afternoon": null,
     "evening": null,
     "source": "AKGSMA_DERIVED",
     "derived_from": "22K916 x 8",
-    "gram_rate": "11490"
+    "gram_rate": "11615"
   },
   "history": [
-    {
-      "timestamp": "2026-05-15 09:25:25 IST",
-      "date": "15 May 2026",
-      "rates": {
-        "date": "15 May 2026",
-        "date_raw": "15 May 2026",
-        "today_rate": "117400",
-        "morning": null,
-        "afternoon": null,
-        "evening": null,
-        "source": "AKGSMA_DERIVED",
-        "derived_from": "22K916 x 8",
-        "gram_rate": "14675"
-      },
-      "changes": [
-        "Today Rate: Rs.119040 -> Rs.117400"
-      ]
-    },
     {
       "timestamp": "2026-05-15 13:55:27 IST",
       "date": "15 May 2026",
@@ -3610,8 +3592,26 @@
       "changes": [
         "Today Rate: Rs.93360 -> Rs.91920"
       ]
+    },
+    {
+      "timestamp": "2026-12-02 14:01:06 IST",
+      "date": "2 December 2026",
+      "rates": {
+        "date": "2 December 2026",
+        "date_raw": "2 December 2026",
+        "today_rate": "92920",
+        "morning": null,
+        "afternoon": null,
+        "evening": null,
+        "source": "AKGSMA_DERIVED",
+        "derived_from": "22K916 x 8",
+        "gram_rate": "11615"
+      },
+      "changes": [
+        "Today Rate: Rs.91920 -> Rs.92920"
+      ]
     }
   ],
-  "last_updated": "2026-12-02 13:50:51 IST",
+  "last_updated": "2026-12-02 14:01:06 IST",
   "consecutive_failures": 0
 }
