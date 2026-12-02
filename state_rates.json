@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-02 09:50:55 IST",
+  "last_changed": "2026-12-02 10:50:49 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -79,17 +79,17 @@
     "karnataka": {
       "name": "Karnataka",
       "rate22k": 11490,
-      "rate18k": 9401,
-      "rate24k": 12535,
+      "rate18k": null,
+      "rate24k": 12430,
       "rate22k_8g": 91920,
-      "silver": null,
+      "silver": 155,
       "date": "2026-12-02",
-      "source": "goodreturns",
-      "source_label": "Goodreturns",
-      "source_url": "https://www.goodreturns.in/gold-rates/bangalore.html",
-      "official": false,
+      "source": "ksjf",
+      "source_label": "KSJF (Karnataka board)",
+      "source_url": "https://ksjf.in/",
+      "official": true,
       "stale": false,
-      "last_changed": "2026-12-02 09:40:45 IST"
+      "last_changed": "2026-12-02 10:50:49 IST"
     },
     "telangana": {
       "name": "Telangana",
