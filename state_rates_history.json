@@ -7298,10 +7298,10 @@
     "source": "goodreturns"
    },
    "andhra-pradesh": {
-    "at": "00:31",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:10",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7314,10 +7314,10 @@
     "source": "goodreturns"
    },
    "bihar": {
-    "at": "00:31",
-    "rate18k": 9508,
-    "rate22k": 11620,
-    "rate24k": 12676,
+    "at": "05:10",
+    "rate18k": 9507,
+    "rate22k": 11619,
+    "rate24k": 12675,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7346,18 +7346,18 @@
     "source": "goodreturns"
    },
    "dnh-dd": {
-    "at": "00:31",
-    "rate18k": 9508,
-    "rate22k": 11620,
-    "rate24k": 12676,
+    "at": "05:10",
+    "rate18k": 9507,
+    "rate22k": 11619,
+    "rate24k": 12675,
     "silver": null,
     "source": "goodreturns"
    },
    "goa": {
-    "at": "00:31",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:10",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7394,10 +7394,10 @@
     "source": "goodreturns"
    },
    "jharkhand": {
-    "at": "00:31",
-    "rate18k": 9508,
-    "rate22k": 11620,
-    "rate24k": 12676,
+    "at": "05:10",
+    "rate18k": 9507,
+    "rate22k": 11619,
+    "rate24k": 12675,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7410,10 +7410,10 @@
     "source": "goodreturns"
    },
    "kerala": {
-    "at": "00:07",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:10",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7426,26 +7426,26 @@
     "source": "goodreturns"
    },
    "lakshadweep": {
-    "at": "00:07",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:10",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    },
    "madhya-pradesh": {
-    "at": "00:31",
-    "rate18k": 9508,
-    "rate22k": 11620,
-    "rate24k": 12676,
+    "at": "05:10",
+    "rate18k": 9507,
+    "rate22k": 11619,
+    "rate24k": 12675,
     "silver": null,
     "source": "goodreturns"
    },
    "maharashtra": {
-    "at": "00:31",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:10",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7482,10 +7482,10 @@
     "source": "goodreturns"
    },
    "rajasthan": {
-    "at": "00:31",
-    "rate18k": 9518,
-    "rate22k": 11630,
-    "rate24k": 12686,
+    "at": "05:10",
+    "rate18k": 9517,
+    "rate22k": 11629,
+    "rate24k": 12685,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7498,38 +7498,38 @@
     "source": "goodreturns"
    },
    "telangana": {
-    "at": "00:07",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:10",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    },
    "uttar-pradesh": {
-    "at": "00:31",
-    "rate18k": 9518,
-    "rate22k": 11630,
-    "rate24k": 12686,
+    "at": "05:10",
+    "rate18k": 9517,
+    "rate22k": 11629,
+    "rate24k": 12685,
     "silver": null,
     "source": "goodreturns"
    },
    "uttarakhand": {
-    "at": "00:31",
-    "rate18k": 9518,
-    "rate22k": 11630,
-    "rate24k": 12686,
+    "at": "05:10",
+    "rate18k": 9517,
+    "rate22k": 11629,
+    "rate24k": 12685,
     "silver": null,
     "source": "goodreturns"
    },
    "west-bengal": {
-    "at": "00:31",
-    "rate18k": 9503,
-    "rate22k": 11615,
-    "rate24k": 12671,
+    "at": "05:10",
+    "rate18k": 9502,
+    "rate22k": 11614,
+    "rate24k": 12670,
     "silver": null,
     "source": "goodreturns"
    }
   }
  },
- "updated": "2026-12-03 05:05:39 IST"
+ "updated": "2026-12-03 05:10:49 IST"
 }
