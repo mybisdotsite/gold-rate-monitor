@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-04 05:01:15 IST",
+  "last_changed": "2026-12-04 05:05:44 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -198,10 +198,10 @@
     },
     "madhya-pradesh": {
       "name": "Madhya Pradesh",
-      "rate22k": 11915,
-      "rate18k": 9750,
-      "rate24k": 12993,
-      "rate22k_8g": 95320,
+      "rate22k": 11916,
+      "rate18k": 9751,
+      "rate24k": 12994,
+      "rate22k_8g": 95328,
       "silver": null,
       "date": "2026-12-04",
       "source": "goodreturns",
@@ -209,7 +209,7 @@
       "source_url": "https://www.goodreturns.in/gold-rates/indore.html",
       "official": false,
       "stale": false,
-      "last_changed": "2026-12-04 00:01:08 IST"
+      "last_changed": "2026-12-04 05:05:44 IST"
     },
     "chhattisgarh": {
       "name": "Chhattisgarh",

@@ -7658,10 +7658,10 @@
     "source": "goodreturns"
    },
    "madhya-pradesh": {
-    "at": "00:01",
-    "rate18k": 9750,
-    "rate22k": 11915,
-    "rate24k": 12993,
+    "at": "05:05",
+    "rate18k": 9751,
+    "rate22k": 11916,
+    "rate24k": 12994,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7755,5 +7755,5 @@
    }
   }
  },
- "updated": "2026-12-04 05:01:15 IST"
+ "updated": "2026-12-04 05:05:44 IST"
 }
