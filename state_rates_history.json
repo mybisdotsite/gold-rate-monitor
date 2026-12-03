@@ -1,23 +1,5 @@
 {
  "days": {
-  "2026-10-15": {
-   "kerala": {
-    "at": "09:25",
-    "rate18k": 11060,
-    "rate22k": 13515,
-    "rate24k": null,
-    "silver": 230,
-    "source": "akgsma"
-   },
-   "lakshadweep": {
-    "at": "09:25",
-    "rate18k": 11060,
-    "rate22k": 13515,
-    "rate24k": null,
-    "silver": 230,
-    "source": "akgsma"
-   }
-  },
   "2026-10-17": {
    "kerala": {
     "at": "09:10",
@@ -7529,7 +7511,41 @@
     "silver": null,
     "source": "goodreturns"
    }
+  },
+  "2026-12-04": {
+   "assam": {
+    "at": "00:01",
+    "rate18k": 9745,
+    "rate22k": 11910,
+    "rate24k": 12993,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "chhattisgarh": {
+    "at": "00:01",
+    "rate18k": 9745,
+    "rate22k": 11910,
+    "rate24k": 12993,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "madhya-pradesh": {
+    "at": "00:01",
+    "rate18k": 9750,
+    "rate22k": 11915,
+    "rate24k": 12993,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "north-east": {
+    "at": "00:01",
+    "rate18k": 9745,
+    "rate22k": 11910,
+    "rate24k": 12993,
+    "silver": null,
+    "source": "goodreturns"
+   }
   }
  },
- "updated": "2026-12-03 19:20:46 IST"
+ "updated": "2026-12-04 00:01:08 IST"
 }
