@@ -7530,10 +7530,10 @@
     "source": "goodreturns"
    },
    "assam": {
-    "at": "00:01",
-    "rate18k": 9745,
-    "rate22k": 11910,
-    "rate24k": 12993,
+    "at": "05:10",
+    "rate18k": 9746,
+    "rate22k": 11911,
+    "rate24k": 12994,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7554,10 +7554,10 @@
     "source": "goodreturns"
    },
    "chhattisgarh": {
-    "at": "00:01",
-    "rate18k": 9745,
-    "rate22k": 11910,
-    "rate24k": 12993,
+    "at": "05:10",
+    "rate18k": 9746,
+    "rate22k": 11911,
+    "rate24k": 12994,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7634,10 +7634,10 @@
     "source": "goodreturns"
    },
    "kerala": {
-    "at": "00:05",
-    "rate18k": 9745,
-    "rate22k": 11910,
-    "rate24k": 12993,
+    "at": "05:10",
+    "rate18k": 9746,
+    "rate22k": 11911,
+    "rate24k": 12994,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7650,10 +7650,10 @@
     "source": "goodreturns"
    },
    "lakshadweep": {
-    "at": "00:05",
-    "rate18k": 9745,
-    "rate22k": 11910,
-    "rate24k": 12993,
+    "at": "05:10",
+    "rate18k": 9746,
+    "rate22k": 11911,
+    "rate24k": 12994,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7674,10 +7674,10 @@
     "source": "goodreturns"
    },
    "north-east": {
-    "at": "00:01",
-    "rate18k": 9745,
-    "rate22k": 11910,
-    "rate24k": 12993,
+    "at": "05:10",
+    "rate18k": 9746,
+    "rate22k": 11911,
+    "rate24k": 12994,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7755,5 +7755,5 @@
    }
   }
  },
- "updated": "2026-12-04 05:05:44 IST"
+ "updated": "2026-12-04 05:10:54 IST"
 }
