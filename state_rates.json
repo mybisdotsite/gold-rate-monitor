@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-04 00:25:39 IST",
+  "last_changed": "2026-12-04 00:31:21 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -113,13 +113,13 @@
       "rate24k": 12993,
       "rate22k_8g": 95280,
       "silver": null,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/vijayawada.html",
       "official": false,
-      "stale": true,
-      "last_changed": "2026-12-04 00:01:08 IST"
+      "stale": false,
+      "last_changed": "2026-12-04 00:31:21 IST"
     },
     "maharashtra": {
       "name": "Maharashtra",
@@ -173,13 +173,13 @@
       "rate24k": 12998,
       "rate22k_8g": 95320,
       "silver": null,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/surat.html",
       "official": false,
-      "stale": true,
-      "last_changed": "2026-12-04 00:01:08 IST"
+      "stale": false,
+      "last_changed": "2026-12-04 00:31:21 IST"
     },
     "rajasthan": {
       "name": "Rajasthan",
