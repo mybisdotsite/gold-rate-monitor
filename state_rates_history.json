@@ -7410,9 +7410,9 @@
     "source": "ksjf"
    },
    "kerala": {
-    "at": "09:25",
-    "rate18k": 9620,
-    "rate22k": 11755,
+    "at": "17:01",
+    "rate18k": 9745,
+    "rate22k": 11910,
     "rate24k": null,
     "silver": 175,
     "source": "akgsma"
@@ -7426,9 +7426,9 @@
     "source": "goodreturns"
    },
    "lakshadweep": {
-    "at": "09:25",
-    "rate18k": 9620,
-    "rate22k": 11755,
+    "at": "17:01",
+    "rate18k": 9745,
+    "rate22k": 11910,
     "rate24k": null,
     "silver": 175,
     "source": "akgsma"
@@ -7531,5 +7531,5 @@
    }
   }
  },
- "updated": "2026-12-03 10:31:20 IST"
+ "updated": "2026-12-03 17:01:09 IST"
 }

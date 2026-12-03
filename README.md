@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 03 December 2026, 10:31 AM IST
+### 03 December 2026, 05:01 PM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -22,13 +22,13 @@
 
 | 💰 COMMODITY | 💵 RATE (INR) | 📊 UNIT | 📈 CHANGE |
 |:------------:|:-------------:|:-------:|:---------:|
-| **🥇 GOLD 22K** | **₹ 11,755** | per gram | +₹140 |
-| **🥈 GOLD 18K** | **₹ 9,620** | per gram | +₹140 |
-| **⚪ SILVER 999** | **₹ 175** | per gram | +₹140 |
+| **🥇 GOLD 22K** | **₹ 11,910** | per gram | +₹155 |
+| **🥈 GOLD 18K** | **₹ 9,745** | per gram | +₹155 |
+| **⚪ SILVER 999** | **₹ 175** | per gram | +₹155 |
 
 **📅 Rate Date:** 03/12/2026  
-**🕐 First Tracked:** 2026-05-20 09:35:27 IST  
-**🔄 Last Changed:** 2026-12-02 14:01:06 IST
+**🕐 First Tracked:** 2026-05-20 17:20:36 IST  
+**🔄 Last Changed:** 2026-12-03 09:25:39 IST
 
 </div>
 
@@ -41,11 +41,11 @@
 
 | 💰 MEASUREMENT | 💵 RATE (INR) | 📊 WEIGHT | 📈 CHANGE |
 |:--------------:|:-------------:|:---------:|:---------:|
-| **👑 1 PAVAN** | **₹ 94,040** | 8 grams (22K) | +₹1120 |
+| **👑 1 PAVAN** | **₹ 95,280** | 8 grams (22K) | +₹1240 |
 
 **📅 Rate Date:** 3 December 2026
-**🕐 First Tracked:** 2026-05-16 09:15:28 IST
-**🔄 Last Changed:** 2026-12-02 14:01:06 IST
+**🕐 First Tracked:** 2026-05-18 09:30:51 IST
+**🔄 Last Changed:** 2026-12-03 09:25:39 IST
 
 </div>
 
@@ -58,8 +58,8 @@
 
 | State / UT | 22 ct | 18 ct | 24 ct | Date | Source | Status |
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
-| Kerala | ₹ 11,755 | ₹ 9,620 | — | 2026-12-03 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
-| Lakshadweep | ₹ 11,755 | ₹ 9,620 | — | 2026-12-03 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
+| Kerala | ₹ 11,910 | ₹ 9,745 | — | 2026-12-03 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
+| Lakshadweep | ₹ 11,910 | ₹ 9,745 | — | 2026-12-03 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
 | Tamil Nadu | ₹ 11,755 | ₹ 9,620 | — | 2026-12-03 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
 | Puducherry | ₹ 11,755 | ₹ 9,620 | — | 2026-12-03 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
 | Andaman & Nicobar | ₹ 11,755 | ₹ 9,620 | — | 2026-12-03 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,755 | ₹ 9,618 | ₹ 12,824 | 2026-12-03 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,755 | ₹ 9,618 | ₹ 12,824 | 2026-12-03 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-03 10:31:20 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-03 17:01:09 IST</sub>
 
 </div>
 
