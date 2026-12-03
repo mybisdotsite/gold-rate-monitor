@@ -7290,11 +7290,11 @@
   },
   "2026-12-03": {
    "andaman-nicobar": {
-    "at": "09:35",
-    "rate18k": 9620,
-    "rate22k": 11755,
+    "at": "17:10",
+    "rate18k": 9750,
+    "rate22k": 11900,
     "rate24k": null,
-    "silver": 175,
+    "silver": 180,
     "source": "cwja"
    },
    "andhra-pradesh": {
@@ -7466,11 +7466,11 @@
     "source": "goodreturns"
    },
    "puducherry": {
-    "at": "09:35",
-    "rate18k": 9620,
-    "rate22k": 11755,
+    "at": "17:10",
+    "rate18k": 9750,
+    "rate22k": 11900,
     "rate24k": null,
-    "silver": 175,
+    "silver": 180,
     "source": "cwja"
    },
    "punjab": {
@@ -7490,11 +7490,11 @@
     "source": "goodreturns"
    },
    "tamil-nadu": {
-    "at": "09:35",
-    "rate18k": 9620,
-    "rate22k": 11755,
+    "at": "17:10",
+    "rate18k": 9750,
+    "rate22k": 11900,
     "rate24k": null,
-    "silver": 175,
+    "silver": 180,
     "source": "cwja"
    },
    "telangana": {
@@ -7531,5 +7531,5 @@
    }
   }
  },
- "updated": "2026-12-03 17:01:09 IST"
+ "updated": "2026-12-03 17:10:50 IST"
 }
