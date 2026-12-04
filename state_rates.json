@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-05 05:01:16 IST",
+  "last_changed": "2026-12-05 05:05:42 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -108,10 +108,10 @@
     },
     "andhra-pradesh": {
       "name": "Andhra Pradesh",
-      "rate22k": 11655,
-      "rate18k": 9536,
-      "rate24k": 12715,
-      "rate22k_8g": 93240,
+      "rate22k": 11654,
+      "rate18k": 9535,
+      "rate24k": 12714,
+      "rate22k_8g": 93232,
       "silver": null,
       "date": "2026-12-05",
       "source": "goodreturns",
@@ -119,7 +119,7 @@
       "source_url": "https://www.goodreturns.in/gold-rates/vijayawada.html",
       "official": false,
       "stale": false,
-      "last_changed": "2026-12-05 00:20:46 IST"
+      "last_changed": "2026-12-05 05:05:42 IST"
     },
     "maharashtra": {
       "name": "Maharashtra",
@@ -168,10 +168,10 @@
     },
     "dnh-dd": {
       "name": "Dadra Nagar Haveli & Daman Diu",
-      "rate22k": 11660,
-      "rate18k": 9541,
-      "rate24k": 12720,
-      "rate22k_8g": 93280,
+      "rate22k": 11659,
+      "rate18k": 9540,
+      "rate24k": 12719,
+      "rate22k_8g": 93272,
       "silver": null,
       "date": "2026-12-05",
       "source": "goodreturns",
@@ -179,7 +179,7 @@
       "source_url": "https://www.goodreturns.in/gold-rates/surat.html",
       "official": false,
       "stale": false,
-      "last_changed": "2026-12-05 00:20:46 IST"
+      "last_changed": "2026-12-05 05:05:42 IST"
     },
     "rajasthan": {
       "name": "Rajasthan",
@@ -363,10 +363,10 @@
     },
     "bihar": {
       "name": "Bihar",
-      "rate22k": 11660,
-      "rate18k": 9541,
-      "rate24k": 12720,
-      "rate22k_8g": 93280,
+      "rate22k": 11659,
+      "rate18k": 9540,
+      "rate24k": 12719,
+      "rate22k_8g": 93272,
       "silver": null,
       "date": "2026-12-05",
       "source": "goodreturns",
@@ -374,14 +374,14 @@
       "source_url": "https://www.goodreturns.in/gold-rates/patna.html",
       "official": false,
       "stale": false,
-      "last_changed": "2026-12-05 00:20:46 IST"
+      "last_changed": "2026-12-05 05:05:42 IST"
     },
     "jharkhand": {
       "name": "Jharkhand",
-      "rate22k": 11660,
-      "rate18k": 9541,
-      "rate24k": 12720,
-      "rate22k_8g": 93280,
+      "rate22k": 11659,
+      "rate18k": 9540,
+      "rate24k": 12719,
+      "rate22k_8g": 93272,
       "silver": null,
       "date": "2026-12-05",
       "source": "goodreturns",
@@ -389,7 +389,7 @@
       "source_url": "https://www.goodreturns.in/gold-rates/patna.html",
       "official": false,
       "stale": false,
-      "last_changed": "2026-12-05 00:20:46 IST"
+      "last_changed": "2026-12-05 05:05:42 IST"
     },
     "west-bengal": {
       "name": "West Bengal",

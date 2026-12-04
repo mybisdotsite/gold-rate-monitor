@@ -7746,10 +7746,10 @@
     "source": "goodreturns"
    },
    "andhra-pradesh": {
-    "at": "00:20",
-    "rate18k": 9536,
-    "rate22k": 11655,
-    "rate24k": 12715,
+    "at": "05:05",
+    "rate18k": 9535,
+    "rate22k": 11654,
+    "rate24k": 12714,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7762,10 +7762,10 @@
     "source": "goodreturns"
    },
    "bihar": {
-    "at": "00:20",
-    "rate18k": 9541,
-    "rate22k": 11660,
-    "rate24k": 12720,
+    "at": "05:05",
+    "rate18k": 9540,
+    "rate22k": 11659,
+    "rate24k": 12719,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7794,10 +7794,10 @@
     "source": "goodreturns"
    },
    "dnh-dd": {
-    "at": "00:20",
-    "rate18k": 9541,
-    "rate22k": 11660,
-    "rate24k": 12720,
+    "at": "05:05",
+    "rate18k": 9540,
+    "rate22k": 11659,
+    "rate24k": 12719,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7842,10 +7842,10 @@
     "source": "goodreturns"
    },
    "jharkhand": {
-    "at": "00:20",
-    "rate18k": 9541,
-    "rate22k": 11660,
-    "rate24k": 12720,
+    "at": "05:05",
+    "rate18k": 9540,
+    "rate22k": 11659,
+    "rate24k": 12719,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7979,5 +7979,5 @@
    }
   }
  },
- "updated": "2026-12-05 05:01:16 IST"
+ "updated": "2026-12-05 05:05:42 IST"
 }
