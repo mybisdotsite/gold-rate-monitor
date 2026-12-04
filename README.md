@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 04 December 2026, 02:15 PM IST
+### 04 December 2026, 04:16 PM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -60,9 +60,9 @@
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
 | Kerala | ₹ 11,655 | ₹ 9,540 | — | 2026-12-04 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
 | Lakshadweep | ₹ 11,655 | ₹ 9,540 | — | 2026-12-04 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
-| Tamil Nadu | ₹ 11,800 | ₹ 9,655 | — | 2026-12-04 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
-| Puducherry | ₹ 11,800 | ₹ 9,655 | — | 2026-12-04 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
-| Andaman & Nicobar | ₹ 11,800 | ₹ 9,655 | — | 2026-12-04 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
+| Tamil Nadu | ₹ 11,655 | ₹ 9,540 | — | 2026-12-04 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
+| Puducherry | ₹ 11,655 | ₹ 9,540 | — | 2026-12-04 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
+| Andaman & Nicobar | ₹ 11,655 | ₹ 9,540 | — | 2026-12-04 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
 | Karnataka | ₹ 11,800 | — | ₹ 12,665 | 2026-12-04 | 🏛️ [KSJF (Karnataka board)](https://ksjf.in/) | 🟢 |
 | Telangana | ₹ 11,655 | ₹ 9,536 | ₹ 12,715 | 2026-12-04 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
 | Andhra Pradesh | ₹ 11,655 | ₹ 9,536 | ₹ 12,715 | 2026-12-04 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,655 | ₹ 9,536 | ₹ 12,715 | 2026-12-04 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,655 | ₹ 9,536 | ₹ 12,715 | 2026-12-04 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-04 14:15:45 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-04 16:16:03 IST</sub>
 
 </div>
 
