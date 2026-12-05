@@ -7969,6 +7969,14 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "andhra-pradesh": {
+    "at": "00:31",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "assam": {
     "at": "00:15",
     "rate18k": 9900,
@@ -8145,6 +8153,14 @@
     "silver": null,
     "source": "goodreturns"
    },
+   "rajasthan": {
+    "at": "00:31",
+    "rate18k": 9915,
+    "rate22k": 12115,
+    "rate24k": 13215,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "tamil-nadu": {
     "at": "00:25",
     "rate18k": 9900,
@@ -8187,5 +8203,5 @@
    }
   }
  },
- "updated": "2026-12-06 00:25:37 IST"
+ "updated": "2026-12-06 00:31:15 IST"
 }
