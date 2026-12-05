@@ -7961,11 +7961,27 @@
    }
   },
   "2026-12-06": {
+   "bihar": {
+    "at": "00:05",
+    "rate18k": 9905,
+    "rate22k": 12105,
+    "rate24k": 13205,
+    "silver": null,
+    "source": "goodreturns"
+   },
    "chandigarh": {
     "at": "00:01",
     "rate18k": 9915,
     "rate22k": 12115,
     "rate24k": 13215,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "chhattisgarh": {
+    "at": "00:05",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
     "silver": null,
     "source": "goodreturns"
    },
@@ -7990,6 +8006,22 @@
     "rate18k": 9915,
     "rate22k": 12115,
     "rate24k": 13215,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "jharkhand": {
+    "at": "00:05",
+    "rate18k": 9905,
+    "rate22k": 12105,
+    "rate24k": 13205,
+    "silver": null,
+    "source": "goodreturns"
+   },
+   "madhya-pradesh": {
+    "at": "00:05",
+    "rate18k": 9905,
+    "rate22k": 12105,
+    "rate24k": 13205,
     "silver": null,
     "source": "goodreturns"
    },
@@ -8027,5 +8059,5 @@
    }
   }
  },
- "updated": "2026-12-06 00:01:04 IST"
+ "updated": "2026-12-06 00:05:39 IST"
 }
