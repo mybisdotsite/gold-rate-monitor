@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 06 December 2026, 12:15 AM IST
+### 06 December 2026, 12:25 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -60,36 +60,36 @@
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
 | Kerala | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
 | Lakshadweep | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
-| Tamil Nadu | ₹ 12,100 | ₹ 9,905 | — | 2026-12-05 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | ⏳ stale |
-| Puducherry | ₹ 12,100 | ₹ 9,905 | — | 2026-12-05 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | ⏳ stale |
-| Andaman & Nicobar | ₹ 12,100 | ₹ 9,905 | — | 2026-12-05 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | ⏳ stale |
-| Karnataka | ₹ 12,100 | — | ₹ 12,920 | 2026-12-05 | 🏛️ [KSJF (Karnataka board)](https://ksjf.in/) | ⏳ stale |
-| Telangana | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | ⏳ stale |
+| Tamil Nadu | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Puducherry | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Andaman & Nicobar | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Karnataka | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
+| Telangana | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
 | Andhra Pradesh | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | ⏳ stale |
-| Maharashtra | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | ⏳ stale |
-| Goa | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | ⏳ stale |
-| Gujarat | ₹ 12,105 | ₹ 9,905 | ₹ 13,205 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/ahmedabad.html) | ⏳ stale |
+| Maharashtra | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
+| Goa | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
+| Gujarat | ₹ 12,105 | ₹ 9,905 | ₹ 13,205 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/ahmedabad.html) | 🟢 |
 | Dadra Nagar Haveli & Daman Diu | ₹ 12,105 | ₹ 9,905 | ₹ 13,205 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/surat.html) | 🟢 |
 | Rajasthan | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/jaipur.html) | ⏳ stale |
 | Madhya Pradesh | ₹ 12,105 | ₹ 9,905 | ₹ 13,205 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/indore.html) | 🟢 |
 | Chhattisgarh | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/raipur.html) | 🟢 |
-| Delhi | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | ⏳ stale |
+| Delhi | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
 | Uttar Pradesh | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
 | Uttarakhand | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
 | Punjab | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
 | Haryana | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
 | Chandigarh | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
 | Himachal Pradesh | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
-| Jammu & Kashmir | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | ⏳ stale |
-| Ladakh | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | ⏳ stale |
+| Jammu & Kashmir | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
+| Ladakh | ₹ 12,115 | ₹ 9,915 | ₹ 13,215 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
 | Bihar | ₹ 12,105 | ₹ 9,905 | ₹ 13,205 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
 | Jharkhand | ₹ 12,105 | ₹ 9,905 | ₹ 13,205 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
 | West Bengal | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kolkata.html) | 🟢 |
-| Odisha | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-05 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bhubaneswar.html) | ⏳ stale |
+| Odisha | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bhubaneswar.html) | 🟢 |
 | Assam | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 12,100 | ₹ 9,900 | ₹ 13,200 | 2026-12-06 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-06 00:15:47 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-06 00:25:37 IST</sub>
 
 </div>
 
