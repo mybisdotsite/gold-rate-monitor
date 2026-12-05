@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 05 December 2026, 05:20 AM IST
+### 05 December 2026, 09:15 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -15,37 +15,37 @@
 
 </div>
 
-## 🏆 **AKGSMA** 📉
+## 🏆 **AKGSMA** 📈
 #### All Kerala Gold & Silver Merchants Association
 
 <div align="center">
 
 | 💰 COMMODITY | 💵 RATE (INR) | 📊 UNIT | 📈 CHANGE |
 |:------------:|:-------------:|:-------:|:---------:|
-| **🥇 GOLD 22K** | **₹ 11,655** | per gram | -₹145 |
-| **🥈 GOLD 18K** | **₹ 9,540** | per gram | -₹145 |
-| **⚪ SILVER 999** | **₹ 175** | per gram | -₹145 |
+| **🥇 GOLD 22K** | **₹ 12,100** | per gram | +₹445 |
+| **🥈 GOLD 18K** | **₹ 9,905** | per gram | +₹445 |
+| **⚪ SILVER 999** | **₹ 175** | per gram | +₹445 |
 
-**📅 Rate Date:** 04/12/2026  
-**🕐 First Tracked:** 2026-05-22 09:25:22 IST  
-**🔄 Last Changed:** 2026-12-04 09:20:50 IST
+**📅 Rate Date:** 05/12/2026  
+**🕐 First Tracked:** 2026-05-23 09:20:31 IST  
+**🔄 Last Changed:** 2026-12-04 14:01:03 IST
 
 </div>
 
 ---
 
-## 🌴 **KERALA GOLD** 📉
+## 🌴 **KERALA GOLD** 📈
 #### Traditional Pavan Rate
 
 <div align="center">
 
 | 💰 MEASUREMENT | 💵 RATE (INR) | 📊 WEIGHT | 📈 CHANGE |
 |:--------------:|:-------------:|:---------:|:---------:|
-| **👑 1 PAVAN** | **₹ 93,240** | 8 grams (22K) | -₹1160 |
+| **👑 1 PAVAN** | **₹ 96,800** | 8 grams (22K) | +₹3560 |
 
-**📅 Rate Date:** 4 December 2026
-**🕐 First Tracked:** 2026-05-20 09:35:27 IST
-**🔄 Last Changed:** 2026-12-04 09:20:50 IST
+**📅 Rate Date:** 5 December 2026
+**🕐 First Tracked:** 2026-05-20 17:20:36 IST
+**🔄 Last Changed:** 2026-12-04 14:01:03 IST
 
 </div>
 
@@ -102,8 +102,8 @@
 
 | Source | Total Updates | Trend | Status |
 |:------:|:-------------:|:-----:|:------:|
-| **AKGSMA** | 200 records | 📉 | 🟢 Live |
-| **Kerala Gold** | 200 records | 📉 | 🟢 Live |
+| **AKGSMA** | 200 records | 📈 | 🟢 Live |
+| **Kerala Gold** | 200 records | 📈 | 🟢 Live |
 
 ---
 
