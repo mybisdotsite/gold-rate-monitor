@@ -8217,6 +8217,14 @@
     "silver": 175,
     "source": "goodreturns"
    },
+   "gujarat": {
+    "at": "00:15",
+    "rate18k": 9905,
+    "rate22k": 12105,
+    "rate24k": 13205,
+    "silver": 175,
+    "source": "goodreturns"
+   },
    "jammu-kashmir": {
     "at": "00:11",
     "rate18k": 9915,
@@ -8265,11 +8273,27 @@
     "silver": 175,
     "source": "goodreturns"
    },
+   "odisha": {
+    "at": "00:15",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
    "puducherry": {
     "at": "00:11",
     "rate18k": 9900,
     "rate22k": 12100,
     "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "rajasthan": {
+    "at": "00:15",
+    "rate18k": 9915,
+    "rate22k": 12115,
+    "rate24k": 13215,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -8288,8 +8312,16 @@
     "rate24k": 13200,
     "silver": 175,
     "source": "goodreturns"
+   },
+   "west-bengal": {
+    "at": "00:15",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
    }
   }
  },
- "updated": "2026-12-07 00:11:00 IST"
+ "updated": "2026-12-07 00:15:50 IST"
 }
