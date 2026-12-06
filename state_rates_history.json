@@ -1,23 +1,5 @@
 {
  "days": {
-  "2026-10-20": {
-   "kerala": {
-    "at": "14:10",
-    "rate18k": 10970,
-    "rate22k": 13390,
-    "rate24k": null,
-    "silver": 230,
-    "source": "akgsma"
-   },
-   "lakshadweep": {
-    "at": "14:10",
-    "rate18k": 10970,
-    "rate22k": 13390,
-    "rate24k": null,
-    "silver": 230,
-    "source": "akgsma"
-   }
-  },
   "2026-10-22": {
    "kerala": {
     "at": "09:25",
@@ -8201,7 +8183,25 @@
     "silver": 175,
     "source": "goodreturns"
    }
+  },
+  "2026-12-07": {
+   "kerala": {
+    "at": "00:01",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "lakshadweep": {
+    "at": "00:01",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   }
   }
  },
- "updated": "2026-12-06 14:45:47 IST"
+ "updated": "2026-12-07 00:01:14 IST"
 }
