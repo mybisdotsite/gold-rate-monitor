@@ -8185,8 +8185,48 @@
    }
   },
   "2026-12-07": {
+   "andaman-nicobar": {
+    "at": "00:11",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
    "chhattisgarh": {
     "at": "00:05",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "delhi": {
+    "at": "00:11",
+    "rate18k": 9915,
+    "rate22k": 12115,
+    "rate24k": 13215,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "goa": {
+    "at": "00:11",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "jammu-kashmir": {
+    "at": "00:11",
+    "rate18k": 9915,
+    "rate22k": 12115,
+    "rate24k": 13215,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "karnataka": {
+    "at": "00:11",
     "rate18k": 9900,
     "rate22k": 12100,
     "rate24k": 13200,
@@ -8201,8 +8241,48 @@
     "silver": 175,
     "source": "goodreturns"
    },
+   "ladakh": {
+    "at": "00:11",
+    "rate18k": 9915,
+    "rate22k": 12115,
+    "rate24k": 13215,
+    "silver": 175,
+    "source": "goodreturns"
+   },
    "lakshadweep": {
     "at": "00:01",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "maharashtra": {
+    "at": "00:11",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "puducherry": {
+    "at": "00:11",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "tamil-nadu": {
+    "at": "00:11",
+    "rate18k": 9900,
+    "rate22k": 12100,
+    "rate24k": 13200,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "telangana": {
+    "at": "00:11",
     "rate18k": 9900,
     "rate22k": 12100,
     "rate24k": 13200,
@@ -8211,5 +8291,5 @@
    }
   }
  },
- "updated": "2026-12-07 00:05:38 IST"
+ "updated": "2026-12-07 00:11:00 IST"
 }
