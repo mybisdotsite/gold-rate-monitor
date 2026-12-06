@@ -250,6 +250,16 @@ def parse_groww(html):
     return parse_rate_sentence(html, r"Last updated:\s*(?:<!-- -->)?\s*(\d{1,2}) (\w{3}) (\d{4})")
 
 
+def parse_goodreturns_silver(html):
+    """Goodreturns silver page: 'The price of silver in Mumbai today is ₹175 per gram'."""
+    t = page_text(html)
+    g = re.search(r"price of silver in [\w .]+? today is ₹\s?([\d,]+(?:\.\d+)?) per gram", t)
+    if not g:
+        return None
+    d = re.search(r"<title>[^<]*? on (\d{1,2}) (\w+) (\d{4})", html)
+    return {"date": date_from_dmy(*d.groups()) if d else None, "silver": to_int(g.group(1))}
+
+
 def parse_kalyan(html):
     """Kalyan quotes per 10g: '₹ 130900 10g of 22K Gold'."""
     t = page_text(html)
@@ -322,6 +332,21 @@ class SourceReader:
 
         self.cache[cache_key] = reading
         return reading
+
+    def silver(self, city):
+        """Today's silver per gram in this city (Goodreturns silver page), or None."""
+        cache_key = ("goodreturns-silver", city)
+        if cache_key not in self.cache:
+            html = fetch_html(f"https://www.goodreturns.in/silver-rates/{city}.html")
+            time.sleep(REQUEST_GAP_SECONDS)
+            reading = None
+            if html:
+                try:
+                    reading = parse_goodreturns_silver(html)
+                except Exception as e:
+                    log(f"Parse error silver/{city}: {str(e)[:80]}")
+            self.cache[cache_key] = reading
+        return self.cache[cache_key]
 
     def _from_akgsma(self):
         """Reuse this run's AKGSMA reading instead of fetching it twice."""
@@ -405,6 +430,38 @@ def load_previous():
 
 
 RATE_FIELDS = ["rate22k", "rate18k", "rate24k", "silver", "date", "source", "stale"]
+
+# Silver per gram moves a few rupees a day; anything further from the last value is a bad read.
+MAX_SILVER_MOVE = 0.15
+
+
+def pick_silver(chain, reader, reading, today, prev):
+    """
+    Silver for a state, best first:
+      1. the board's own silver, when its reading is today's;
+      2. Goodreturns' silver page for the state's city, dated today (every state has one; boards
+         publish late morning, so this also covers the morning before them);
+      3. the board's older silver, or the last silver we had (carried forward, marked stale).
+    Returns (silver, source, stale) or (None, None, None).
+    """
+    prev_silver = prev.get("silver")
+
+    def plausible(value):
+        return value and value > 0 and (not prev_silver or abs(value - prev_silver) <= prev_silver * MAX_SILVER_MOVE)
+
+    own = reading.get("silver") if reading else None
+    if own and reading.get("date") == today and plausible(own):
+        return own, "board", False
+    city = next((c for k, c in chain if k == "goodreturns"), None)
+    if city:
+        page = reader.silver(city)
+        if page and page.get("date") == today and plausible(page.get("silver")):
+            return page["silver"], "goodreturns", False
+    if own and plausible(own):
+        return own, "board", True
+    if prev_silver:
+        return prev_silver, prev.get("silver_source") or "previous", True
+    return None, None, None
 
 # States whose 22K moved to a fresh, today-dated value in the last run(). The workflow sends
 # these to the webapp, which makes Starter shops' posters for them right away.
@@ -502,6 +559,8 @@ def run(akgsma_rates=None):
                 "official": key in OFFICIAL_SOURCES,
                 "stale": stale,
             }
+            silver, silver_source, silver_stale = pick_silver(chain, reader, reading, today, prev)
+            entry.update(silver=silver, silver_source=silver_source, silver_stale=silver_stale)
         elif prev:
             log(f"{name}: no source readable, keeping previous value")
             entry = dict(prev, stale=True)
