@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-08 00:20:45 IST",
+  "last_changed": "2026-12-08 00:25:37 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -151,7 +151,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-08 00:01:07 IST"
     },
     "goa": {
@@ -168,7 +168,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-08 00:01:07 IST"
     },
     "gujarat": {
@@ -185,7 +185,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-08 00:20:45 IST"
     },
     "dnh-dd": {
@@ -450,15 +450,15 @@
       "rate24k": 13086,
       "rate22k_8g": 95960,
       "silver": 175,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/kolkata.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-08 00:01:07 IST"
+      "last_changed": "2026-12-08 00:25:37 IST"
     },
     "odisha": {
       "name": "Odisha",
