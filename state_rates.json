@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-08 00:10:54 IST",
+  "last_changed": "2026-12-08 00:15:51 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -202,7 +202,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-08 00:01:07 IST"
     },
     "rajasthan": {
@@ -246,15 +246,15 @@
       "rate24k": 13086,
       "rate22k_8g": 95960,
       "silver": 175,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/raipur.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-08 00:01:07 IST"
+      "last_changed": "2026-12-08 00:15:51 IST"
     },
     "delhi": {
       "name": "Delhi",
@@ -484,15 +484,15 @@
       "rate24k": 13086,
       "rate22k_8g": 95960,
       "silver": 175,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/guwahati.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
-      "last_changed": "2026-12-08 00:01:07 IST"
+      "silver_stale": false,
+      "last_changed": "2026-12-08 00:15:51 IST"
     },
     "north-east": {
       "name": "Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura",
@@ -501,15 +501,15 @@
       "rate24k": 13086,
       "rate22k_8g": 95960,
       "silver": 175,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/guwahati.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
-      "last_changed": "2026-12-08 00:01:07 IST"
+      "silver_stale": false,
+      "last_changed": "2026-12-08 00:15:51 IST"
     }
   }
 }
