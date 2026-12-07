@@ -8409,11 +8409,43 @@
    }
   },
   "2026-12-08": {
+   "andhra-pradesh": {
+    "at": "00:05",
+    "rate18k": 9814,
+    "rate22k": 11995,
+    "rate24k": 13086,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "bihar": {
+    "at": "00:05",
+    "rate18k": 9819,
+    "rate22k": 12000,
+    "rate24k": 13091,
+    "silver": 175,
+    "source": "goodreturns"
+   },
    "goa": {
     "at": "00:01",
     "rate18k": 9814,
     "rate22k": 11995,
     "rate24k": 13086,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "jharkhand": {
+    "at": "00:05",
+    "rate18k": 9819,
+    "rate22k": 12000,
+    "rate24k": 13091,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "madhya-pradesh": {
+    "at": "00:05",
+    "rate18k": 9819,
+    "rate22k": 12000,
+    "rate24k": 13091,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -8451,5 +8483,5 @@
    }
   }
  },
- "updated": "2026-12-08 00:01:07 IST"
+ "updated": "2026-12-08 00:05:37 IST"
 }
