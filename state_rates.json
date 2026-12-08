@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-09 00:01:05 IST",
+  "last_changed": "2026-12-09 00:05:42 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -236,7 +236,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-09 00:01:05 IST"
     },
     "chhattisgarh": {
@@ -321,7 +321,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-09 00:01:05 IST"
     },
     "haryana": {
@@ -338,7 +338,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-09 00:01:05 IST"
     },
     "chandigarh": {
@@ -355,7 +355,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-09 00:01:05 IST"
     },
     "himachal-pradesh": {
@@ -372,7 +372,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-09 00:01:05 IST"
     },
     "jammu-kashmir": {
@@ -423,7 +423,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-09 00:01:05 IST"
     },
     "jharkhand": {
@@ -440,7 +440,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-09 00:01:05 IST"
     },
     "west-bengal": {
@@ -474,7 +474,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-09 00:01:05 IST"
     },
     "assam": {
@@ -484,15 +484,15 @@
       "rate24k": 13102,
       "rate22k_8g": 96080,
       "silver": 175,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/guwahati.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-09 00:01:05 IST"
+      "last_changed": "2026-12-09 00:05:42 IST"
     },
     "north-east": {
       "name": "Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura",
@@ -501,15 +501,15 @@
       "rate24k": 13102,
       "rate22k_8g": 96080,
       "silver": 175,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/guwahati.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-09 00:01:05 IST"
+      "last_changed": "2026-12-09 00:05:42 IST"
     }
   }
 }
