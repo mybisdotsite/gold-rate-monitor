@@ -1,23 +1,5 @@
 {
  "days": {
-  "2026-10-23": {
-   "kerala": {
-    "at": "09:25",
-    "rate18k": 10690,
-    "rate22k": 13060,
-    "rate24k": null,
-    "silver": 220,
-    "source": "akgsma"
-   },
-   "lakshadweep": {
-    "at": "09:25",
-    "rate18k": 10690,
-    "rate22k": 13060,
-    "rate24k": null,
-    "silver": 220,
-    "source": "akgsma"
-   }
-  },
   "2026-10-24": {
    "kerala": {
     "at": "09:10",
@@ -8649,7 +8631,41 @@
     "silver": 175,
     "source": "goodreturns"
    }
+  },
+  "2026-12-09": {
+   "chandigarh": {
+    "at": "00:01",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "haryana": {
+    "at": "00:01",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "himachal-pradesh": {
+    "at": "00:01",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "punjab": {
+    "at": "00:01",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 175,
+    "source": "goodreturns"
+   }
   }
  },
- "updated": "2026-12-08 13:05:37 IST"
+ "updated": "2026-12-09 00:01:05 IST"
 }
