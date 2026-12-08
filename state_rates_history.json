@@ -8641,6 +8641,14 @@
     "silver": 175,
     "source": "goodreturns"
    },
+   "andhra-pradesh": {
+    "at": "00:25",
+    "rate18k": 9827,
+    "rate22k": 12010,
+    "rate24k": 13102,
+    "silver": 175,
+    "source": "goodreturns"
+   },
    "assam": {
     "at": "00:05",
     "rate18k": 9827,
@@ -8670,6 +8678,14 @@
     "rate18k": 9842,
     "rate22k": 12025,
     "rate24k": 13117,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "dnh-dd": {
+    "at": "00:25",
+    "rate18k": 9832,
+    "rate22k": 12015,
+    "rate24k": 13107,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -8745,6 +8761,14 @@
     "silver": 175,
     "source": "goodreturns"
    },
+   "madhya-pradesh": {
+    "at": "00:25",
+    "rate18k": 9832,
+    "rate22k": 12015,
+    "rate24k": 13107,
+    "silver": 175,
+    "source": "goodreturns"
+   },
    "maharashtra": {
     "at": "00:10",
     "rate18k": 9827,
@@ -8755,6 +8779,14 @@
    },
    "north-east": {
     "at": "00:05",
+    "rate18k": 9827,
+    "rate22k": 12010,
+    "rate24k": 13102,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "odisha": {
+    "at": "00:25",
     "rate18k": 9827,
     "rate22k": 12010,
     "rate24k": 13102,
@@ -8777,6 +8809,14 @@
     "silver": 175,
     "source": "goodreturns"
    },
+   "rajasthan": {
+    "at": "00:25",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 175,
+    "source": "goodreturns"
+   },
    "tamil-nadu": {
     "at": "00:10",
     "rate18k": 9825,
@@ -8792,8 +8832,32 @@
     "rate24k": 13102,
     "silver": 175,
     "source": "goodreturns"
+   },
+   "uttar-pradesh": {
+    "at": "00:25",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "uttarakhand": {
+    "at": "00:25",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "west-bengal": {
+    "at": "00:25",
+    "rate18k": 9827,
+    "rate22k": 12010,
+    "rate24k": 13102,
+    "silver": 175,
+    "source": "goodreturns"
    }
   }
  },
- "updated": "2026-12-09 00:20:47 IST"
+ "updated": "2026-12-09 00:25:37 IST"
 }
