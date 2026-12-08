@@ -8657,6 +8657,14 @@
     "silver": 175,
     "source": "goodreturns"
    },
+   "bihar": {
+    "at": "00:31",
+    "rate18k": 9832,
+    "rate22k": 12015,
+    "rate24k": 13107,
+    "silver": 175,
+    "source": "goodreturns"
+   },
    "chandigarh": {
     "at": "00:01",
     "rate18k": 9842,
@@ -8726,6 +8734,14 @@
     "rate18k": 9842,
     "rate22k": 12025,
     "rate24k": 13117,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "jharkhand": {
+    "at": "00:31",
+    "rate18k": 9832,
+    "rate22k": 12015,
+    "rate24k": 13107,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -8859,5 +8875,5 @@
    }
   }
  },
- "updated": "2026-12-09 00:25:37 IST"
+ "updated": "2026-12-09 00:31:18 IST"
 }
