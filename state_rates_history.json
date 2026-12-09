@@ -1,23 +1,5 @@
 {
  "days": {
-  "2026-10-24": {
-   "kerala": {
-    "at": "09:10",
-    "rate18k": 10695,
-    "rate22k": 13070,
-    "rate24k": null,
-    "silver": 220,
-    "source": "akgsma"
-   },
-   "lakshadweep": {
-    "at": "09:10",
-    "rate18k": 10695,
-    "rate22k": 13070,
-    "rate24k": null,
-    "silver": 220,
-    "source": "akgsma"
-   }
-  },
   "2026-10-26": {
    "kerala": {
     "at": "09:25",
@@ -8873,7 +8855,25 @@
     "silver": 170,
     "source": "goodreturns"
    }
+  },
+  "2026-12-10": {
+   "uttar-pradesh": {
+    "at": "00:01",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "uttarakhand": {
+    "at": "00:01",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 170,
+    "source": "goodreturns"
+   }
   }
  },
- "updated": "2026-12-09 11:05:37 IST"
+ "updated": "2026-12-10 00:01:10 IST"
 }
