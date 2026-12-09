@@ -8857,6 +8857,38 @@
    }
   },
   "2026-12-10": {
+   "dnh-dd": {
+    "at": "00:05",
+    "rate18k": 9832,
+    "rate22k": 12015,
+    "rate24k": 13107,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "kerala": {
+    "at": "00:05",
+    "rate18k": 9827,
+    "rate22k": 12010,
+    "rate24k": 13102,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "lakshadweep": {
+    "at": "00:05",
+    "rate18k": 9827,
+    "rate22k": 12010,
+    "rate24k": 13102,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "rajasthan": {
+    "at": "00:05",
+    "rate18k": 9842,
+    "rate22k": 12025,
+    "rate24k": 13117,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "uttar-pradesh": {
     "at": "00:01",
     "rate18k": 9842,
@@ -8875,5 +8907,5 @@
    }
   }
  },
- "updated": "2026-12-10 00:01:10 IST"
+ "updated": "2026-12-10 00:05:43 IST"
 }
