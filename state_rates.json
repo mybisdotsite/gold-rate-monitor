@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-11 00:10:54 IST",
+  "last_changed": "2026-12-11 00:15:53 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -14,8 +14,8 @@
       "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
+      "silver_source": "goodreturns",
+      "silver_stale": false,
       "last_changed": "2026-12-11 00:10:54 IST"
     },
     "lakshadweep": {
@@ -31,8 +31,8 @@
       "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
+      "silver_source": "goodreturns",
+      "silver_stale": false,
       "last_changed": "2026-12-11 00:10:54 IST"
     },
     "tamil-nadu": {
@@ -89,19 +89,19 @@
     "karnataka": {
       "name": "Karnataka",
       "rate22k": 12025,
-      "rate18k": null,
-      "rate24k": 13070,
+      "rate18k": 9839,
+      "rate24k": 13118,
       "rate22k_8g": 96200,
       "silver": 162,
-      "date": "2026-12-10",
-      "source": "ksjf",
-      "source_label": "KSJF (Karnataka board)",
-      "source_url": "https://ksjf.in/",
-      "official": true,
-      "stale": true,
+      "date": "2026-12-11",
+      "source": "goodreturns",
+      "source_label": "Goodreturns",
+      "source_url": "https://www.goodreturns.in/gold-rates/bangalore.html",
+      "official": false,
+      "stale": false,
       "silver_source": "board",
       "silver_stale": true,
-      "last_changed": "2026-12-11 00:01:14 IST"
+      "last_changed": "2026-12-11 00:15:53 IST"
     },
     "telangana": {
       "name": "Telangana",
@@ -253,7 +253,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-11 00:01:14 IST"
     },
     "delhi": {
