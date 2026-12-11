@@ -9321,6 +9321,14 @@
     "silver": 175,
     "source": "goodreturns"
    },
+   "assam": {
+    "at": "00:25",
+    "rate18k": 9638,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "bihar": {
     "at": "00:15",
     "rate18k": 9643,
@@ -9334,6 +9342,14 @@
     "rate18k": 9653,
     "rate22k": 11795,
     "rate24k": 12866,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "chhattisgarh": {
+    "at": "00:25",
+    "rate18k": 9638,
+    "rate22k": 11780,
+    "rate24k": 12851,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9410,11 +9426,11 @@
     "source": "goodreturns"
    },
    "kerala": {
-    "at": "00:20",
+    "at": "00:25",
     "rate18k": 9638,
     "rate22k": 11780,
     "rate24k": 12851,
-    "silver": 170,
+    "silver": 175,
     "source": "goodreturns"
    },
    "ladakh": {
@@ -9426,11 +9442,11 @@
     "source": "goodreturns"
    },
    "lakshadweep": {
-    "at": "00:20",
+    "at": "00:25",
     "rate18k": 9638,
     "rate22k": 11780,
     "rate24k": 12851,
-    "silver": 170,
+    "silver": 175,
     "source": "goodreturns"
    },
    "madhya-pradesh": {
@@ -9447,6 +9463,14 @@
     "rate22k": 11780,
     "rate24k": 12851,
     "silver": 175,
+    "source": "goodreturns"
+   },
+   "north-east": {
+    "at": "00:25",
+    "rate18k": 9638,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 170,
     "source": "goodreturns"
    },
    "odisha": {
@@ -9523,5 +9547,5 @@
    }
   }
  },
- "updated": "2026-12-12 00:20:50 IST"
+ "updated": "2026-12-12 00:25:37 IST"
 }
