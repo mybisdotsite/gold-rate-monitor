@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 12 December 2026, 12:15 AM IST
+### 12 December 2026, 12:20 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -58,8 +58,8 @@
 
 | State / UT | 22 ct | 18 ct | 24 ct | Date | Source | Status |
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
-| Kerala | ₹ 11,780 | ₹ 9,640 | — | 2026-12-11 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | ⏳ stale |
-| Lakshadweep | ₹ 11,780 | ₹ 9,640 | — | 2026-12-11 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | ⏳ stale |
+| Kerala | ₹ 11,780 | ₹ 9,638 | ₹ 12,851 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
+| Lakshadweep | ₹ 11,780 | ₹ 9,638 | ₹ 12,851 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
 | Tamil Nadu | ₹ 11,780 | ₹ 9,640 | ₹ 12,851 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
 | Puducherry | ₹ 11,780 | ₹ 9,640 | ₹ 12,851 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
 | Andaman & Nicobar | ₹ 11,780 | ₹ 9,640 | ₹ 12,851 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
@@ -71,15 +71,15 @@
 | Gujarat | ₹ 11,785 | ₹ 9,643 | ₹ 12,856 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/ahmedabad.html) | 🟢 |
 | Dadra Nagar Haveli & Daman Diu | ₹ 11,785 | ₹ 9,643 | ₹ 12,856 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/surat.html) | 🟢 |
 | Rajasthan | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/jaipur.html) | 🟢 |
-| Madhya Pradesh | ₹ 11,785 | ₹ 9,643 | ₹ 12,856 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/indore.html) | ⏳ stale |
+| Madhya Pradesh | ₹ 11,785 | ₹ 9,643 | ₹ 12,856 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/indore.html) | 🟢 |
 | Chhattisgarh | ₹ 11,780 | ₹ 9,638 | ₹ 12,851 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/raipur.html) | ⏳ stale |
 | Delhi | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
 | Uttar Pradesh | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
 | Uttarakhand | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
-| Punjab | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | ⏳ stale |
-| Haryana | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | ⏳ stale |
-| Chandigarh | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | ⏳ stale |
-| Himachal Pradesh | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | ⏳ stale |
+| Punjab | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
+| Haryana | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
+| Chandigarh | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
+| Himachal Pradesh | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
 | Jammu & Kashmir | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
 | Ladakh | ₹ 11,795 | ₹ 9,653 | ₹ 12,866 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
 | Bihar | ₹ 11,785 | ₹ 9,643 | ₹ 12,856 | 2026-12-12 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,780 | ₹ 9,638 | ₹ 12,851 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | ⏳ stale |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,780 | ₹ 9,638 | ₹ 12,851 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | ⏳ stale |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-12 00:15:48 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-12 00:20:50 IST</sub>
 
 </div>
 
