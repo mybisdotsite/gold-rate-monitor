@@ -9314,10 +9314,10 @@
     "source": "goodreturns"
    },
    "andhra-pradesh": {
-    "at": "00:15",
-    "rate18k": 9638,
-    "rate22k": 11780,
-    "rate24k": 12851,
+    "at": "05:01",
+    "rate18k": 9637,
+    "rate22k": 11779,
+    "rate24k": 12850,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9426,10 +9426,10 @@
     "source": "goodreturns"
    },
    "kerala": {
-    "at": "00:25",
-    "rate18k": 9638,
-    "rate22k": 11780,
-    "rate24k": 12851,
+    "at": "05:01",
+    "rate18k": 9637,
+    "rate22k": 11779,
+    "rate24k": 12850,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9442,10 +9442,10 @@
     "source": "goodreturns"
    },
    "lakshadweep": {
-    "at": "00:25",
-    "rate18k": 9638,
-    "rate22k": 11780,
-    "rate24k": 12851,
+    "at": "05:01",
+    "rate18k": 9637,
+    "rate22k": 11779,
+    "rate24k": 12850,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9522,18 +9522,18 @@
     "source": "goodreturns"
    },
    "uttar-pradesh": {
-    "at": "00:15",
-    "rate18k": 9653,
-    "rate22k": 11795,
-    "rate24k": 12866,
+    "at": "05:01",
+    "rate18k": 9652,
+    "rate22k": 11794,
+    "rate24k": 12865,
     "silver": 175,
     "source": "goodreturns"
    },
    "uttarakhand": {
-    "at": "00:15",
-    "rate18k": 9653,
-    "rate22k": 11795,
-    "rate24k": 12866,
+    "at": "05:01",
+    "rate18k": 9652,
+    "rate22k": 11794,
+    "rate24k": 12865,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9547,5 +9547,5 @@
    }
   }
  },
- "updated": "2026-12-12 00:25:37 IST"
+ "updated": "2026-12-12 05:01:19 IST"
 }
