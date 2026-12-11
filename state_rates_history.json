@@ -9303,7 +9303,105 @@
     "silver": 175,
     "source": "goodreturns"
    }
+  },
+  "2026-12-12": {
+   "andaman-nicobar": {
+    "at": "00:10",
+    "rate18k": 9640,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "delhi": {
+    "at": "00:10",
+    "rate18k": 9653,
+    "rate22k": 11795,
+    "rate24k": 12866,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "goa": {
+    "at": "00:10",
+    "rate18k": 9638,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "gujarat": {
+    "at": "00:10",
+    "rate18k": 9643,
+    "rate22k": 11785,
+    "rate24k": 12856,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "jammu-kashmir": {
+    "at": "00:10",
+    "rate18k": 9653,
+    "rate22k": 11795,
+    "rate24k": 12866,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "karnataka": {
+    "at": "00:10",
+    "rate18k": 9638,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "ladakh": {
+    "at": "00:10",
+    "rate18k": 9653,
+    "rate22k": 11795,
+    "rate24k": 12866,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "maharashtra": {
+    "at": "00:10",
+    "rate18k": 9638,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "odisha": {
+    "at": "00:10",
+    "rate18k": 9638,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "puducherry": {
+    "at": "00:10",
+    "rate18k": 9640,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "tamil-nadu": {
+    "at": "00:10",
+    "rate18k": 9640,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 175,
+    "source": "goodreturns"
+   },
+   "telangana": {
+    "at": "00:10",
+    "rate18k": 9638,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 175,
+    "source": "goodreturns"
+   }
   }
  },
- "updated": "2026-12-12 00:02:22 IST"
+ "updated": "2026-12-12 00:10:47 IST"
 }
