@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 11 December 2026, 01:55 PM IST
+### 11 December 2026, 02:01 PM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -15,37 +15,37 @@
 
 </div>
 
-## 🏆 **AKGSMA** 📉
+## 🏆 **AKGSMA** 📈
 #### All Kerala Gold & Silver Merchants Association
 
 <div align="center">
 
 | 💰 COMMODITY | 💵 RATE (INR) | 📊 UNIT | 📈 CHANGE |
 |:------------:|:-------------:|:-------:|:---------:|
-| **🥇 GOLD 22K** | **₹ 11,660** | per gram | -₹365 |
-| **🥈 GOLD 18K** | **₹ 9,540** | per gram | -₹365 |
-| **⚪ SILVER 999** | **₹ 170** | per gram | -₹365 |
+| **🥇 GOLD 22K** | **₹ 11,780** | per gram | +₹120 |
+| **🥈 GOLD 18K** | **₹ 9,640** | per gram | +₹120 |
+| **⚪ SILVER 999** | **₹ 170** | per gram | +₹120 |
 
 **📅 Rate Date:** 11/12/2026  
-**🕐 First Tracked:** 2026-05-28 09:25:27 IST  
-**🔄 Last Changed:** 2026-12-10 09:25:37 IST
+**🕐 First Tracked:** 2026-05-29 09:35:27 IST  
+**🔄 Last Changed:** 2026-12-11 09:25:36 IST
 
 </div>
 
 ---
 
-## 🌴 **KERALA GOLD** 📉
+## 🌴 **KERALA GOLD** 📈
 #### Traditional Pavan Rate
 
 <div align="center">
 
 | 💰 MEASUREMENT | 💵 RATE (INR) | 📊 WEIGHT | 📈 CHANGE |
 |:--------------:|:-------------:|:---------:|:---------:|
-| **👑 1 PAVAN** | **₹ 93,280** | 8 grams (22K) | -₹2920 |
+| **👑 1 PAVAN** | **₹ 94,240** | 8 grams (22K) | +₹960 |
 
 **📅 Rate Date:** 11 December 2026
-**🕐 First Tracked:** 2026-05-25 09:40:31 IST
-**🔄 Last Changed:** 2026-12-10 09:25:37 IST
+**🕐 First Tracked:** 2026-05-26 09:30:55 IST
+**🔄 Last Changed:** 2026-12-11 09:25:36 IST
 
 </div>
 
@@ -58,8 +58,8 @@
 
 | State / UT | 22 ct | 18 ct | 24 ct | Date | Source | Status |
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
-| Kerala | ₹ 11,660 | ₹ 9,540 | — | 2026-12-11 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
-| Lakshadweep | ₹ 11,660 | ₹ 9,540 | — | 2026-12-11 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
+| Kerala | ₹ 11,780 | ₹ 9,640 | — | 2026-12-11 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
+| Lakshadweep | ₹ 11,780 | ₹ 9,640 | — | 2026-12-11 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
 | Tamil Nadu | ₹ 11,660 | ₹ 9,540 | — | 2026-12-11 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
 | Puducherry | ₹ 11,660 | ₹ 9,540 | — | 2026-12-11 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
 | Andaman & Nicobar | ₹ 11,660 | ₹ 9,540 | — | 2026-12-11 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,660 | ₹ 9,540 | ₹ 12,720 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,660 | ₹ 9,540 | ₹ 12,720 | 2026-12-11 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-11 13:55:40 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-11 14:01:21 IST</sub>
 
 </div>
 
@@ -102,8 +102,8 @@
 
 | Source | Total Updates | Trend | Status |
 |:------:|:-------------:|:-----:|:------:|
-| **AKGSMA** | 200 records | 📉 | 🟢 Live |
-| **Kerala Gold** | 200 records | 📉 | 🟢 Live |
+| **AKGSMA** | 200 records | 📈 | 🟢 Live |
+| **Kerala Gold** | 200 records | 📈 | 🟢 Live |
 
 ---
 

@@ -1,12 +1,12 @@
 {
-  "last_changed": "2026-12-11 13:55:40 IST",
+  "last_changed": "2026-12-11 14:01:21 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
-      "rate22k": 11660,
-      "rate18k": 9540,
+      "rate22k": 11780,
+      "rate18k": 9640,
       "rate24k": null,
-      "rate22k_8g": 93280,
+      "rate22k_8g": 94240,
       "silver": 170,
       "date": "2026-12-11",
       "source": "akgsma",
@@ -16,14 +16,14 @@
       "stale": false,
       "silver_source": "board",
       "silver_stale": false,
-      "last_changed": "2026-12-11 09:31:20 IST"
+      "last_changed": "2026-12-11 14:01:21 IST"
     },
     "lakshadweep": {
       "name": "Lakshadweep",
-      "rate22k": 11660,
-      "rate18k": 9540,
+      "rate22k": 11780,
+      "rate18k": 9640,
       "rate24k": null,
-      "rate22k_8g": 93280,
+      "rate22k_8g": 94240,
       "silver": 170,
       "date": "2026-12-11",
       "source": "akgsma",
@@ -33,7 +33,7 @@
       "stale": false,
       "silver_source": "board",
       "silver_stale": false,
-      "last_changed": "2026-12-11 09:31:20 IST"
+      "last_changed": "2026-12-11 14:01:21 IST"
     },
     "tamil-nadu": {
       "name": "Tamil Nadu",
