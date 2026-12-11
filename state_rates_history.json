@@ -9306,10 +9306,10 @@
   },
   "2026-12-12": {
    "andaman-nicobar": {
-    "at": "00:10",
-    "rate18k": 9640,
-    "rate22k": 11780,
-    "rate24k": 12851,
+    "at": "05:05",
+    "rate18k": 9639,
+    "rate22k": 11779,
+    "rate24k": 12850,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9338,10 +9338,10 @@
     "source": "goodreturns"
    },
    "chandigarh": {
-    "at": "00:20",
-    "rate18k": 9653,
-    "rate22k": 11795,
-    "rate24k": 12866,
+    "at": "05:05",
+    "rate18k": 9652,
+    "rate22k": 11794,
+    "rate24k": 12865,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9354,18 +9354,18 @@
     "source": "goodreturns"
    },
    "delhi": {
-    "at": "00:10",
-    "rate18k": 9653,
-    "rate22k": 11795,
-    "rate24k": 12866,
+    "at": "05:05",
+    "rate18k": 9652,
+    "rate22k": 11794,
+    "rate24k": 12865,
     "silver": 175,
     "source": "goodreturns"
    },
    "dnh-dd": {
-    "at": "00:15",
-    "rate18k": 9643,
-    "rate22k": 11785,
-    "rate24k": 12856,
+    "at": "05:05",
+    "rate18k": 9642,
+    "rate22k": 11784,
+    "rate24k": 12855,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9378,34 +9378,34 @@
     "source": "goodreturns"
    },
    "gujarat": {
-    "at": "00:10",
-    "rate18k": 9643,
-    "rate22k": 11785,
-    "rate24k": 12856,
+    "at": "05:05",
+    "rate18k": 9642,
+    "rate22k": 11784,
+    "rate24k": 12855,
     "silver": 175,
     "source": "goodreturns"
    },
    "haryana": {
-    "at": "00:20",
-    "rate18k": 9653,
-    "rate22k": 11795,
-    "rate24k": 12866,
+    "at": "05:05",
+    "rate18k": 9652,
+    "rate22k": 11794,
+    "rate24k": 12865,
     "silver": 175,
     "source": "goodreturns"
    },
    "himachal-pradesh": {
-    "at": "00:20",
-    "rate18k": 9653,
-    "rate22k": 11795,
-    "rate24k": 12866,
+    "at": "05:05",
+    "rate18k": 9652,
+    "rate22k": 11794,
+    "rate24k": 12865,
     "silver": 175,
     "source": "goodreturns"
    },
    "jammu-kashmir": {
-    "at": "00:10",
-    "rate18k": 9653,
-    "rate22k": 11795,
-    "rate24k": 12866,
+    "at": "05:05",
+    "rate18k": 9652,
+    "rate22k": 11794,
+    "rate24k": 12865,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9418,10 +9418,10 @@
     "source": "goodreturns"
    },
    "karnataka": {
-    "at": "00:10",
-    "rate18k": 9638,
-    "rate22k": 11780,
-    "rate24k": 12851,
+    "at": "05:05",
+    "rate18k": 9637,
+    "rate22k": 11779,
+    "rate24k": 12850,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9434,10 +9434,10 @@
     "source": "goodreturns"
    },
    "ladakh": {
-    "at": "00:10",
-    "rate18k": 9653,
-    "rate22k": 11795,
-    "rate24k": 12866,
+    "at": "05:05",
+    "rate18k": 9652,
+    "rate22k": 11794,
+    "rate24k": 12865,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9474,26 +9474,26 @@
     "source": "goodreturns"
    },
    "odisha": {
-    "at": "00:10",
-    "rate18k": 9638,
-    "rate22k": 11780,
-    "rate24k": 12851,
+    "at": "05:05",
+    "rate18k": 9637,
+    "rate22k": 11779,
+    "rate24k": 12850,
     "silver": 175,
     "source": "goodreturns"
    },
    "puducherry": {
-    "at": "00:10",
-    "rate18k": 9640,
-    "rate22k": 11780,
-    "rate24k": 12851,
+    "at": "05:05",
+    "rate18k": 9639,
+    "rate22k": 11779,
+    "rate24k": 12850,
     "silver": 175,
     "source": "goodreturns"
    },
    "punjab": {
-    "at": "00:20",
-    "rate18k": 9653,
-    "rate22k": 11795,
-    "rate24k": 12866,
+    "at": "05:05",
+    "rate18k": 9652,
+    "rate22k": 11794,
+    "rate24k": 12865,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9506,10 +9506,10 @@
     "source": "goodreturns"
    },
    "tamil-nadu": {
-    "at": "00:10",
-    "rate18k": 9640,
-    "rate22k": 11780,
-    "rate24k": 12851,
+    "at": "05:05",
+    "rate18k": 9639,
+    "rate22k": 11779,
+    "rate24k": 12850,
     "silver": 175,
     "source": "goodreturns"
    },
@@ -9547,5 +9547,5 @@
    }
   }
  },
- "updated": "2026-12-12 05:01:19 IST"
+ "updated": "2026-12-12 05:05:37 IST"
 }
