@@ -9537,6 +9537,14 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "andhra-pradesh": {
+    "at": "00:15",
+    "rate18k": 9704,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "assam": {
     "at": "00:02",
     "rate18k": 9704,
@@ -9545,11 +9553,35 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "bihar": {
+    "at": "00:15",
+    "rate18k": 9709,
+    "rate22k": 11865,
+    "rate24k": 12943,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "chandigarh": {
+    "at": "00:15",
+    "rate18k": 9719,
+    "rate22k": 11875,
+    "rate24k": 12953,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "delhi": {
     "at": "00:05",
     "rate18k": 9719,
     "rate22k": 11875,
     "rate24k": 12953,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "dnh-dd": {
+    "at": "00:15",
+    "rate18k": 9709,
+    "rate22k": 11865,
+    "rate24k": 12943,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -9569,11 +9601,35 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "haryana": {
+    "at": "00:15",
+    "rate18k": 9719,
+    "rate22k": 11875,
+    "rate24k": 12953,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "himachal-pradesh": {
+    "at": "00:15",
+    "rate18k": 9719,
+    "rate22k": 11875,
+    "rate24k": 12953,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "jammu-kashmir": {
     "at": "00:05",
     "rate18k": 9719,
     "rate22k": 11875,
     "rate24k": 12953,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "jharkhand": {
+    "at": "00:15",
+    "rate18k": 9709,
+    "rate22k": 11865,
+    "rate24k": 12943,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -9649,6 +9705,14 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "punjab": {
+    "at": "00:15",
+    "rate18k": 9719,
+    "rate22k": 11875,
+    "rate24k": 12953,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "rajasthan": {
     "at": "00:10",
     "rate18k": 9719,
@@ -9699,5 +9763,5 @@
    }
   }
  },
- "updated": "2026-12-13 00:10:51 IST"
+ "updated": "2026-12-13 00:15:49 IST"
 }
