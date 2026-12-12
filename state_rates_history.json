@@ -1,23 +1,5 @@
 {
  "days": {
-  "2026-10-28": {
-   "kerala": {
-    "at": "09:25",
-    "rate18k": 10800,
-    "rate22k": 13195,
-    "rate24k": null,
-    "silver": 220,
-    "source": "akgsma"
-   },
-   "lakshadweep": {
-    "at": "09:25",
-    "rate18k": 10800,
-    "rate22k": 13195,
-    "rate24k": null,
-    "silver": 220,
-    "source": "akgsma"
-   }
-  },
   "2026-10-29": {
    "kerala": {
     "at": "09:25",
@@ -9545,7 +9527,57 @@
     "silver": 170,
     "source": "goodreturns"
    }
+  },
+  "2026-12-13": {
+   "andaman-nicobar": {
+    "at": "00:02",
+    "rate18k": 9705,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "assam": {
+    "at": "00:02",
+    "rate18k": 9704,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "karnataka": {
+    "at": "00:02",
+    "rate18k": 9704,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "north-east": {
+    "at": "00:02",
+    "rate18k": 9704,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "puducherry": {
+    "at": "00:02",
+    "rate18k": 9705,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "tamil-nadu": {
+    "at": "00:02",
+    "rate18k": 9705,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   }
   }
  },
- "updated": "2026-12-12 10:20:44 IST"
+ "updated": "2026-12-13 00:02:08 IST"
 }
