@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-14 00:25:35 IST",
+  "last_changed": "2026-12-14 00:31:24 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -219,7 +219,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-14 00:15:52 IST"
     },
     "madhya-pradesh": {
@@ -314,15 +314,15 @@
       "rate24k": 12953,
       "rate22k_8g": 95000,
       "silver": 170,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/chandigarh.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:01:08 IST"
+      "last_changed": "2026-12-14 00:31:24 IST"
     },
     "haryana": {
       "name": "Haryana",
@@ -331,15 +331,15 @@
       "rate24k": 12953,
       "rate22k_8g": 95000,
       "silver": 170,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/chandigarh.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:01:08 IST"
+      "last_changed": "2026-12-14 00:31:24 IST"
     },
     "chandigarh": {
       "name": "Chandigarh",
@@ -348,15 +348,15 @@
       "rate24k": 12953,
       "rate22k_8g": 95000,
       "silver": 170,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/chandigarh.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:01:08 IST"
+      "last_changed": "2026-12-14 00:31:24 IST"
     },
     "himachal-pradesh": {
       "name": "Himachal Pradesh",
@@ -365,15 +365,15 @@
       "rate24k": 12953,
       "rate22k_8g": 95000,
       "silver": 170,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/chandigarh.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:01:08 IST"
+      "last_changed": "2026-12-14 00:31:24 IST"
     },
     "jammu-kashmir": {
       "name": "Jammu & Kashmir",
