@@ -9786,10 +9786,10 @@
     "source": "goodreturns"
    },
    "chandigarh": {
-    "at": "00:31",
-    "rate18k": 9719,
-    "rate22k": 11875,
-    "rate24k": 12953,
+    "at": "05:05",
+    "rate18k": 9718,
+    "rate22k": 11874,
+    "rate24k": 12952,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -9826,26 +9826,26 @@
     "source": "goodreturns"
    },
    "gujarat": {
-    "at": "00:10",
-    "rate18k": 9709,
-    "rate22k": 11865,
-    "rate24k": 12943,
+    "at": "05:05",
+    "rate18k": 9708,
+    "rate22k": 11864,
+    "rate24k": 12942,
     "silver": 170,
     "source": "goodreturns"
    },
    "haryana": {
-    "at": "00:31",
-    "rate18k": 9719,
-    "rate22k": 11875,
-    "rate24k": 12953,
+    "at": "05:05",
+    "rate18k": 9718,
+    "rate22k": 11874,
+    "rate24k": 12952,
     "silver": 170,
     "source": "goodreturns"
    },
    "himachal-pradesh": {
-    "at": "00:31",
-    "rate18k": 9719,
-    "rate22k": 11875,
-    "rate24k": 12953,
+    "at": "05:05",
+    "rate18k": 9718,
+    "rate22k": 11874,
+    "rate24k": 12952,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -9866,10 +9866,10 @@
     "source": "goodreturns"
    },
    "karnataka": {
-    "at": "00:10",
-    "rate18k": 9704,
-    "rate22k": 11860,
-    "rate24k": 12938,
+    "at": "05:05",
+    "rate18k": 9703,
+    "rate22k": 11859,
+    "rate24k": 12937,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -9922,10 +9922,10 @@
     "source": "goodreturns"
    },
    "odisha": {
-    "at": "00:15",
-    "rate18k": 9704,
-    "rate22k": 11860,
-    "rate24k": 12938,
+    "at": "05:05",
+    "rate18k": 9703,
+    "rate22k": 11859,
+    "rate24k": 12937,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -9938,10 +9938,10 @@
     "source": "goodreturns"
    },
    "punjab": {
-    "at": "00:31",
-    "rate18k": 9719,
-    "rate22k": 11875,
-    "rate24k": 12953,
+    "at": "05:05",
+    "rate18k": 9718,
+    "rate22k": 11874,
+    "rate24k": 12952,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -9995,5 +9995,5 @@
    }
   }
  },
- "updated": "2026-12-14 05:01:05 IST"
+ "updated": "2026-12-14 05:05:33 IST"
 }
