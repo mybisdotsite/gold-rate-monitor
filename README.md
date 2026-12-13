@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 14 December 2026, 12:01 AM IST
+### 14 December 2026, 12:06 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -58,8 +58,8 @@
 
 | State / UT | 22 ct | 18 ct | 24 ct | Date | Source | Status |
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
-| Kerala | ₹ 11,860 | ₹ 9,704 | ₹ 12,938 | 2026-12-13 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | ⏳ stale |
-| Lakshadweep | ₹ 11,860 | ₹ 9,704 | ₹ 12,938 | 2026-12-13 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | ⏳ stale |
+| Kerala | ₹ 11,860 | ₹ 9,704 | ₹ 12,938 | 2026-12-14 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
+| Lakshadweep | ₹ 11,860 | ₹ 9,704 | ₹ 12,938 | 2026-12-14 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
 | Tamil Nadu | ₹ 11,860 | ₹ 9,705 | ₹ 12,938 | 2026-12-13 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | ⏳ stale |
 | Puducherry | ₹ 11,860 | ₹ 9,705 | ₹ 12,938 | 2026-12-13 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | ⏳ stale |
 | Andaman & Nicobar | ₹ 11,860 | ₹ 9,705 | ₹ 12,938 | 2026-12-13 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | ⏳ stale |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,860 | ₹ 9,704 | ₹ 12,938 | 2026-12-14 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,860 | ₹ 9,704 | ₹ 12,938 | 2026-12-14 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-14 00:01:08 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-14 00:06:37 IST</sub>
 
 </div>
 
