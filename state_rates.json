@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-14 00:21:57 IST",
+  "last_changed": "2026-12-14 00:25:35 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -127,15 +127,15 @@
       "rate24k": 12938,
       "rate22k_8g": 94880,
       "silver": 170,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/vijayawada.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:01:08 IST"
+      "last_changed": "2026-12-14 00:25:35 IST"
     },
     "maharashtra": {
       "name": "Maharashtra",
@@ -229,15 +229,15 @@
       "rate24k": 12943,
       "rate22k_8g": 94920,
       "silver": 170,
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/indore.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:01:08 IST"
+      "last_changed": "2026-12-14 00:25:35 IST"
     },
     "chhattisgarh": {
       "name": "Chhattisgarh",
@@ -457,7 +457,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-14 00:21:57 IST"
     },
     "odisha": {

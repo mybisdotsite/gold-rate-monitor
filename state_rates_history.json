@@ -9761,6 +9761,14 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "andhra-pradesh": {
+    "at": "00:25",
+    "rate18k": 9704,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "assam": {
     "at": "00:01",
     "rate18k": 9704,
@@ -9865,6 +9873,14 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "madhya-pradesh": {
+    "at": "00:25",
+    "rate18k": 9709,
+    "rate22k": 11865,
+    "rate24k": 12943,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "maharashtra": {
     "at": "00:15",
     "rate18k": 9704,
@@ -9947,5 +9963,5 @@
    }
   }
  },
- "updated": "2026-12-14 00:21:57 IST"
+ "updated": "2026-12-14 00:25:35 IST"
 }
