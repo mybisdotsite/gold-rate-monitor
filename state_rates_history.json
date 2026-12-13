@@ -9769,11 +9769,27 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "chhattisgarh": {
+    "at": "00:15",
+    "rate18k": 9704,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "delhi": {
     "at": "00:10",
     "rate18k": 9719,
     "rate22k": 11875,
     "rate24k": 12953,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "goa": {
+    "at": "00:15",
+    "rate18k": 9704,
+    "rate22k": 11860,
+    "rate24k": 12938,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -9825,8 +9841,24 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "maharashtra": {
+    "at": "00:15",
+    "rate18k": 9704,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "north-east": {
     "at": "00:01",
+    "rate18k": 9704,
+    "rate22k": 11860,
+    "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "odisha": {
+    "at": "00:15",
     "rate18k": 9704,
     "rate22k": 11860,
     "rate24k": 12938,
@@ -9838,6 +9870,14 @@
     "rate18k": 9705,
     "rate22k": 11860,
     "rate24k": 12938,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "rajasthan": {
+    "at": "00:15",
+    "rate18k": 9719,
+    "rate22k": 11875,
+    "rate24k": 12953,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -9859,5 +9899,5 @@
    }
   }
  },
- "updated": "2026-12-14 00:10:50 IST"
+ "updated": "2026-12-14 00:15:52 IST"
 }
