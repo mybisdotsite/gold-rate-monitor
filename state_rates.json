@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-14 00:31:24 IST",
+  "last_changed": "2026-12-14 05:01:05 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -37,10 +37,10 @@
     },
     "tamil-nadu": {
       "name": "Tamil Nadu",
-      "rate22k": 11860,
-      "rate18k": 9705,
-      "rate24k": 12938,
-      "rate22k_8g": 94880,
+      "rate22k": 11859,
+      "rate18k": 9704,
+      "rate24k": 12937,
+      "rate22k_8g": 94872,
       "silver": 170,
       "date": "2026-12-14",
       "source": "goodreturns",
@@ -50,14 +50,14 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:10:50 IST"
+      "last_changed": "2026-12-14 05:01:05 IST"
     },
     "puducherry": {
       "name": "Puducherry",
-      "rate22k": 11860,
-      "rate18k": 9705,
-      "rate24k": 12938,
-      "rate22k_8g": 94880,
+      "rate22k": 11859,
+      "rate18k": 9704,
+      "rate24k": 12937,
+      "rate22k_8g": 94872,
       "silver": 170,
       "date": "2026-12-14",
       "source": "goodreturns",
@@ -67,14 +67,14 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:10:50 IST"
+      "last_changed": "2026-12-14 05:01:05 IST"
     },
     "andaman-nicobar": {
       "name": "Andaman & Nicobar",
-      "rate22k": 11860,
-      "rate18k": 9705,
-      "rate24k": 12938,
-      "rate22k_8g": 94880,
+      "rate22k": 11859,
+      "rate18k": 9704,
+      "rate24k": 12937,
+      "rate22k_8g": 94872,
       "silver": 170,
       "date": "2026-12-14",
       "source": "goodreturns",
@@ -84,7 +84,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:10:50 IST"
+      "last_changed": "2026-12-14 05:01:05 IST"
     },
     "karnataka": {
       "name": "Karnataka",
@@ -224,10 +224,10 @@
     },
     "madhya-pradesh": {
       "name": "Madhya Pradesh",
-      "rate22k": 11865,
-      "rate18k": 9709,
-      "rate24k": 12943,
-      "rate22k_8g": 94920,
+      "rate22k": 11864,
+      "rate18k": 9708,
+      "rate24k": 12942,
+      "rate22k_8g": 94912,
       "silver": 170,
       "date": "2026-12-14",
       "source": "goodreturns",
@@ -237,7 +237,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-14 00:25:35 IST"
+      "last_changed": "2026-12-14 05:01:05 IST"
     },
     "chhattisgarh": {
       "name": "Chhattisgarh",
