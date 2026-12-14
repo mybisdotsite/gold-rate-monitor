@@ -9985,11 +9985,51 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "andhra-pradesh": {
+    "at": "00:15",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "bihar": {
+    "at": "00:15",
+    "rate18k": 9639,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "chhattisgarh": {
+    "at": "00:15",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "delhi": {
     "at": "00:10",
     "rate18k": 9649,
     "rate22k": 11790,
     "rate24k": 12861,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "dnh-dd": {
+    "at": "00:15",
+    "rate18k": 9639,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "goa": {
+    "at": "00:15",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -10009,11 +10049,35 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "jharkhand": {
+    "at": "00:15",
+    "rate18k": 9639,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "karnataka": {
+    "at": "00:15",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "ladakh": {
     "at": "00:10",
     "rate18k": 9649,
     "rate22k": 11790,
     "rate24k": 12861,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "maharashtra": {
+    "at": "00:15",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -10049,6 +10113,30 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "telangana": {
+    "at": "00:15",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "uttar-pradesh": {
+    "at": "00:15",
+    "rate18k": 9649,
+    "rate22k": 11790,
+    "rate24k": 12861,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "uttarakhand": {
+    "at": "00:15",
+    "rate18k": 9649,
+    "rate22k": 11790,
+    "rate24k": 12861,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "west-bengal": {
     "at": "00:10",
     "rate18k": 9634,
@@ -10059,5 +10147,5 @@
    }
   }
  },
- "updated": "2026-12-15 00:10:57 IST"
+ "updated": "2026-12-15 00:15:50 IST"
 }
