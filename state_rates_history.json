@@ -1,23 +1,5 @@
 {
  "days": {
-  "2026-10-30": {
-   "kerala": {
-    "at": "09:31",
-    "rate18k": 10670,
-    "rate22k": 13040,
-    "rate24k": null,
-    "silver": 210,
-    "source": "akgsma"
-   },
-   "lakshadweep": {
-    "at": "09:31",
-    "rate18k": 10670,
-    "rate22k": 13040,
-    "rate24k": null,
-    "silver": 210,
-    "source": "akgsma"
-   }
-  },
   "2026-10-31": {
    "kerala": {
     "at": "09:15",
@@ -9995,5 +9977,5 @@
    }
   }
  },
- "updated": "2026-12-14 20:15:54 IST"
+ "updated": "2026-12-15 00:01:14 IST"
 }
