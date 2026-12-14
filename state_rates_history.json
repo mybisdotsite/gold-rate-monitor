@@ -9993,11 +9993,27 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "assam": {
+    "at": "00:21",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "bihar": {
     "at": "00:15",
     "rate18k": 9639,
     "rate22k": 11780,
     "rate24k": 12851,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "chandigarh": {
+    "at": "00:21",
+    "rate18k": 9649,
+    "rate22k": 11790,
+    "rate24k": 12861,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -10041,6 +10057,22 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "haryana": {
+    "at": "00:21",
+    "rate18k": 9649,
+    "rate22k": 11790,
+    "rate24k": 12861,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "himachal-pradesh": {
+    "at": "00:21",
+    "rate18k": 9649,
+    "rate22k": 11790,
+    "rate24k": 12861,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "jammu-kashmir": {
     "at": "00:10",
     "rate18k": 9649,
@@ -10065,6 +10097,14 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "kerala": {
+    "at": "00:21",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "ladakh": {
     "at": "00:10",
     "rate18k": 9649,
@@ -10073,8 +10113,32 @@
     "silver": 170,
     "source": "goodreturns"
    },
+   "lakshadweep": {
+    "at": "00:21",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "madhya-pradesh": {
+    "at": "00:21",
+    "rate18k": 9639,
+    "rate22k": 11780,
+    "rate24k": 12851,
+    "silver": 170,
+    "source": "goodreturns"
+   },
    "maharashtra": {
     "at": "00:15",
+    "rate18k": 9634,
+    "rate22k": 11775,
+    "rate24k": 12846,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "north-east": {
+    "at": "00:21",
     "rate18k": 9634,
     "rate22k": 11775,
     "rate24k": 12846,
@@ -10094,6 +10158,14 @@
     "rate18k": 9635,
     "rate22k": 11775,
     "rate24k": 12846,
+    "silver": 170,
+    "source": "goodreturns"
+   },
+   "punjab": {
+    "at": "00:21",
+    "rate18k": 9649,
+    "rate22k": 11790,
+    "rate24k": 12861,
     "silver": 170,
     "source": "goodreturns"
    },
@@ -10147,5 +10219,5 @@
    }
   }
  },
- "updated": "2026-12-15 00:15:50 IST"
+ "updated": "2026-12-15 00:21:59 IST"
 }
