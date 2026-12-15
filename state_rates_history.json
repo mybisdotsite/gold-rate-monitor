@@ -10201,6 +10201,14 @@
    }
   },
   "2026-12-16": {
+   "andaman-nicobar": {
+    "at": "00:25",
+    "rate18k": 9595,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "assam": {
     "at": "00:01",
     "rate18k": 9593,
@@ -10225,6 +10233,38 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "delhi": {
+    "at": "00:25",
+    "rate18k": 9598,
+    "rate22k": 11740,
+    "rate24k": 12806,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "dnh-dd": {
+    "at": "00:25",
+    "rate18k": 9598,
+    "rate22k": 11730,
+    "rate24k": 12796,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "goa": {
+    "at": "00:25",
+    "rate18k": 9593,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "gujarat": {
+    "at": "00:25",
+    "rate18k": 9598,
+    "rate22k": 11730,
+    "rate24k": 12796,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "haryana": {
     "at": "00:05",
     "rate18k": 9598,
@@ -10241,6 +10281,22 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "jammu-kashmir": {
+    "at": "00:25",
+    "rate18k": 9598,
+    "rate22k": 11740,
+    "rate24k": 12806,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "karnataka": {
+    "at": "00:25",
+    "rate18k": 9593,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "kerala": {
     "at": "00:10",
     "rate18k": 9593,
@@ -10249,8 +10305,24 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "ladakh": {
+    "at": "00:25",
+    "rate18k": 9598,
+    "rate22k": 11740,
+    "rate24k": 12806,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "lakshadweep": {
     "at": "00:10",
+    "rate18k": 9593,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "maharashtra": {
+    "at": "00:25",
     "rate18k": 9593,
     "rate22k": 11725,
     "rate24k": 12791,
@@ -10265,6 +10337,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "puducherry": {
+    "at": "00:25",
+    "rate18k": 9595,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "punjab": {
     "at": "00:05",
     "rate18k": 9598,
@@ -10272,8 +10352,24 @@
     "rate24k": 12806,
     "silver": 165,
     "source": "goodreturns"
+   },
+   "tamil-nadu": {
+    "at": "00:25",
+    "rate18k": 9595,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "telangana": {
+    "at": "00:25",
+    "rate18k": 9593,
+    "rate22k": 11725,
+    "rate24k": 12791,
+    "silver": 165,
+    "source": "goodreturns"
    }
   }
  },
- "updated": "2026-12-16 00:10:52 IST"
+ "updated": "2026-12-16 00:25:39 IST"
 }
