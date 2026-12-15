@@ -10226,10 +10226,10 @@
     "source": "goodreturns"
    },
    "bihar": {
-    "at": "00:31",
-    "rate18k": 9598,
-    "rate22k": 11730,
-    "rate24k": 12796,
+    "at": "05:01",
+    "rate18k": 9597,
+    "rate22k": 11729,
+    "rate24k": 12795,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10258,10 +10258,10 @@
     "source": "goodreturns"
    },
    "dnh-dd": {
-    "at": "00:25",
-    "rate18k": 9598,
-    "rate22k": 11730,
-    "rate24k": 12796,
+    "at": "05:01",
+    "rate18k": 9597,
+    "rate22k": 11729,
+    "rate24k": 12795,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10306,10 +10306,10 @@
     "source": "goodreturns"
    },
    "jharkhand": {
-    "at": "00:31",
-    "rate18k": 9598,
-    "rate22k": 11730,
-    "rate24k": 12796,
+    "at": "05:01",
+    "rate18k": 9597,
+    "rate22k": 11729,
+    "rate24k": 12795,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10418,18 +10418,18 @@
     "source": "goodreturns"
    },
    "uttar-pradesh": {
-    "at": "00:31",
-    "rate18k": 9598,
-    "rate22k": 11740,
-    "rate24k": 12806,
+    "at": "05:01",
+    "rate18k": 9597,
+    "rate22k": 11739,
+    "rate24k": 12805,
     "silver": 165,
     "source": "goodreturns"
    },
    "uttarakhand": {
-    "at": "00:31",
-    "rate18k": 9598,
-    "rate22k": 11740,
-    "rate24k": 12806,
+    "at": "05:01",
+    "rate18k": 9597,
+    "rate22k": 11739,
+    "rate24k": 12805,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10443,5 +10443,5 @@
    }
   }
  },
- "updated": "2026-12-16 00:31:24 IST"
+ "updated": "2026-12-16 05:01:07 IST"
 }
