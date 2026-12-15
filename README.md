@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 16 December 2026, 05:06 AM IST
+### 16 December 2026, 05:12 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -65,9 +65,9 @@
 | Andaman & Nicobar | ₹ 11,724 | ₹ 9,594 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
 | Karnataka | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
 | Telangana | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
-| Andhra Pradesh | ₹ 11,725 | ₹ 9,593 | ₹ 12,791 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
-| Maharashtra | ₹ 11,725 | ₹ 9,593 | ₹ 12,791 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
-| Goa | ₹ 11,725 | ₹ 9,593 | ₹ 12,791 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
+| Andhra Pradesh | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
+| Maharashtra | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
+| Goa | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
 | Gujarat | ₹ 11,729 | ₹ 9,597 | ₹ 12,795 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/ahmedabad.html) | 🟢 |
 | Dadra Nagar Haveli & Daman Diu | ₹ 11,729 | ₹ 9,597 | ₹ 12,795 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/surat.html) | 🟢 |
 | Rajasthan | ₹ 11,739 | ₹ 9,597 | ₹ 12,805 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/jaipur.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-16 05:06:40 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-16 05:12:00 IST</sub>
 
 </div>
 
