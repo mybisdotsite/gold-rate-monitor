@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-15 10:31:32 IST",
+  "last_changed": "2026-12-15 12:40:50 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -107,7 +107,7 @@
       "name": "Telangana",
       "rate22k": 11725,
       "rate18k": 9593,
-      "rate24k": 12246,
+      "rate24k": 12791,
       "rate22k_8g": 93800,
       "silver": 165,
       "date": "2026-12-15",
@@ -118,7 +118,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-15 10:05:53 IST"
+      "last_changed": "2026-12-15 12:40:50 IST"
     },
     "andhra-pradesh": {
       "name": "Andhra Pradesh",
