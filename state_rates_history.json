@@ -10434,10 +10434,10 @@
     "source": "goodreturns"
    },
    "andhra-pradesh": {
-    "at": "00:05",
-    "rate18k": 9581,
-    "rate22k": 11710,
-    "rate24k": 12775,
+    "at": "05:05",
+    "rate18k": 9580,
+    "rate22k": 11709,
+    "rate24k": 12774,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10570,10 +10570,10 @@
     "source": "goodreturns"
    },
    "madhya-pradesh": {
-    "at": "00:01",
-    "rate18k": 9586,
-    "rate22k": 11715,
-    "rate24k": 12780,
+    "at": "05:05",
+    "rate18k": 9585,
+    "rate22k": 11714,
+    "rate24k": 12779,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10667,5 +10667,5 @@
    }
   }
  },
- "updated": "2026-12-17 05:01:03 IST"
+ "updated": "2026-12-17 05:05:36 IST"
 }
