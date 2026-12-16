@@ -10497,6 +10497,22 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "kerala": {
+    "at": "00:15",
+    "rate18k": 9581,
+    "rate22k": 11710,
+    "rate24k": 12775,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "lakshadweep": {
+    "at": "00:15",
+    "rate18k": 9581,
+    "rate22k": 11710,
+    "rate24k": 12775,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "madhya-pradesh": {
     "at": "00:01",
     "rate18k": 9586,
@@ -10563,5 +10579,5 @@
    }
   }
  },
- "updated": "2026-12-17 00:05:37 IST"
+ "updated": "2026-12-17 00:15:56 IST"
 }
