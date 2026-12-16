@@ -1,23 +1,5 @@
 {
  "days": {
-  "2026-11-02": {
-   "kerala": {
-    "at": "09:25",
-    "rate18k": 10455,
-    "rate22k": 12775,
-    "rate24k": null,
-    "silver": 200,
-    "source": "akgsma"
-   },
-   "lakshadweep": {
-    "at": "09:25",
-    "rate18k": 10455,
-    "rate22k": 12775,
-    "rate24k": null,
-    "silver": 200,
-    "source": "akgsma"
-   }
-  },
   "2026-11-03": {
    "kerala": {
     "at": "09:25",
@@ -10441,7 +10423,81 @@
     "silver": 165,
     "source": "goodreturns"
    }
+  },
+  "2026-12-17": {
+   "chandigarh": {
+    "at": "00:01",
+    "rate18k": 9596,
+    "rate22k": 11725,
+    "rate24k": 12790,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "dnh-dd": {
+    "at": "00:01",
+    "rate18k": 9586,
+    "rate22k": 11715,
+    "rate24k": 12780,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "haryana": {
+    "at": "00:01",
+    "rate18k": 9596,
+    "rate22k": 11725,
+    "rate24k": 12790,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "himachal-pradesh": {
+    "at": "00:01",
+    "rate18k": 9596,
+    "rate22k": 11725,
+    "rate24k": 12790,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "madhya-pradesh": {
+    "at": "00:01",
+    "rate18k": 9586,
+    "rate22k": 11715,
+    "rate24k": 12780,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "odisha": {
+    "at": "00:01",
+    "rate18k": 9581,
+    "rate22k": 11710,
+    "rate24k": 12775,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "punjab": {
+    "at": "00:01",
+    "rate18k": 9596,
+    "rate22k": 11725,
+    "rate24k": 12790,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "rajasthan": {
+    "at": "00:01",
+    "rate18k": 9596,
+    "rate22k": 11725,
+    "rate24k": 12790,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "west-bengal": {
+    "at": "00:01",
+    "rate18k": 9581,
+    "rate22k": 11710,
+    "rate24k": 12775,
+    "silver": 165,
+    "source": "goodreturns"
+   }
   }
  },
- "updated": "2026-12-16 16:31:30 IST"
+ "updated": "2026-12-17 00:01:12 IST"
 }
