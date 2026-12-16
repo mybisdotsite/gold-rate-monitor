@@ -10202,10 +10202,10 @@
   },
   "2026-12-16": {
    "andaman-nicobar": {
-    "at": "05:06",
-    "rate18k": 9594,
-    "rate22k": 11724,
-    "rate24k": 12790,
+    "at": "09:31",
+    "rate18k": 9585,
+    "rate22k": 11710,
+    "rate24k": 12775,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10314,20 +10314,20 @@
     "source": "goodreturns"
    },
    "karnataka": {
-    "at": "05:06",
-    "rate18k": 9592,
-    "rate22k": 11724,
-    "rate24k": 12790,
+    "at": "09:31",
+    "rate18k": 9581,
+    "rate22k": 11710,
+    "rate24k": 12775,
     "silver": 165,
     "source": "goodreturns"
    },
    "kerala": {
-    "at": "05:06",
-    "rate18k": 9592,
-    "rate22k": 11724,
-    "rate24k": 12790,
+    "at": "09:31",
+    "rate18k": 9585,
+    "rate22k": 11710,
+    "rate24k": null,
     "silver": 165,
-    "source": "goodreturns"
+    "source": "akgsma"
    },
    "ladakh": {
     "at": "05:06",
@@ -10338,12 +10338,12 @@
     "source": "goodreturns"
    },
    "lakshadweep": {
-    "at": "05:06",
-    "rate18k": 9592,
-    "rate22k": 11724,
-    "rate24k": 12790,
+    "at": "09:31",
+    "rate18k": 9585,
+    "rate22k": 11710,
+    "rate24k": null,
     "silver": 165,
-    "source": "goodreturns"
+    "source": "akgsma"
    },
    "madhya-pradesh": {
     "at": "05:06",
@@ -10378,10 +10378,10 @@
     "source": "goodreturns"
    },
    "puducherry": {
-    "at": "05:06",
-    "rate18k": 9594,
-    "rate22k": 11724,
-    "rate24k": 12790,
+    "at": "09:31",
+    "rate18k": 9585,
+    "rate22k": 11710,
+    "rate24k": 12775,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10402,10 +10402,10 @@
     "source": "goodreturns"
    },
    "tamil-nadu": {
-    "at": "05:06",
-    "rate18k": 9594,
-    "rate22k": 11724,
-    "rate24k": 12790,
+    "at": "09:31",
+    "rate18k": 9585,
+    "rate22k": 11710,
+    "rate24k": 12775,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10443,5 +10443,5 @@
    }
   }
  },
- "updated": "2026-12-16 05:12:00 IST"
+ "updated": "2026-12-16 09:31:22 IST"
 }

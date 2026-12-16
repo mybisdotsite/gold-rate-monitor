@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 16 December 2026, 05:12 AM IST
+### 16 December 2026, 09:31 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -22,13 +22,13 @@
 
 | 💰 COMMODITY | 💵 RATE (INR) | 📊 UNIT | 📈 CHANGE |
 |:------------:|:-------------:|:-------:|:---------:|
-| **🥇 GOLD 22K** | **₹ 11,725** | per gram | -₹50 |
-| **🥈 GOLD 18K** | **₹ 9,595** | per gram | -₹50 |
-| **⚪ SILVER 999** | **₹ 165** | per gram | -₹50 |
+| **🥇 GOLD 22K** | **₹ 11,710** | per gram | -₹15 |
+| **🥈 GOLD 18K** | **₹ 9,585** | per gram | -₹15 |
+| **⚪ SILVER 999** | **₹ 165** | per gram | -₹15 |
 
-**📅 Rate Date:** 15/12/2026  
-**🕐 First Tracked:** 2026-06-04 09:25:25 IST  
-**🔄 Last Changed:** 2026-12-14 09:25:36 IST
+**📅 Rate Date:** 16/12/2026  
+**🕐 First Tracked:** 2026-06-05 09:45:30 IST  
+**🔄 Last Changed:** 2026-12-15 09:25:40 IST
 
 </div>
 
@@ -41,11 +41,11 @@
 
 | 💰 MEASUREMENT | 💵 RATE (INR) | 📊 WEIGHT | 📈 CHANGE |
 |:--------------:|:-------------:|:---------:|:---------:|
-| **👑 1 PAVAN** | **₹ 93,800** | 8 grams (22K) | -₹400 |
+| **👑 1 PAVAN** | **₹ 93,680** | 8 grams (22K) | -₹120 |
 
-**📅 Rate Date:** 15 December 2026
-**🕐 First Tracked:** 2026-05-28 09:25:27 IST
-**🔄 Last Changed:** 2026-12-14 09:25:36 IST
+**📅 Rate Date:** 16 December 2026
+**🕐 First Tracked:** 2026-05-29 09:35:27 IST
+**🔄 Last Changed:** 2026-12-15 09:25:40 IST
 
 </div>
 
@@ -58,12 +58,12 @@
 
 | State / UT | 22 ct | 18 ct | 24 ct | Date | Source | Status |
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
-| Kerala | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
-| Lakshadweep | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
-| Tamil Nadu | ₹ 11,724 | ₹ 9,594 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
-| Puducherry | ₹ 11,724 | ₹ 9,594 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
-| Andaman & Nicobar | ₹ 11,724 | ₹ 9,594 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
-| Karnataka | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
+| Kerala | ₹ 11,710 | ₹ 9,585 | — | 2026-12-16 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
+| Lakshadweep | ₹ 11,710 | ₹ 9,585 | — | 2026-12-16 | 🏛️ [AKGSMA (Kerala board)](http://akgsma.com/index.php) | 🟢 |
+| Tamil Nadu | ₹ 11,710 | ₹ 9,585 | ₹ 12,775 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Puducherry | ₹ 11,710 | ₹ 9,585 | ₹ 12,775 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Andaman & Nicobar | ₹ 11,710 | ₹ 9,585 | ₹ 12,775 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Karnataka | ₹ 11,710 | ₹ 9,581 | ₹ 12,775 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
 | Telangana | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
 | Andhra Pradesh | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
 | Maharashtra | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,724 | ₹ 9,592 | ₹ 12,790 | 2026-12-16 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-16 05:12:00 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-16 09:31:22 IST</sub>
 
 </div>
 
