@@ -10426,26 +10426,26 @@
   },
   "2026-12-17": {
    "andaman-nicobar": {
-    "at": "05:01",
-    "rate18k": 9584,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9580,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
    "andhra-pradesh": {
-    "at": "05:05",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
    "assam": {
-    "at": "05:15",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10466,10 +10466,10 @@
     "source": "goodreturns"
    },
    "chhattisgarh": {
-    "at": "05:15",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10490,10 +10490,10 @@
     "source": "goodreturns"
    },
    "goa": {
-    "at": "05:01",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10538,10 +10538,10 @@
     "source": "goodreturns"
    },
    "karnataka": {
-    "at": "05:01",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10578,34 +10578,34 @@
     "source": "goodreturns"
    },
    "maharashtra": {
-    "at": "05:01",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
    "north-east": {
-    "at": "05:15",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
    "odisha": {
-    "at": "05:01",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
    "puducherry": {
-    "at": "05:01",
-    "rate18k": 9584,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9580,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10626,18 +10626,18 @@
     "source": "goodreturns"
    },
    "tamil-nadu": {
-    "at": "05:01",
-    "rate18k": 9584,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9580,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
    "telangana": {
-    "at": "05:01",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10658,14 +10658,14 @@
     "source": "goodreturns"
    },
    "west-bengal": {
-    "at": "05:01",
-    "rate18k": 9580,
-    "rate22k": 11709,
-    "rate24k": 12774,
+    "at": "09:35",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
     "silver": 165,
     "source": "goodreturns"
    }
   }
  },
- "updated": "2026-12-17 09:25:34 IST"
+ "updated": "2026-12-17 09:35:36 IST"
 }
