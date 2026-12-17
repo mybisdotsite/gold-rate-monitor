@@ -1,23 +1,5 @@
 {
  "days": {
-  "2026-11-03": {
-   "kerala": {
-    "at": "09:25",
-    "rate18k": 10475,
-    "rate22k": 12800,
-    "rate24k": null,
-    "silver": 200,
-    "source": "akgsma"
-   },
-   "lakshadweep": {
-    "at": "09:25",
-    "rate18k": 10475,
-    "rate22k": 12800,
-    "rate24k": null,
-    "silver": 200,
-    "source": "akgsma"
-   }
-  },
   "2026-11-04": {
    "andaman-nicobar": {
     "at": "13:40",
@@ -10665,7 +10647,49 @@
     "silver": 165,
     "source": "goodreturns"
    }
+  },
+  "2026-12-18": {
+   "andhra-pradesh": {
+    "at": "00:02",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "bihar": {
+    "at": "00:02",
+    "rate18k": 9578,
+    "rate22k": 11705,
+    "rate24k": 12769,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "jharkhand": {
+    "at": "00:02",
+    "rate18k": 9578,
+    "rate22k": 11705,
+    "rate24k": 12769,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "uttar-pradesh": {
+    "at": "00:02",
+    "rate18k": 9588,
+    "rate22k": 11715,
+    "rate24k": 12779,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "uttarakhand": {
+    "at": "00:02",
+    "rate18k": 9588,
+    "rate22k": 11715,
+    "rate24k": 12779,
+    "silver": 165,
+    "source": "goodreturns"
+   }
   }
  },
- "updated": "2026-12-17 10:31:20 IST"
+ "updated": "2026-12-18 00:02:26 IST"
 }
