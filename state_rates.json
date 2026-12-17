@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-18 00:02:26 IST",
+  "last_changed": "2026-12-18 00:05:43 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -151,7 +151,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:02:26 IST"
     },
     "goa": {
@@ -168,7 +168,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:02:26 IST"
     },
     "gujarat": {
@@ -195,15 +195,15 @@
       "rate24k": 12769,
       "rate22k_8g": 93640,
       "silver": 165,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/surat.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-18 00:02:26 IST"
+      "last_changed": "2026-12-18 00:05:43 IST"
     },
     "rajasthan": {
       "name": "Rajasthan",
@@ -212,15 +212,15 @@
       "rate24k": 12779,
       "rate22k_8g": 93720,
       "silver": 165,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/jaipur.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
-      "last_changed": "2026-12-18 00:02:26 IST"
+      "silver_stale": false,
+      "last_changed": "2026-12-18 00:05:43 IST"
     },
     "madhya-pradesh": {
       "name": "Madhya Pradesh",
@@ -457,7 +457,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:02:26 IST"
     },
     "odisha": {
