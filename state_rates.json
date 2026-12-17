@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-18 00:15:52 IST",
+  "last_changed": "2026-12-18 00:20:57 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -14,8 +14,8 @@
       "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
+      "silver_source": "goodreturns",
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:15:52 IST"
     },
     "lakshadweep": {
@@ -31,8 +31,8 @@
       "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
+      "silver_source": "goodreturns",
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:15:52 IST"
     },
     "tamil-nadu": {
@@ -236,7 +236,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:11:11 IST"
     },
     "chhattisgarh": {
@@ -321,7 +321,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:11:11 IST"
     },
     "haryana": {
@@ -338,7 +338,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:11:11 IST"
     },
     "chandigarh": {
@@ -355,7 +355,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:11:11 IST"
     },
     "himachal-pradesh": {
@@ -372,7 +372,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:11:11 IST"
     },
     "jammu-kashmir": {
@@ -450,15 +450,15 @@
       "rate24k": 12764,
       "rate22k_8g": 93600,
       "silver": 165,
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/kolkata.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-18 00:02:26 IST"
+      "last_changed": "2026-12-18 00:20:57 IST"
     },
     "odisha": {
       "name": "Odisha",
@@ -474,7 +474,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:02:26 IST"
     },
     "assam": {
@@ -491,7 +491,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:15:52 IST"
     },
     "north-east": {
@@ -508,7 +508,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-18 00:15:52 IST"
     }
   }

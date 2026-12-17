@@ -10856,8 +10856,16 @@
     "rate24k": 12779,
     "silver": 165,
     "source": "goodreturns"
+   },
+   "west-bengal": {
+    "at": "00:20",
+    "rate18k": 9573,
+    "rate22k": 11700,
+    "rate24k": 12764,
+    "silver": 165,
+    "source": "goodreturns"
    }
   }
  },
- "updated": "2026-12-18 00:15:52 IST"
+ "updated": "2026-12-18 00:20:57 IST"
 }
