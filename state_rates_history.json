@@ -10665,6 +10665,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "assam": {
+    "at": "00:25",
+    "rate18k": 9553,
+    "rate22k": 11675,
+    "rate24k": 12737,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "bihar": {
     "at": "00:10",
     "rate18k": 9558,
@@ -10801,6 +10809,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "north-east": {
+    "at": "00:25",
+    "rate18k": 9553,
+    "rate22k": 11675,
+    "rate24k": 12737,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "odisha": {
     "at": "00:10",
     "rate18k": 9553,
@@ -10875,5 +10891,5 @@
    }
   }
  },
- "updated": "2026-12-19 00:16:05 IST"
+ "updated": "2026-12-19 00:25:46 IST"
 }
