@@ -10650,10 +10650,10 @@
   },
   "2026-12-19": {
    "andaman-nicobar": {
-    "at": "00:05",
-    "rate18k": 9560,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9559,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10666,10 +10666,10 @@
     "source": "goodreturns"
    },
    "assam": {
-    "at": "00:25",
-    "rate18k": 9553,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9552,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10698,10 +10698,10 @@
     "source": "goodreturns"
    },
    "delhi": {
-    "at": "00:05",
-    "rate18k": 9568,
-    "rate22k": 11690,
-    "rate24k": 12753,
+    "at": "05:05",
+    "rate18k": 9567,
+    "rate22k": 11689,
+    "rate24k": 12752,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10714,18 +10714,18 @@
     "source": "goodreturns"
    },
    "goa": {
-    "at": "00:05",
-    "rate18k": 9553,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9552,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
    "gujarat": {
-    "at": "00:05",
-    "rate18k": 9558,
-    "rate22k": 11680,
-    "rate24k": 12743,
+    "at": "05:05",
+    "rate18k": 9557,
+    "rate22k": 11679,
+    "rate24k": 12742,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10746,10 +10746,10 @@
     "source": "goodreturns"
    },
    "jammu-kashmir": {
-    "at": "00:05",
-    "rate18k": 9568,
-    "rate22k": 11690,
-    "rate24k": 12753,
+    "at": "05:05",
+    "rate18k": 9567,
+    "rate22k": 11689,
+    "rate24k": 12752,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10762,10 +10762,10 @@
     "source": "goodreturns"
    },
    "karnataka": {
-    "at": "00:01",
-    "rate18k": 9553,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9552,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10778,10 +10778,10 @@
     "source": "goodreturns"
    },
    "ladakh": {
-    "at": "00:05",
-    "rate18k": 9568,
-    "rate22k": 11690,
-    "rate24k": 12753,
+    "at": "05:05",
+    "rate18k": 9567,
+    "rate22k": 11689,
+    "rate24k": 12752,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10802,34 +10802,34 @@
     "source": "goodreturns"
    },
    "maharashtra": {
-    "at": "00:05",
-    "rate18k": 9553,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9552,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
    "north-east": {
-    "at": "00:25",
-    "rate18k": 9553,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9552,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
    "odisha": {
-    "at": "00:10",
-    "rate18k": 9553,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9552,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
    "puducherry": {
-    "at": "00:05",
-    "rate18k": 9560,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9559,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10850,18 +10850,18 @@
     "source": "goodreturns"
    },
    "tamil-nadu": {
-    "at": "00:05",
-    "rate18k": 9560,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9559,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
    "telangana": {
-    "at": "00:05",
-    "rate18k": 9553,
-    "rate22k": 11675,
-    "rate24k": 12737,
+    "at": "05:05",
+    "rate18k": 9552,
+    "rate22k": 11674,
+    "rate24k": 12736,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10891,5 +10891,5 @@
    }
   }
  },
- "updated": "2026-12-19 05:01:09 IST"
+ "updated": "2026-12-19 05:05:45 IST"
 }
