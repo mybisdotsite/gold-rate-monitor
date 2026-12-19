@@ -10681,6 +10681,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "chandigarh": {
+    "at": "00:31",
+    "rate18k": 9576,
+    "rate22k": 11700,
+    "rate24k": 12763,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "chhattisgarh": {
     "at": "00:01",
     "rate18k": 9561,
@@ -10718,6 +10726,22 @@
     "rate18k": 9566,
     "rate22k": 11690,
     "rate24k": 12753,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "haryana": {
+    "at": "00:31",
+    "rate18k": 9576,
+    "rate22k": 11700,
+    "rate24k": 12763,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "himachal-pradesh": {
+    "at": "00:31",
+    "rate18k": 9576,
+    "rate22k": 11700,
+    "rate24k": 12763,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10769,6 +10793,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "madhya-pradesh": {
+    "at": "00:31",
+    "rate18k": 9566,
+    "rate22k": 11690,
+    "rate24k": 12753,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "maharashtra": {
     "at": "00:15",
     "rate18k": 9561,
@@ -10798,6 +10830,22 @@
     "rate18k": 9560,
     "rate22k": 11685,
     "rate24k": 12748,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "punjab": {
+    "at": "00:31",
+    "rate18k": 9576,
+    "rate22k": 11700,
+    "rate24k": 12763,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "rajasthan": {
+    "at": "00:31",
+    "rate18k": 9576,
+    "rate22k": 11700,
+    "rate24k": 12763,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10843,5 +10891,5 @@
    }
   }
  },
- "updated": "2026-12-20 00:25:38 IST"
+ "updated": "2026-12-20 00:31:23 IST"
 }
