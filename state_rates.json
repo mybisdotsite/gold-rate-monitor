@@ -1,39 +1,39 @@
 {
-  "last_changed": "2026-12-20 00:01:14 IST",
+  "last_changed": "2026-12-20 00:05:45 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
       "rate22k": 11685,
-      "rate18k": 9565,
-      "rate24k": null,
+      "rate18k": 9561,
+      "rate24k": 12748,
       "rate22k_8g": 93480,
       "silver": 165,
-      "date": "2026-12-19",
-      "source": "akgsma",
-      "source_label": "AKGSMA (Kerala board)",
-      "source_url": "http://akgsma.com/index.php",
-      "official": true,
-      "stale": true,
+      "date": "2026-12-20",
+      "source": "goodreturns",
+      "source_label": "Goodreturns",
+      "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
+      "official": false,
+      "stale": false,
       "silver_source": "board",
       "silver_stale": true,
-      "last_changed": "2026-12-20 00:01:14 IST"
+      "last_changed": "2026-12-20 00:05:45 IST"
     },
     "lakshadweep": {
       "name": "Lakshadweep",
       "rate22k": 11685,
-      "rate18k": 9565,
-      "rate24k": null,
+      "rate18k": 9561,
+      "rate24k": 12748,
       "rate22k_8g": 93480,
       "silver": 165,
-      "date": "2026-12-19",
-      "source": "akgsma",
-      "source_label": "AKGSMA (Kerala board)",
-      "source_url": "http://akgsma.com/index.php",
-      "official": true,
-      "stale": true,
+      "date": "2026-12-20",
+      "source": "goodreturns",
+      "source_label": "Goodreturns",
+      "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
+      "official": false,
+      "stale": false,
       "silver_source": "board",
       "silver_stale": true,
-      "last_changed": "2026-12-20 00:01:14 IST"
+      "last_changed": "2026-12-20 00:05:45 IST"
     },
     "tamil-nadu": {
       "name": "Tamil Nadu",
@@ -321,7 +321,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-20 00:01:14 IST"
     },
     "haryana": {
@@ -338,7 +338,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-20 00:01:14 IST"
     },
     "chandigarh": {
@@ -355,7 +355,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-20 00:01:14 IST"
     },
     "himachal-pradesh": {
@@ -372,7 +372,7 @@
       "official": false,
       "stale": true,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-20 00:01:14 IST"
     },
     "jammu-kashmir": {
@@ -484,15 +484,15 @@
       "rate24k": 12748,
       "rate22k_8g": 93480,
       "silver": 165,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/guwahati.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-20 00:01:14 IST"
+      "last_changed": "2026-12-20 00:05:45 IST"
     },
     "north-east": {
       "name": "Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura",
@@ -501,15 +501,15 @@
       "rate24k": 12748,
       "rate22k_8g": 93480,
       "silver": 165,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/guwahati.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-20 00:01:14 IST"
+      "last_changed": "2026-12-20 00:05:45 IST"
     }
   }
 }
