@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 22 December 2026, 12:01 AM IST
+### 22 December 2026, 12:10 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,645 | ₹ 9,528 | ₹ 12,704 | 2026-12-21 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | ⏳ stale |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,645 | ₹ 9,528 | ₹ 12,704 | 2026-12-21 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | ⏳ stale |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-22 00:01:20 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-22 00:10:55 IST</sub>
 
 </div>
 
