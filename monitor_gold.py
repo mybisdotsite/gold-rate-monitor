@@ -18,10 +18,13 @@ import state_rates
 IST = pytz.timezone("Asia/Kolkata")
 DERIVED_KERALA_SOURCE = "AKGSMA_DERIVED"
 
-USER_AGENTS = [
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:121.0) Gecko/20100101 Firefox/121.0",
-]
+# The board's address, and our own honest name.
+# 21 Dec 2026: this checker used to call itself Chrome. AKGSMA's host began testing visitors that
+# claim to be a browser ("Checking your browser before accessing", HTTP 403) and refused it for a
+# day, so 16 shops got the previous day's price. A plainly named checker is let in. Do not put a
+# browser name back, and if the board ever refuses this name, respect it: state_rates.py has backups.
+AKGSMA_URL = "https://www.akgsma.com/"
+USER_AGENT = "gold-rate-monitor/1.0"
 
 
 # ============================================================================
@@ -99,12 +102,15 @@ def now_ist_string():
 
 def fetch_akgsma_rates():
     """Fetch AKGSMA rates. Returns dict or None on failure."""
-    url = "http://akgsma.com/index.php"
-
-    for attempt, user_agent in enumerate(USER_AGENTS, 1):
+    for attempt in (1, 2):
         try:
-            log(f"Attempt {attempt}/{len(USER_AGENTS)}", "AKGSMA")
-            response = requests.get(url, headers={"User-Agent": user_agent}, timeout=15)
+            log(f"Attempt {attempt}/2", "AKGSMA")
+            response = requests.get(AKGSMA_URL, headers={"User-Agent": USER_AGENT}, timeout=15)
+            if response.status_code in (401, 403, 429):
+                # Refused: asking again at once does not help. Say why, so the log explains itself.
+                reason = BeautifulSoup(response.text, "html.parser").get_text(" ", strip=True)[:120]
+                log(f"REFUSED by the board's site (HTTP {response.status_code}): {reason}", "AKGSMA")
+                break
             response.raise_for_status()
             response.encoding = "utf-8"
 
