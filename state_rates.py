@@ -308,7 +308,7 @@ class SourceReader:
 
     def url(self, key, city):
         if key == "akgsma":
-            return "http://akgsma.com/index.php"
+            return "https://www.akgsma.com/"
         return SOURCE_URLS[key](city)
 
     def read(self, key, city):
