@@ -1,39 +1,39 @@
 {
-  "last_changed": "2026-12-23 00:20:50 IST",
+  "last_changed": "2026-12-23 00:25:40 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
       "rate22k": 11540,
-      "rate18k": 9440,
-      "rate24k": null,
+      "rate18k": 9442,
+      "rate24k": 12589,
       "rate22k_8g": 92320,
       "silver": 160,
-      "date": "2026-12-22",
-      "source": "akgsma",
-      "source_label": "AKGSMA (Kerala board)",
-      "source_url": "https://www.akgsma.com/",
-      "official": true,
-      "stale": true,
+      "date": "2026-12-23",
+      "source": "goodreturns",
+      "source_label": "Goodreturns",
+      "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
+      "official": false,
+      "stale": false,
       "silver_source": "board",
       "silver_stale": true,
-      "last_changed": "2026-12-23 00:01:14 IST"
+      "last_changed": "2026-12-23 00:25:40 IST"
     },
     "lakshadweep": {
       "name": "Lakshadweep",
       "rate22k": 11540,
-      "rate18k": 9440,
-      "rate24k": null,
+      "rate18k": 9442,
+      "rate24k": 12589,
       "rate22k_8g": 92320,
       "silver": 160,
-      "date": "2026-12-22",
-      "source": "akgsma",
-      "source_label": "AKGSMA (Kerala board)",
-      "source_url": "https://www.akgsma.com/",
-      "official": true,
-      "stale": true,
+      "date": "2026-12-23",
+      "source": "goodreturns",
+      "source_label": "Goodreturns",
+      "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
+      "official": false,
+      "stale": false,
       "silver_source": "board",
       "silver_stale": true,
-      "last_changed": "2026-12-23 00:01:14 IST"
+      "last_changed": "2026-12-23 00:25:40 IST"
     },
     "tamil-nadu": {
       "name": "Tamil Nadu",
@@ -236,7 +236,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-23 00:20:50 IST"
     },
     "chhattisgarh": {
@@ -253,7 +253,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-23 00:20:50 IST"
     },
     "delhi": {
