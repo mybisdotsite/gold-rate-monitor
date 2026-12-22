@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-22 05:10:55 IST",
+  "last_changed": "2026-12-22 09:25:41 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -88,10 +88,10 @@
     },
     "karnataka": {
       "name": "Karnataka",
-      "rate22k": 11644,
-      "rate18k": 9527,
-      "rate24k": 12703,
-      "rate22k_8g": 93152,
+      "rate22k": 11540,
+      "rate18k": 9442,
+      "rate24k": 12589,
+      "rate22k_8g": 92320,
       "silver": 165,
       "date": "2026-12-22",
       "source": "goodreturns",
@@ -101,7 +101,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-22 05:01:27 IST"
+      "last_changed": "2026-12-22 09:25:41 IST"
     },
     "telangana": {
       "name": "Telangana",
@@ -483,7 +483,7 @@
       "rate18k": 9527,
       "rate24k": 12703,
       "rate22k_8g": 93152,
-      "silver": 165,
+      "silver": 160,
       "date": "2026-12-22",
       "source": "goodreturns",
       "source_label": "Goodreturns",
@@ -492,7 +492,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-22 05:05:47 IST"
+      "last_changed": "2026-12-22 09:25:41 IST"
     },
     "north-east": {
       "name": "Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura",
@@ -500,7 +500,7 @@
       "rate18k": 9527,
       "rate24k": 12703,
       "rate22k_8g": 93152,
-      "silver": 165,
+      "silver": 160,
       "date": "2026-12-22",
       "source": "goodreturns",
       "source_label": "Goodreturns",
@@ -509,7 +509,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-22 05:05:47 IST"
+      "last_changed": "2026-12-22 09:25:41 IST"
     }
   }
 }

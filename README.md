@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 22 December 2026, 05:10 AM IST
+### 22 December 2026, 09:25 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -63,7 +63,7 @@
 | Tamil Nadu | ₹ 11,644 | ₹ 9,529 | ₹ 12,746 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
 | Puducherry | ₹ 11,644 | ₹ 9,529 | ₹ 12,746 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
 | Andaman & Nicobar | ₹ 11,644 | ₹ 9,529 | ₹ 12,746 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
-| Karnataka | ₹ 11,644 | ₹ 9,527 | ₹ 12,703 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
+| Karnataka | ₹ 11,540 | ₹ 9,442 | ₹ 12,589 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
 | Telangana | ₹ 11,644 | ₹ 9,527 | ₹ 12,703 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
 | Andhra Pradesh | ₹ 11,644 | ₹ 9,527 | ₹ 12,703 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
 | Maharashtra | ₹ 11,644 | ₹ 9,527 | ₹ 12,703 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,644 | ₹ 9,527 | ₹ 12,703 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,644 | ₹ 9,527 | ₹ 12,703 | 2026-12-22 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-22 05:10:55 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-22 09:25:41 IST</sub>
 
 </div>
 
