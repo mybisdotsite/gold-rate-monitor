@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 24 December 2026, 12:22 AM IST
+### 24 December 2026, 01:01 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -60,9 +60,9 @@
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
 | Kerala | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
 | Lakshadweep | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
-| Tamil Nadu | ₹ 11,560 | ₹ 9,460 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
-| Puducherry | ₹ 11,560 | ₹ 9,460 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
-| Andaman & Nicobar | ₹ 11,560 | ₹ 9,460 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Tamil Nadu | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Groww](https://groww.in/gold-rates/gold-rate-today-in-chennai) | 🟢 |
+| Puducherry | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Groww](https://groww.in/gold-rates/gold-rate-today-in-chennai) | 🟢 |
+| Andaman & Nicobar | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Groww](https://groww.in/gold-rates/gold-rate-today-in-chennai) | 🟢 |
 | Karnataka | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
 | Telangana | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
 | Andhra Pradesh | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
@@ -86,10 +86,10 @@
 | Jharkhand | ₹ 11,565 | ₹ 9,463 | ₹ 12,616 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
 | West Bengal | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kolkata.html) | 🟢 |
 | Odisha | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bhubaneswar.html) | 🟢 |
-| Assam | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
-| Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
+| Assam | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Groww](https://groww.in/gold-rates/gold-rate-today-in-guwahati) | 🟢 |
+| Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Groww](https://groww.in/gold-rates/gold-rate-today-in-guwahati) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-24 00:22:15 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-24 01:01:14 IST</sub>
 
 </div>
 
