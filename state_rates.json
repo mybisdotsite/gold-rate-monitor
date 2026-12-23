@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-24 00:15:55 IST",
+  "last_changed": "2026-12-24 00:22:15 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -14,8 +14,8 @@
       "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
+      "silver_source": "goodreturns",
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:10:48 IST"
     },
     "lakshadweep": {
@@ -31,8 +31,8 @@
       "source_url": "https://www.goodreturns.in/gold-rates/kochi.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
+      "silver_source": "goodreturns",
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:10:48 IST"
     },
     "tamil-nadu": {
@@ -117,7 +117,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:05:42 IST"
     },
     "andhra-pradesh": {
@@ -127,15 +127,15 @@
       "rate24k": 12611,
       "rate22k_8g": 92480,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/vijayawada.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "maharashtra": {
       "name": "Maharashtra",
@@ -195,15 +195,15 @@
       "rate24k": 12616,
       "rate22k_8g": 92520,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/surat.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "rajasthan": {
       "name": "Rajasthan",
@@ -212,15 +212,15 @@
       "rate24k": 12626,
       "rate22k_8g": 92600,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/jaipur.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "silver_stale": false,
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "madhya-pradesh": {
       "name": "Madhya Pradesh",
@@ -229,15 +229,15 @@
       "rate24k": 12616,
       "rate22k_8g": 92520,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/indore.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "chhattisgarh": {
       "name": "Chhattisgarh",
@@ -280,15 +280,15 @@
       "rate24k": 12626,
       "rate22k_8g": 92600,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/lucknow.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "uttarakhand": {
       "name": "Uttarakhand",
@@ -297,15 +297,15 @@
       "rate24k": 12626,
       "rate22k_8g": 92600,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/lucknow.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "punjab": {
       "name": "Punjab",
@@ -314,15 +314,15 @@
       "rate24k": 12626,
       "rate22k_8g": 92600,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/chandigarh.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "haryana": {
       "name": "Haryana",
@@ -331,15 +331,15 @@
       "rate24k": 12626,
       "rate22k_8g": 92600,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/chandigarh.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "chandigarh": {
       "name": "Chandigarh",
@@ -348,15 +348,15 @@
       "rate24k": 12626,
       "rate22k_8g": 92600,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/chandigarh.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "himachal-pradesh": {
       "name": "Himachal Pradesh",
@@ -365,15 +365,15 @@
       "rate24k": 12626,
       "rate22k_8g": 92600,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/chandigarh.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "jammu-kashmir": {
       "name": "Jammu & Kashmir",
@@ -416,15 +416,15 @@
       "rate24k": 12616,
       "rate22k_8g": 92520,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/patna.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "jharkhand": {
       "name": "Jharkhand",
@@ -433,15 +433,15 @@
       "rate24k": 12616,
       "rate22k_8g": 92520,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/patna.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": true,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "west-bengal": {
       "name": "West Bengal",
@@ -457,7 +457,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:10:48 IST"
     },
     "odisha": {
@@ -467,15 +467,15 @@
       "rate24k": 12611,
       "rate22k_8g": 92480,
       "silver": 160,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/bhubaneswar.html",
       "official": false,
-      "stale": true,
+      "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-24 00:01:19 IST"
+      "last_changed": "2026-12-24 00:22:15 IST"
     },
     "assam": {
       "name": "Assam",
