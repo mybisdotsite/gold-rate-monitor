@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-24 01:05:45 IST",
+  "last_changed": "2026-12-24 01:31:18 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -38,53 +38,53 @@
     "tamil-nadu": {
       "name": "Tamil Nadu",
       "rate22k": 11560,
-      "rate18k": 9458,
-      "rate24k": 12611,
+      "rate18k": 9460,
+      "rate24k": null,
       "rate22k_8g": 92480,
       "silver": 160,
-      "date": "2026-12-24",
-      "source": "groww",
-      "source_label": "Groww",
-      "source_url": "https://groww.in/gold-rates/gold-rate-today-in-chennai",
-      "official": false,
-      "stale": false,
+      "date": "2026-12-23",
+      "source": "cwja",
+      "source_label": "CWJA (Chennai board)",
+      "source_url": "https://cwja.org.in/",
+      "official": true,
+      "stale": true,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-24 01:01:14 IST"
+      "last_changed": "2026-12-24 01:31:18 IST"
     },
     "puducherry": {
       "name": "Puducherry",
       "rate22k": 11560,
-      "rate18k": 9458,
-      "rate24k": 12611,
+      "rate18k": 9460,
+      "rate24k": null,
       "rate22k_8g": 92480,
       "silver": 160,
-      "date": "2026-12-24",
-      "source": "groww",
-      "source_label": "Groww",
-      "source_url": "https://groww.in/gold-rates/gold-rate-today-in-chennai",
-      "official": false,
-      "stale": false,
+      "date": "2026-12-23",
+      "source": "cwja",
+      "source_label": "CWJA (Chennai board)",
+      "source_url": "https://cwja.org.in/",
+      "official": true,
+      "stale": true,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-24 01:01:14 IST"
+      "last_changed": "2026-12-24 01:31:18 IST"
     },
     "andaman-nicobar": {
       "name": "Andaman & Nicobar",
       "rate22k": 11560,
-      "rate18k": 9458,
-      "rate24k": 12611,
+      "rate18k": 9460,
+      "rate24k": null,
       "rate22k_8g": 92480,
       "silver": 160,
-      "date": "2026-12-24",
-      "source": "groww",
-      "source_label": "Groww",
-      "source_url": "https://groww.in/gold-rates/gold-rate-today-in-chennai",
-      "official": false,
-      "stale": false,
+      "date": "2026-12-23",
+      "source": "cwja",
+      "source_label": "CWJA (Chennai board)",
+      "source_url": "https://cwja.org.in/",
+      "official": true,
+      "stale": true,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-24 01:01:14 IST"
+      "last_changed": "2026-12-24 01:31:18 IST"
     },
     "karnataka": {
       "name": "Karnataka",
@@ -236,7 +236,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:22:15 IST"
     },
     "chhattisgarh": {
@@ -287,7 +287,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:22:15 IST"
     },
     "uttarakhand": {
@@ -304,7 +304,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:22:15 IST"
     },
     "punjab": {
