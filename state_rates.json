@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-24 00:10:48 IST",
+  "last_changed": "2026-12-24 00:15:55 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -48,8 +48,8 @@
       "source_url": "https://www.goodreturns.in/gold-rates/chennai.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
+      "silver_source": "goodreturns",
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:01:19 IST"
     },
     "puducherry": {
@@ -65,8 +65,8 @@
       "source_url": "https://www.goodreturns.in/gold-rates/chennai.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
+      "silver_source": "goodreturns",
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:01:19 IST"
     },
     "andaman-nicobar": {
@@ -82,8 +82,8 @@
       "source_url": "https://www.goodreturns.in/gold-rates/chennai.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
+      "silver_source": "goodreturns",
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:01:19 IST"
     },
     "karnataka": {
@@ -92,16 +92,16 @@
       "rate18k": 9458,
       "rate24k": 12611,
       "rate22k_8g": 92480,
-      "silver": 148,
+      "silver": 160,
       "date": "2026-12-24",
       "source": "goodreturns",
       "source_label": "Goodreturns",
       "source_url": "https://www.goodreturns.in/gold-rates/bangalore.html",
       "official": false,
       "stale": false,
-      "silver_source": "board",
-      "silver_stale": true,
-      "last_changed": "2026-12-24 00:05:42 IST"
+      "silver_source": "goodreturns",
+      "silver_stale": false,
+      "last_changed": "2026-12-24 00:15:55 IST"
     },
     "telangana": {
       "name": "Telangana",
@@ -151,7 +151,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:05:42 IST"
     },
     "goa": {
@@ -168,7 +168,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:05:42 IST"
     },
     "gujarat": {
@@ -185,7 +185,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:10:48 IST"
     },
     "dnh-dd": {
@@ -270,7 +270,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:05:42 IST"
     },
     "uttar-pradesh": {
@@ -389,7 +389,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:05:42 IST"
     },
     "ladakh": {
@@ -406,7 +406,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-24 00:05:42 IST"
     },
     "bihar": {
