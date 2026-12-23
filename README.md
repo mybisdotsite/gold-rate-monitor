@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 24 December 2026, 01:31 AM IST
+### 24 December 2026, 01:35 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -60,9 +60,9 @@
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
 | Kerala | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
 | Lakshadweep | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
-| Tamil Nadu | ₹ 11,560 | ₹ 9,460 | — | 2026-12-23 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | ⏳ stale |
-| Puducherry | ₹ 11,560 | ₹ 9,460 | — | 2026-12-23 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | ⏳ stale |
-| Andaman & Nicobar | ₹ 11,560 | ₹ 9,460 | — | 2026-12-23 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | ⏳ stale |
+| Tamil Nadu | ₹ 11,560 | ₹ 9,460 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Puducherry | ₹ 11,560 | ₹ 9,460 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Andaman & Nicobar | ₹ 11,560 | ₹ 9,460 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
 | Karnataka | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
 | Telangana | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
 | Andhra Pradesh | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,560 | ₹ 9,458 | ₹ 12,611 | 2026-12-24 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-24 01:31:18 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-24 01:35:41 IST</sub>
 
 </div>
 
