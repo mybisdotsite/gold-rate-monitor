@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-25 00:31:18 IST",
+  "last_changed": "2026-12-25 05:01:06 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -190,10 +190,10 @@
     },
     "dnh-dd": {
       "name": "Dadra Nagar Haveli & Daman Diu",
-      "rate22k": 11645,
-      "rate18k": 9529,
-      "rate24k": 12703,
-      "rate22k_8g": 93160,
+      "rate22k": 11646,
+      "rate18k": 9530,
+      "rate24k": 12704,
+      "rate22k_8g": 93168,
       "silver": 160,
       "date": "2026-12-25",
       "source": "goodreturns",
@@ -203,7 +203,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-25 00:31:18 IST"
+      "last_changed": "2026-12-25 05:01:06 IST"
     },
     "rajasthan": {
       "name": "Rajasthan",
@@ -445,10 +445,10 @@
     },
     "west-bengal": {
       "name": "West Bengal",
-      "rate22k": 11640,
-      "rate18k": 9524,
-      "rate24k": 12698,
-      "rate22k_8g": 93120,
+      "rate22k": 11641,
+      "rate18k": 9525,
+      "rate24k": 12699,
+      "rate22k_8g": 93128,
       "silver": 160,
       "date": "2026-12-25",
       "source": "goodreturns",
@@ -458,7 +458,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-25 00:31:18 IST"
+      "last_changed": "2026-12-25 05:01:06 IST"
     },
     "odisha": {
       "name": "Odisha",
