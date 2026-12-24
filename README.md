@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 25 December 2026, 12:01 AM IST
+### 25 December 2026, 12:10 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -58,8 +58,8 @@
 
 | State / UT | 22 ct | 18 ct | 24 ct | Date | Source | Status |
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
-| Kerala | ₹ 11,640 | ₹ 9,525 | — | 2026-12-24 | 🏛️ [AKGSMA (Kerala board)](https://www.akgsma.com/) | ⏳ stale |
-| Lakshadweep | ₹ 11,640 | ₹ 9,525 | — | 2026-12-24 | 🏛️ [AKGSMA (Kerala board)](https://www.akgsma.com/) | ⏳ stale |
+| Kerala | ₹ 11,640 | ₹ 9,524 | ₹ 12,698 | 2026-12-25 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
+| Lakshadweep | ₹ 11,640 | ₹ 9,524 | ₹ 12,698 | 2026-12-25 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
 | Tamil Nadu | ₹ 11,640 | ₹ 9,525 | — | 2026-12-24 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | ⏳ stale |
 | Puducherry | ₹ 11,640 | ₹ 9,525 | — | 2026-12-24 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | ⏳ stale |
 | Andaman & Nicobar | ₹ 11,640 | ₹ 9,525 | — | 2026-12-24 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | ⏳ stale |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,640 | ₹ 9,524 | ₹ 12,698 | 2026-12-25 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,640 | ₹ 9,524 | ₹ 12,698 | 2026-12-25 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-25 00:01:13 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-25 00:10:51 IST</sub>
 
 </div>
 
