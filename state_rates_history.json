@@ -10657,6 +10657,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "andhra-pradesh": {
+    "at": "00:25",
+    "rate18k": 9544,
+    "rate22k": 11665,
+    "rate24k": 12726,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "assam": {
     "at": "00:10",
     "rate18k": 9544,
@@ -10694,6 +10702,14 @@
     "rate18k": 9559,
     "rate22k": 11680,
     "rate24k": 12741,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "dnh-dd": {
+    "at": "00:25",
+    "rate18k": 9549,
+    "rate22k": 11670,
+    "rate24k": 12731,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10875,5 +10891,5 @@
    }
   }
  },
- "updated": "2026-12-26 00:20:51 IST"
+ "updated": "2026-12-26 00:25:42 IST"
 }
