@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-26 00:25:42 IST",
+  "last_changed": "2026-12-26 05:01:05 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -190,10 +190,10 @@
     },
     "dnh-dd": {
       "name": "Dadra Nagar Haveli & Daman Diu",
-      "rate22k": 11670,
-      "rate18k": 9549,
-      "rate24k": 12731,
-      "rate22k_8g": 93360,
+      "rate22k": 11671,
+      "rate18k": 9550,
+      "rate24k": 12732,
+      "rate22k_8g": 93368,
       "silver": 165,
       "date": "2026-12-26",
       "source": "goodreturns",
@@ -203,7 +203,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-26 00:25:42 IST"
+      "last_changed": "2026-12-26 05:01:05 IST"
     },
     "rajasthan": {
       "name": "Rajasthan",
@@ -321,7 +321,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-26 00:02:23 IST"
     },
     "haryana": {
@@ -338,7 +338,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-26 00:02:23 IST"
     },
     "chandigarh": {
@@ -355,7 +355,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-26 00:02:23 IST"
     },
     "himachal-pradesh": {
@@ -372,7 +372,7 @@
       "official": false,
       "stale": false,
       "silver_source": "goodreturns",
-      "silver_stale": true,
+      "silver_stale": false,
       "last_changed": "2026-12-26 00:02:23 IST"
     },
     "jammu-kashmir": {
