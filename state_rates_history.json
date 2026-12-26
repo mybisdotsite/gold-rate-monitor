@@ -10706,10 +10706,10 @@
     "source": "goodreturns"
    },
    "dnh-dd": {
-    "at": "09:31",
-    "rate18k": 9559,
+    "at": "11:55",
+    "rate18k": 9549,
     "rate22k": 11670,
-    "rate24k": 12741,
+    "rate24k": 12731,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10722,10 +10722,10 @@
     "source": "goodreturns"
    },
    "gujarat": {
-    "at": "09:31",
-    "rate18k": 9559,
+    "at": "11:55",
+    "rate18k": 9549,
     "rate22k": 11670,
-    "rate24k": 12741,
+    "rate24k": 12731,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10891,5 +10891,5 @@
    }
   }
  },
- "updated": "2026-12-26 10:55:54 IST"
+ "updated": "2026-12-26 11:55:46 IST"
 }
