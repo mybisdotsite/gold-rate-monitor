@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 26 December 2026, 05:10 AM IST
+### 26 December 2026, 09:10 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -26,7 +26,7 @@
 | **🥈 GOLD 18K** | **₹ 9,545** | per gram | +₹25 |
 | **⚪ SILVER 999** | **₹ 165** | per gram | +₹25 |
 
-**📅 Rate Date:** 25/12/2026  
+**📅 Rate Date:** 26/12/2026  
 **🕐 First Tracked:** 2026-06-13 09:15:49 IST  
 **🔄 Last Changed:** 2026-12-24 09:31:20 IST
 
@@ -43,7 +43,7 @@
 |:--------------:|:-------------:|:---------:|:---------:|
 | **👑 1 PAVAN** | **₹ 93,320** | 8 grams (22K) | +₹200 |
 
-**📅 Rate Date:** 25 December 2026
+**📅 Rate Date:** 26 December 2026
 **🕐 First Tracked:** 2026-06-10 09:30:59 IST
 **🔄 Last Changed:** 2026-12-24 09:31:20 IST
 
@@ -58,8 +58,8 @@
 
 | State / UT | 22 ct | 18 ct | 24 ct | Date | Source | Status |
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
-| Kerala | ₹ 11,666 | ₹ 9,545 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
-| Lakshadweep | ₹ 11,666 | ₹ 9,545 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kochi.html) | 🟢 |
+| Kerala | ₹ 11,665 | ₹ 9,545 | — | 2026-12-26 | 🏛️ [AKGSMA (Kerala board)](https://www.akgsma.com/) | 🟢 |
+| Lakshadweep | ₹ 11,665 | ₹ 9,545 | — | 2026-12-26 | 🏛️ [AKGSMA (Kerala board)](https://www.akgsma.com/) | 🟢 |
 | Tamil Nadu | ₹ 11,666 | ₹ 9,546 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
 | Puducherry | ₹ 11,666 | ₹ 9,546 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
 | Andaman & Nicobar | ₹ 11,666 | ₹ 9,546 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,666 | ₹ 9,545 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,666 | ₹ 9,545 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-26 05:10:48 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-26 09:10:45 IST</sub>
 
 </div>
 

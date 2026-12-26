@@ -10770,12 +10770,12 @@
     "source": "goodreturns"
    },
    "kerala": {
-    "at": "05:10",
+    "at": "09:10",
     "rate18k": 9545,
-    "rate22k": 11666,
-    "rate24k": 12727,
+    "rate22k": 11665,
+    "rate24k": null,
     "silver": 165,
-    "source": "goodreturns"
+    "source": "akgsma"
    },
    "ladakh": {
     "at": "05:05",
@@ -10786,12 +10786,12 @@
     "source": "goodreturns"
    },
    "lakshadweep": {
-    "at": "05:10",
+    "at": "09:10",
     "rate18k": 9545,
-    "rate22k": 11666,
-    "rate24k": 12727,
+    "rate22k": 11665,
+    "rate24k": null,
     "silver": 165,
-    "source": "goodreturns"
+    "source": "akgsma"
    },
    "madhya-pradesh": {
     "at": "05:05",
@@ -10891,5 +10891,5 @@
    }
   }
  },
- "updated": "2026-12-26 05:10:48 IST"
+ "updated": "2026-12-26 09:10:45 IST"
 }

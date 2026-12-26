@@ -1,7 +1,7 @@
 {
   "last_rates": {
-    "date": "25 December 2026",
-    "date_raw": "25 December 2026",
+    "date": "26 December 2026",
+    "date_raw": "26 December 2026",
     "today_rate": "93320",
     "morning": null,
     "afternoon": null,
@@ -3612,6 +3612,6 @@
       ]
     }
   ],
-  "last_updated": "2026-12-26 05:10:48 IST",
+  "last_updated": "2026-12-26 09:10:45 IST",
   "consecutive_failures": 0
 }
