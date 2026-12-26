@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 26 December 2026, 09:10 AM IST
+### 26 December 2026, 09:15 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -60,9 +60,9 @@
 |:-----------|------:|------:|------:|:----:|:-------|:------:|
 | Kerala | ₹ 11,665 | ₹ 9,545 | — | 2026-12-26 | 🏛️ [AKGSMA (Kerala board)](https://www.akgsma.com/) | 🟢 |
 | Lakshadweep | ₹ 11,665 | ₹ 9,545 | — | 2026-12-26 | 🏛️ [AKGSMA (Kerala board)](https://www.akgsma.com/) | 🟢 |
-| Tamil Nadu | ₹ 11,666 | ₹ 9,546 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
-| Puducherry | ₹ 11,666 | ₹ 9,546 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
-| Andaman & Nicobar | ₹ 11,666 | ₹ 9,546 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chennai.html) | 🟢 |
+| Tamil Nadu | ₹ 11,665 | ₹ 9,545 | — | 2026-12-26 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
+| Puducherry | ₹ 11,665 | ₹ 9,545 | — | 2026-12-26 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
+| Andaman & Nicobar | ₹ 11,665 | ₹ 9,545 | — | 2026-12-26 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
 | Karnataka | ₹ 11,666 | ₹ 9,545 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
 | Telangana | ₹ 11,666 | ₹ 9,545 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
 | Andhra Pradesh | ₹ 11,666 | ₹ 9,545 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,666 | ₹ 9,545 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,666 | ₹ 9,545 | ₹ 12,727 | 2026-12-26 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-26 09:10:45 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-26 09:15:45 IST</sub>
 
 </div>
 
