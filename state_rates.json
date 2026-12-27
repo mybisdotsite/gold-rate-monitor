@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-28 05:15:48 IST",
+  "last_changed": "2026-12-28 05:20:43 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -241,10 +241,10 @@
     },
     "chhattisgarh": {
       "name": "Chhattisgarh",
-      "rate22k": 11665,
-      "rate18k": 9544,
-      "rate24k": 12726,
-      "rate22k_8g": 93320,
+      "rate22k": 11664,
+      "rate18k": 9543,
+      "rate24k": 12725,
+      "rate22k_8g": 93312,
       "silver": 165,
       "date": "2026-12-28",
       "source": "goodreturns",
@@ -254,7 +254,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-28 00:10:47 IST"
+      "last_changed": "2026-12-28 05:20:43 IST"
     },
     "delhi": {
       "name": "Delhi",
