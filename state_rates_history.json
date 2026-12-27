@@ -10705,6 +10705,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "dnh-dd": {
+    "at": "00:32",
+    "rate18k": 9549,
+    "rate22k": 11670,
+    "rate24k": 12731,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "goa": {
     "at": "00:25",
     "rate18k": 9544,
@@ -10833,6 +10841,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "rajasthan": {
+    "at": "00:32",
+    "rate18k": 9559,
+    "rate22k": 11680,
+    "rate24k": 12741,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "tamil-nadu": {
     "at": "00:25",
     "rate18k": 9545,
@@ -10875,5 +10891,5 @@
    }
   }
  },
- "updated": "2026-12-28 00:25:38 IST"
+ "updated": "2026-12-28 00:32:29 IST"
 }
