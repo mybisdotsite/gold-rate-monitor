@@ -10681,6 +10681,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "chhattisgarh": {
+    "at": "00:10",
+    "rate18k": 9544,
+    "rate22k": 11665,
+    "rate24k": 12726,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "haryana": {
     "at": "00:01",
     "rate18k": 9559,
@@ -10702,6 +10710,22 @@
     "rate18k": 9549,
     "rate22k": 11670,
     "rate24k": 12731,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "kerala": {
+    "at": "00:10",
+    "rate18k": 9544,
+    "rate22k": 11665,
+    "rate24k": 12726,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "lakshadweep": {
+    "at": "00:10",
+    "rate18k": 9544,
+    "rate22k": 11665,
+    "rate24k": 12726,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10747,5 +10771,5 @@
    }
   }
  },
- "updated": "2026-12-28 00:05:41 IST"
+ "updated": "2026-12-28 00:10:47 IST"
 }
