@@ -1,5 +1,5 @@
 {
-  "last_changed": "2026-12-29 05:05:49 IST",
+  "last_changed": "2026-12-29 05:12:15 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
@@ -122,10 +122,10 @@
     },
     "andhra-pradesh": {
       "name": "Andhra Pradesh",
-      "rate22k": 11545,
-      "rate18k": 9446,
-      "rate24k": 12595,
-      "rate22k_8g": 92360,
+      "rate22k": 11544,
+      "rate18k": 9445,
+      "rate24k": 12594,
+      "rate22k_8g": 92352,
       "silver": 160,
       "date": "2026-12-29",
       "source": "goodreturns",
@@ -135,7 +135,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-29 00:15:57 IST"
+      "last_changed": "2026-12-29 05:12:15 IST"
     },
     "maharashtra": {
       "name": "Maharashtra",
@@ -190,10 +190,10 @@
     },
     "dnh-dd": {
       "name": "Dadra Nagar Haveli & Daman Diu",
-      "rate22k": 11550,
-      "rate18k": 9451,
-      "rate24k": 12600,
-      "rate22k_8g": 92400,
+      "rate22k": 11549,
+      "rate18k": 9450,
+      "rate24k": 12599,
+      "rate22k_8g": 92392,
       "silver": 160,
       "date": "2026-12-29",
       "source": "goodreturns",
@@ -203,14 +203,14 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-29 00:11:02 IST"
+      "last_changed": "2026-12-29 05:12:15 IST"
     },
     "rajasthan": {
       "name": "Rajasthan",
-      "rate22k": 11560,
-      "rate18k": 9461,
-      "rate24k": 12610,
-      "rate22k_8g": 92480,
+      "rate22k": 11559,
+      "rate18k": 9460,
+      "rate24k": 12609,
+      "rate22k_8g": 92472,
       "silver": 160,
       "date": "2026-12-29",
       "source": "goodreturns",
@@ -220,14 +220,14 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-29 00:05:44 IST"
+      "last_changed": "2026-12-29 05:12:15 IST"
     },
     "madhya-pradesh": {
       "name": "Madhya Pradesh",
-      "rate22k": 11550,
-      "rate18k": 9451,
-      "rate24k": 12600,
-      "rate22k_8g": 92400,
+      "rate22k": 11549,
+      "rate18k": 9450,
+      "rate24k": 12599,
+      "rate22k_8g": 92392,
       "silver": 160,
       "date": "2026-12-29",
       "source": "goodreturns",
@@ -237,7 +237,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-29 00:05:44 IST"
+      "last_changed": "2026-12-29 05:12:15 IST"
     },
     "chhattisgarh": {
       "name": "Chhattisgarh",
@@ -275,10 +275,10 @@
     },
     "uttar-pradesh": {
       "name": "Uttar Pradesh",
-      "rate22k": 11560,
-      "rate18k": 9461,
-      "rate24k": 12610,
-      "rate22k_8g": 92480,
+      "rate22k": 11559,
+      "rate18k": 9460,
+      "rate24k": 12609,
+      "rate22k_8g": 92472,
       "silver": 160,
       "date": "2026-12-29",
       "source": "goodreturns",
@@ -288,14 +288,14 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-29 00:11:02 IST"
+      "last_changed": "2026-12-29 05:12:15 IST"
     },
     "uttarakhand": {
       "name": "Uttarakhand",
-      "rate22k": 11560,
-      "rate18k": 9461,
-      "rate24k": 12610,
-      "rate22k_8g": 92480,
+      "rate22k": 11559,
+      "rate18k": 9460,
+      "rate24k": 12609,
+      "rate22k_8g": 92472,
       "silver": 160,
       "date": "2026-12-29",
       "source": "goodreturns",
@@ -305,7 +305,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-29 00:11:02 IST"
+      "last_changed": "2026-12-29 05:12:15 IST"
     },
     "punjab": {
       "name": "Punjab",
@@ -411,10 +411,10 @@
     },
     "bihar": {
       "name": "Bihar",
-      "rate22k": 11550,
-      "rate18k": 9451,
-      "rate24k": 12600,
-      "rate22k_8g": 92400,
+      "rate22k": 11549,
+      "rate18k": 9450,
+      "rate24k": 12599,
+      "rate22k_8g": 92392,
       "silver": 160,
       "date": "2026-12-29",
       "source": "goodreturns",
@@ -424,14 +424,14 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-29 00:15:57 IST"
+      "last_changed": "2026-12-29 05:12:15 IST"
     },
     "jharkhand": {
       "name": "Jharkhand",
-      "rate22k": 11550,
-      "rate18k": 9451,
-      "rate24k": 12600,
-      "rate22k_8g": 92400,
+      "rate22k": 11549,
+      "rate18k": 9450,
+      "rate24k": 12599,
+      "rate22k_8g": 92392,
       "silver": 160,
       "date": "2026-12-29",
       "source": "goodreturns",
@@ -441,14 +441,14 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-29 00:15:57 IST"
+      "last_changed": "2026-12-29 05:12:15 IST"
     },
     "west-bengal": {
       "name": "West Bengal",
-      "rate22k": 11545,
-      "rate18k": 9446,
-      "rate24k": 12595,
-      "rate22k_8g": 92360,
+      "rate22k": 11544,
+      "rate18k": 9445,
+      "rate24k": 12594,
+      "rate22k_8g": 92352,
       "silver": 160,
       "date": "2026-12-29",
       "source": "goodreturns",
@@ -458,7 +458,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-29 00:11:02 IST"
+      "last_changed": "2026-12-29 05:12:15 IST"
     },
     "odisha": {
       "name": "Odisha",
