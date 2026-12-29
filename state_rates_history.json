@@ -10666,10 +10666,10 @@
     "source": "goodreturns"
    },
    "assam": {
-    "at": "00:25",
-    "rate18k": 9536,
-    "rate22k": 11655,
-    "rate24k": 12715,
+    "at": "05:05",
+    "rate18k": 9537,
+    "rate22k": 11656,
+    "rate24k": 12716,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10810,10 +10810,10 @@
     "source": "goodreturns"
    },
    "north-east": {
-    "at": "00:25",
-    "rate18k": 9536,
-    "rate22k": 11655,
-    "rate24k": 12715,
+    "at": "05:05",
+    "rate18k": 9537,
+    "rate22k": 11656,
+    "rate24k": 12716,
     "silver": 165,
     "source": "goodreturns"
    },
@@ -10891,5 +10891,5 @@
    }
   }
  },
- "updated": "2026-12-30 05:01:09 IST"
+ "updated": "2026-12-30 05:05:42 IST"
 }
