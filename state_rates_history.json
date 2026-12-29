@@ -10657,6 +10657,30 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "andhra-pradesh": {
+    "at": "00:25",
+    "rate18k": 9536,
+    "rate22k": 11655,
+    "rate24k": 12715,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "assam": {
+    "at": "00:25",
+    "rate18k": 9536,
+    "rate22k": 11655,
+    "rate24k": 12715,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "bihar": {
+    "at": "00:25",
+    "rate18k": 9541,
+    "rate22k": 11660,
+    "rate24k": 12720,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "chhattisgarh": {
     "at": "00:05",
     "rate18k": 9536,
@@ -10705,6 +10729,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "jharkhand": {
+    "at": "00:25",
+    "rate18k": 9541,
+    "rate22k": 11660,
+    "rate24k": 12720,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "karnataka": {
     "at": "00:15",
     "rate18k": 9536,
@@ -10737,8 +10769,24 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "madhya-pradesh": {
+    "at": "00:25",
+    "rate18k": 9541,
+    "rate22k": 11660,
+    "rate24k": 12720,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "maharashtra": {
     "at": "00:15",
+    "rate18k": 9536,
+    "rate22k": 11655,
+    "rate24k": 12715,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "north-east": {
+    "at": "00:25",
     "rate18k": 9536,
     "rate22k": 11655,
     "rate24k": 12715,
@@ -10785,6 +10833,22 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "uttar-pradesh": {
+    "at": "00:25",
+    "rate18k": 9551,
+    "rate22k": 11670,
+    "rate24k": 12730,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "uttarakhand": {
+    "at": "00:25",
+    "rate18k": 9551,
+    "rate22k": 11670,
+    "rate24k": 12730,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "west-bengal": {
     "at": "00:21",
     "rate18k": 9536,
@@ -10795,5 +10859,5 @@
    }
   }
  },
- "updated": "2026-12-30 00:21:03 IST"
+ "updated": "2026-12-30 00:25:39 IST"
 }
