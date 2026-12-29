@@ -1,12 +1,12 @@
 {
-  "last_changed": "2026-12-30 05:05:42 IST",
+  "last_changed": "2026-12-30 05:12:05 IST",
   "states": {
     "kerala": {
       "name": "Kerala",
-      "rate22k": 11655,
-      "rate18k": 9536,
-      "rate24k": 12715,
-      "rate22k_8g": 93240,
+      "rate22k": 11656,
+      "rate18k": 9537,
+      "rate24k": 12716,
+      "rate22k_8g": 93248,
       "silver": 165,
       "date": "2026-12-30",
       "source": "goodreturns",
@@ -16,14 +16,14 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-30 00:10:51 IST"
+      "last_changed": "2026-12-30 05:12:05 IST"
     },
     "lakshadweep": {
       "name": "Lakshadweep",
-      "rate22k": 11655,
-      "rate18k": 9536,
-      "rate24k": 12715,
-      "rate22k_8g": 93240,
+      "rate22k": 11656,
+      "rate18k": 9537,
+      "rate24k": 12716,
+      "rate22k_8g": 93248,
       "silver": 165,
       "date": "2026-12-30",
       "source": "goodreturns",
@@ -33,7 +33,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-30 00:10:51 IST"
+      "last_changed": "2026-12-30 05:12:05 IST"
     },
     "tamil-nadu": {
       "name": "Tamil Nadu",
@@ -241,10 +241,10 @@
     },
     "chhattisgarh": {
       "name": "Chhattisgarh",
-      "rate22k": 11655,
-      "rate18k": 9536,
-      "rate24k": 12715,
-      "rate22k_8g": 93240,
+      "rate22k": 11656,
+      "rate18k": 9537,
+      "rate24k": 12716,
+      "rate22k_8g": 93248,
       "silver": 165,
       "date": "2026-12-30",
       "source": "goodreturns",
@@ -254,7 +254,7 @@
       "stale": false,
       "silver_source": "goodreturns",
       "silver_stale": false,
-      "last_changed": "2026-12-30 00:05:44 IST"
+      "last_changed": "2026-12-30 05:12:05 IST"
     },
     "delhi": {
       "name": "Delhi",
