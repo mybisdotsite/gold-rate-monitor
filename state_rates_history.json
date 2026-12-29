@@ -10673,6 +10673,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "dnh-dd": {
+    "at": "00:21",
+    "rate18k": 9541,
+    "rate22k": 11660,
+    "rate24k": 12720,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "goa": {
     "at": "00:15",
     "rate18k": 9536,
@@ -10737,6 +10745,14 @@
     "silver": 165,
     "source": "goodreturns"
    },
+   "odisha": {
+    "at": "00:21",
+    "rate18k": 9536,
+    "rate22k": 11655,
+    "rate24k": 12715,
+    "silver": 165,
+    "source": "goodreturns"
+   },
    "puducherry": {
     "at": "00:15",
     "rate18k": 9540,
@@ -10768,8 +10784,16 @@
     "rate24k": 12715,
     "silver": 165,
     "source": "goodreturns"
+   },
+   "west-bengal": {
+    "at": "00:21",
+    "rate18k": 9536,
+    "rate22k": 11655,
+    "rate24k": 12715,
+    "silver": 165,
+    "source": "goodreturns"
    }
   }
  },
- "updated": "2026-12-30 00:15:56 IST"
+ "updated": "2026-12-30 00:21:03 IST"
 }
