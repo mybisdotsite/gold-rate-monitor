@@ -10656,8 +10656,24 @@
     "rate24k": 12715,
     "silver": 165,
     "source": "goodreturns"
+   },
+   "kerala": {
+    "at": "00:10",
+    "rate18k": 9536,
+    "rate22k": 11655,
+    "rate24k": 12715,
+    "silver": 165,
+    "source": "goodreturns"
+   },
+   "lakshadweep": {
+    "at": "00:10",
+    "rate18k": 9536,
+    "rate22k": 11655,
+    "rate24k": 12715,
+    "silver": 165,
+    "source": "goodreturns"
    }
   }
  },
- "updated": "2026-12-30 00:05:44 IST"
+ "updated": "2026-12-30 00:10:51 IST"
 }
