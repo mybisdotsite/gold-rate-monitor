@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 31 December 2026, 12:15 AM IST
+### 31 December 2026, 12:20 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -74,8 +74,8 @@
 | Madhya Pradesh | ₹ 11,490 | ₹ 9,402 | ₹ 12,535 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/indore.html) | 🟢 |
 | Chhattisgarh | ₹ 11,485 | ₹ 9,397 | ₹ 12,529 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/raipur.html) | 🟢 |
 | Delhi | ₹ 11,500 | ₹ 9,412 | ₹ 12,545 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
-| Uttar Pradesh | ₹ 11,500 | ₹ 9,412 | ₹ 12,545 | 2026-12-30 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | ⏳ stale |
-| Uttarakhand | ₹ 11,500 | ₹ 9,412 | ₹ 12,545 | 2026-12-30 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | ⏳ stale |
+| Uttar Pradesh | ₹ 11,500 | ₹ 9,412 | ₹ 12,545 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
+| Uttarakhand | ₹ 11,500 | ₹ 9,412 | ₹ 12,545 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
 | Punjab | ₹ 11,500 | ₹ 9,412 | ₹ 12,545 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
 | Haryana | ₹ 11,500 | ₹ 9,412 | ₹ 12,545 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
 | Chandigarh | ₹ 11,500 | ₹ 9,412 | ₹ 12,545 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,485 | ₹ 9,397 | ₹ 12,529 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,485 | ₹ 9,397 | ₹ 12,529 | 2026-12-31 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-31 00:15:50 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2026-12-31 00:20:52 IST</sub>
 
 </div>
 
