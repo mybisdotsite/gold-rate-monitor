@@ -10657,11 +10657,35 @@
     "silver": 160,
     "source": "goodreturns"
    },
+   "andhra-pradesh": {
+    "at": "00:15",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": 160,
+    "source": "goodreturns"
+   },
+   "chandigarh": {
+    "at": "00:15",
+    "rate18k": 9465,
+    "rate22k": 11565,
+    "rate24k": 12615,
+    "silver": 160,
+    "source": "goodreturns"
+   },
    "delhi": {
     "at": "00:10",
     "rate18k": 9465,
     "rate22k": 11565,
     "rate24k": 12615,
+    "silver": 160,
+    "source": "goodreturns"
+   },
+   "dnh-dd": {
+    "at": "00:15",
+    "rate18k": 9455,
+    "rate22k": 11555,
+    "rate24k": 12605,
     "silver": 160,
     "source": "goodreturns"
    },
@@ -10678,6 +10702,22 @@
     "rate18k": 9455,
     "rate22k": 11555,
     "rate24k": 12605,
+    "silver": 160,
+    "source": "goodreturns"
+   },
+   "haryana": {
+    "at": "00:15",
+    "rate18k": 9465,
+    "rate22k": 11565,
+    "rate24k": 12615,
+    "silver": 160,
+    "source": "goodreturns"
+   },
+   "himachal-pradesh": {
+    "at": "00:15",
+    "rate18k": 9465,
+    "rate22k": 11565,
+    "rate24k": 12615,
     "silver": 160,
     "source": "goodreturns"
    },
@@ -10721,8 +10761,24 @@
     "silver": 160,
     "source": "goodreturns"
    },
+   "madhya-pradesh": {
+    "at": "00:15",
+    "rate18k": 9455,
+    "rate22k": 11555,
+    "rate24k": 12605,
+    "silver": 160,
+    "source": "goodreturns"
+   },
    "maharashtra": {
     "at": "00:10",
+    "rate18k": 9450,
+    "rate22k": 11550,
+    "rate24k": 12600,
+    "silver": 160,
+    "source": "goodreturns"
+   },
+   "odisha": {
+    "at": "00:15",
     "rate18k": 9450,
     "rate22k": 11550,
     "rate24k": 12600,
@@ -10734,6 +10790,14 @@
     "rate18k": 9450,
     "rate22k": 11550,
     "rate24k": 12600,
+    "silver": 160,
+    "source": "goodreturns"
+   },
+   "punjab": {
+    "at": "00:15",
+    "rate18k": 9465,
+    "rate22k": 11565,
+    "rate24k": 12615,
     "silver": 160,
     "source": "goodreturns"
    },
@@ -10771,5 +10835,5 @@
    }
   }
  },
- "updated": "2027-01-01 00:10:51 IST"
+ "updated": "2027-01-01 00:15:51 IST"
 }
