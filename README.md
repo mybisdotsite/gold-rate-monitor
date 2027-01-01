@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 02 January 2027, 12:01 AM IST
+### 02 January 2027, 12:15 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,535 | ₹ 9,438 | ₹ 12,584 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,535 | ₹ 9,438 | ₹ 12,584 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2027-01-02 00:01:08 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2027-01-02 00:15:53 IST</sub>
 
 </div>
 
