@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 01 January 2027, 10:35 AM IST
+### 01 January 2027, 11:20 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -63,7 +63,7 @@
 | Tamil Nadu | ₹ 11,535 | ₹ 9,440 | — | 2027-01-01 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
 | Puducherry | ₹ 11,535 | ₹ 9,440 | — | 2027-01-01 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
 | Andaman & Nicobar | ₹ 11,535 | ₹ 9,440 | — | 2027-01-01 | 🏛️ [CWJA (Chennai board)](https://cwja.org.in/) | 🟢 |
-| Karnataka | ₹ 11,535 | ₹ 9,438 | ₹ 12,584 | 2027-01-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bangalore.html) | 🟢 |
+| Karnataka | ₹ 11,535 | — | ₹ 12,535 | 2027-01-01 | 🏛️ [KSJF (Karnataka board)](https://ksjf.in/) | 🟢 |
 | Telangana | ₹ 11,535 | ₹ 9,438 | ₹ 12,584 | 2027-01-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/hyderabad.html) | 🟢 |
 | Andhra Pradesh | ₹ 11,535 | ₹ 9,438 | ₹ 12,584 | 2027-01-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
 | Maharashtra | ₹ 11,535 | ₹ 9,438 | ₹ 12,584 | 2027-01-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
@@ -89,7 +89,7 @@
 | Assam | ₹ 11,535 | ₹ 9,438 | ₹ 12,584 | 2027-01-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,535 | ₹ 9,438 | ₹ 12,584 | 2027-01-01 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2027-01-01 10:35:41 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2027-01-01 11:20:50 IST</sub>
 
 </div>
 
