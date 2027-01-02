@@ -7,7 +7,7 @@
 ---
 
 ## ⏰ **Last Updated**
-### 02 January 2027, 09:40 AM IST
+### 02 January 2027, 09:45 AM IST
 
 🤖 **Auto-refreshes every 5 minutes via cron-job.org**
 
@@ -68,28 +68,28 @@
 | Andhra Pradesh | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/vijayawada.html) | 🟢 |
 | Maharashtra | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
 | Goa | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/mumbai.html) | 🟢 |
-| Gujarat | ₹ 11,539 | ₹ 9,444 | ₹ 12,589 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/ahmedabad.html) | 🟢 |
-| Dadra Nagar Haveli & Daman Diu | ₹ 11,539 | ₹ 9,444 | ₹ 12,589 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/surat.html) | 🟢 |
-| Rajasthan | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/jaipur.html) | 🟢 |
-| Madhya Pradesh | ₹ 11,550 | ₹ 9,450 | ₹ 12,589 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/indore.html) | 🟢 |
-| Chhattisgarh | ₹ 11,534 | ₹ 9,437 | ₹ 12,583 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/raipur.html) | 🟢 |
-| Delhi | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
-| Uttar Pradesh | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
-| Uttarakhand | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
-| Punjab | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
-| Haryana | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
-| Chandigarh | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
-| Himachal Pradesh | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
-| Jammu & Kashmir | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
-| Ladakh | ₹ 11,549 | ₹ 9,454 | ₹ 12,599 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
-| Bihar | ₹ 11,539 | ₹ 9,444 | ₹ 12,589 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
-| Jharkhand | ₹ 11,539 | ₹ 9,444 | ₹ 12,589 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
+| Gujarat | ₹ 11,555 | ₹ 9,455 | ₹ 12,605 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/ahmedabad.html) | 🟢 |
+| Dadra Nagar Haveli & Daman Diu | ₹ 11,555 | ₹ 9,455 | ₹ 12,605 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/surat.html) | 🟢 |
+| Rajasthan | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/jaipur.html) | 🟢 |
+| Madhya Pradesh | ₹ 11,555 | ₹ 9,455 | ₹ 12,605 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/indore.html) | 🟢 |
+| Chhattisgarh | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/raipur.html) | 🟢 |
+| Delhi | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
+| Uttar Pradesh | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
+| Uttarakhand | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/lucknow.html) | 🟢 |
+| Punjab | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
+| Haryana | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
+| Chandigarh | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
+| Himachal Pradesh | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/chandigarh.html) | 🟢 |
+| Jammu & Kashmir | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
+| Ladakh | ₹ 11,565 | ₹ 9,465 | ₹ 12,615 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/delhi.html) | 🟢 |
+| Bihar | ₹ 11,555 | ₹ 9,455 | ₹ 12,605 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
+| Jharkhand | ₹ 11,555 | ₹ 9,455 | ₹ 12,605 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/patna.html) | 🟢 |
 | West Bengal | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/kolkata.html) | 🟢 |
 | Odisha | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/bhubaneswar.html) | 🟢 |
 | Assam | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 | Arunachal, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura | ₹ 11,550 | ₹ 9,450 | ₹ 12,600 | 2027-01-02 | 🌐 [Goodreturns](https://www.goodreturns.in/gold-rates/guwahati.html) | 🟢 |
 
-<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2027-01-02 09:40:51 IST</sub>
+<sub>Machine-readable: [state_rates.json](state_rates.json) · last change 2027-01-02 09:45:46 IST</sub>
 
 </div>
 
